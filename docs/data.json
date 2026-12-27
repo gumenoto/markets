@@ -1,25 +1,25 @@
 {
- "generated_at": "2026-12-27T17:41:25+00:00",
+ "generated_at": "2026-12-27T18:01:19+00:00",
  "model_version": 4,
  "stats": {
-  "crypto_count": 120,
+  "crypto_count": 118,
   "stocks_count": 30,
   "commodities_count": 10,
   "brokerage_count": 40,
-  "scored_count": 50,
+  "scored_count": 43,
   "lens_counts": {
-   "reversion": 50,
-   "momentum": 11,
+   "reversion": 43,
+   "momentum": 13,
    "setup": 66
   },
   "top_n": 10,
   "crypto_universe": "coingecko",
   "crypto_sources": {
    "binance": 96,
-   "kraken": 17,
+   "kraken": 15,
    "coinbase": 7
   },
-  "btc_7d": 7.66,
+  "btc_7d": 7.2742,
   "benchmarks_7d": {
    "US": 3.268254,
    "EU": 3.402754,
@@ -43,7 +43,7 @@
     "price": 734.44,
     "ma": 732.4931,
     "on": true,
-    "dist_pct": 0.2657962,
+    "dist_pct": 0.2657964,
     "long_days": null,
     "ma_long": null,
     "trend_ok": null
@@ -73,9 +73,9 @@
   },
   "regime_gap": "Per tornare positivo: BTC deve chiudere sopra 56.143 $ (ora 49.346 $: serve +14%) e la media a 50 giorni (56.143 $) deve tornare sopra quella a 200 (68.441 $).",
   "health": {
-   "runs_7d": 334,
+   "runs_7d": 335,
    "since": "2026-12-18",
-   "phrase": "334 aggiornamenti in 7 giorni"
+   "phrase": "335 aggiornamenti in 7 giorni"
   },
   "trending": 15,
   "sources": {
@@ -92,25 +92,25 @@
     "last_error": null
    },
    "binance": {
-    "calls": 228,
+    "calls": 227,
     "ok": 196,
     "disabled": false,
     "last_error": "HTTP 400"
    },
    "coinbase": {
-    "calls": 43,
+    "calls": 42,
     "ok": 15,
     "disabled": false,
     "last_error": "HTTP 404"
    },
    "kraken": {
-    "calls": 46,
-    "ok": 46,
+    "calls": 43,
+    "ok": 43,
     "disabled": false,
     "last_error": null
    },
    "binance.us": {
-    "calls": 24,
+    "calls": 26,
     "ok": 0,
     "disabled": false,
     "last_error": "HTTP 400"
@@ -183,33 +183,106 @@
    },
    {
     "type": "crypto",
-    "symbol": "KAIAUSDT",
-    "name": "Kaia",
-    "price": 0.02548164,
-    "change_24h": -5.22507,
-    "change_7d": -5.5669,
-    "rel_7d": -13.2269,
-    "rsi": 36.23084,
-    "dist_from_ma20": -4.261948,
-    "volume_ratio": 1.101923,
+    "symbol": "FFUSDT",
+    "name": "Falcon Finance",
+    "price": 0.0384088,
+    "change_24h": -3.01672,
+    "change_7d": -20.0806,
+    "rel_7d": -27.3548,
+    "rsi": 28.96649,
+    "dist_from_ma20": -6.975708,
+    "volume_ratio": 0.6823406,
     "macd": {
-     "macd": -0.0001552538,
-     "signal": -8.737483e-06,
-     "histogram": -0.0001465163,
+     "macd": -0.001131204,
+     "signal": -0.0009551788,
+     "histogram": -0.0001760251,
      "crossover": null
     },
     "bollinger": {
-     "upper": 0.02754061,
-     "lower": 0.02569139,
-     "middle": 0.026616,
-     "percent_b": -0.1575775
+     "upper": 0.04418897,
+     "lower": 0.03838903,
+     "middle": 0.041289,
+     "percent_b": -0.02569478
     },
-    "score": 74.2,
+    "score": 76.4,
+    "signals": [
+     {
+      "kind": "bull",
+      "label": "RSI ipervenduto",
+      "value": "29.0"
+     },
+     {
+      "kind": "bull",
+      "label": "Crollo 24h",
+      "value": "-3.02%"
+     },
+     {
+      "kind": "bull",
+      "label": "Sotto MA20",
+      "value": "-7.0%"
+     },
+     {
+      "kind": "bull",
+      "label": "Sotto BB inf",
+      "value": "%B -0.03"
+     }
+    ],
+    "flags": [
+     {
+      "code": "liquidita",
+      "label": "Liquidità bassa",
+      "value": "4.6M$/24h"
+     }
+    ],
+    "trending": false,
+    "mcap_rank": 174,
+    "volume_24h": 4590546.0,
+    "venue": "Kraken, Binance o altri exchange · imposta subito l'ordine stop",
+    "daily": {
+     "breakout20": false,
+     "breakout55": false,
+     "hi20": 0.06583,
+     "dist_top20": 41.91098,
+     "ext": -13.34987,
+     "vr": 0.1774698,
+     "rsi_d": 30.06401,
+     "adx": 22.99561,
+     "bbw_pct": 0.6416667,
+     "accum": 1.371616,
+     "above_ma50": false,
+     "atr_pct": 16.77724
+    },
+    "signal": null
+   },
+   {
+    "type": "crypto",
+    "symbol": "KAIAUSDT",
+    "name": "Kaia",
+    "price": 0.02547083,
+    "change_24h": -5.28465,
+    "change_7d": -6.3955,
+    "rel_7d": -13.6697,
+    "rsi": 37.3901,
+    "dist_from_ma20": -4.32413,
+    "volume_ratio": 1.179584,
+    "macd": {
+     "macd": -0.0001456811,
+     "signal": -6.822953e-06,
+     "histogram": -0.0001388582,
+     "crossover": null
+    },
+    "bollinger": {
+     "upper": 0.02751602,
+     "lower": 0.02572798,
+     "middle": 0.026622,
+     "percent_b": -0.1163203
+    },
+    "score": 74.5,
     "signals": [
      {
       "kind": "bull",
       "label": "Crollo 24h",
-      "value": "-5.23%"
+      "value": "-5.28%"
      },
      {
       "kind": "bull",
@@ -219,159 +292,33 @@
      {
       "kind": "bull",
       "label": "Sotto BB inf",
-      "value": "%B -0.16"
+      "value": "%B -0.12"
      }
     ],
     "flags": [
      {
       "code": "liquidita",
       "label": "Liquidità bassa",
-      "value": "3.4M$/24h"
+      "value": "3.2M$/24h"
      }
     ],
     "trending": false,
-    "mcap_rank": 159,
-    "volume_24h": 3374415.0,
+    "mcap_rank": 160,
+    "volume_24h": 3246554.0,
     "venue": "Kraken, Binance o altri exchange · imposta subito l'ordine stop",
     "daily": {
      "breakout20": false,
      "breakout55": false,
      "hi20": 0.031,
-     "dist_top20": 18.06452,
-     "ext": -2.581214,
-     "vr": 0.2981118,
-     "rsi_d": 43.30871,
+     "dist_top20": 17.67742,
+     "ext": -2.143487,
+     "vr": 0.3095992,
+     "rsi_d": 43.80254,
      "adx": 18.28309,
      "bbw_pct": 0.3666667,
-     "accum": 0.5501747,
+     "accum": 0.5516188,
      "above_ma50": false,
-     "atr_pct": 7.629432
-    },
-    "signal": null
-   },
-   {
-    "type": "crypto",
-    "symbol": "PEARLUSDT",
-    "name": "Pearl",
-    "price": 1.38,
-    "change_24h": -4.96867,
-    "change_7d": -7.1264,
-    "rel_7d": -14.7864,
-    "rsi": 34.91199,
-    "dist_from_ma20": -3.883323,
-    "volume_ratio": 0.5147479,
-    "macd": {
-     "macd": -0.01315706,
-     "signal": -0.007195127,
-     "histogram": -0.005961932,
-     "crossover": null
-    },
-    "bollinger": {
-     "upper": 1.493535,
-     "lower": 1.377975,
-     "middle": 1.435755,
-     "percent_b": 0.01405828
-    },
-    "score": 64.9,
-    "signals": [
-     {
-      "kind": "bull",
-      "label": "Crollo 24h",
-      "value": "-4.97%"
-     },
-     {
-      "kind": "bull",
-      "label": "Sotto BB inf",
-      "value": "%B 0.01"
-     }
-    ],
-    "flags": [
-     {
-      "code": "liquidita",
-      "label": "Liquidità bassa",
-      "value": "4.7M$/24h"
-     }
-    ],
-    "trending": true,
-    "mcap_rank": 86,
-    "volume_24h": 4734296.0,
-    "venue": "Kraken, Binance o altri exchange · imposta subito l'ordine stop",
-    "daily": {
-     "breakout20": false,
-     "breakout55": false,
-     "hi20": 1.7136,
-     "dist_top20": 18.86671,
-     "ext": -7.850565,
-     "vr": 0.3545603,
-     "rsi_d": 44.79217,
-     "adx": 9.976009,
-     "bbw_pct": null,
-     "accum": null,
-     "above_ma50": null,
-     "atr_pct": 11.72219
-    },
-    "signal": null
-   },
-   {
-    "type": "crypto",
-    "symbol": "GRTUSDT",
-    "name": "The Graph",
-    "price": 0.0137455,
-    "change_24h": -1.76807,
-    "change_7d": -4.9412,
-    "rel_7d": -12.6012,
-    "rsi": 42.71568,
-    "dist_from_ma20": -2.254222,
-    "volume_ratio": 1.912547,
-    "macd": {
-     "macd": -2.072863e-05,
-     "signal": 7.940333e-06,
-     "histogram": -2.866896e-05,
-     "crossover": null
-    },
-    "bollinger": {
-     "upper": 0.0143947,
-     "lower": 0.0137303,
-     "middle": 0.0140625,
-     "percent_b": 0.02964689
-    },
-    "score": 58.0,
-    "signals": [
-     {
-      "kind": "bull",
-      "label": "Volume 1.9x",
-      "value": ""
-     },
-     {
-      "kind": "bull",
-      "label": "Sotto BB inf",
-      "value": "%B 0.03"
-     }
-    ],
-    "flags": [
-     {
-      "code": "liquidita",
-      "label": "Liquidità bassa",
-      "value": "5.5M$/24h"
-     }
-    ],
-    "trending": false,
-    "mcap_rank": 168,
-    "volume_24h": 5458017.0,
-    "venue": "Kraken, Binance o altri exchange · imposta subito l'ordine stop",
-    "daily": {
-     "breakout20": false,
-     "breakout55": false,
-     "hi20": 0.01544,
-     "dist_top20": 10.9456,
-     "ext": -2.706528,
-     "vr": 2.448492,
-     "rsi_d": 40.85748,
-     "adx": 21.93938,
-     "bbw_pct": 0.008333333,
-     "accum": 0.7027857,
-     "above_ma50": false,
-     "atr_pct": 6.470074
+     "atr_pct": 7.593557
     },
     "signal": null
    },
@@ -434,58 +381,168 @@
    },
    {
     "type": "crypto",
-    "symbol": "VVVUSDT",
-    "name": "Venice Token",
-    "price": 32.13,
-    "change_24h": -3.69786,
-    "change_7d": 0.0745,
-    "rel_7d": -7.5855,
-    "rsi": 49.66194,
-    "dist_from_ma20": -1.95875,
-    "volume_ratio": 0.5645007,
+    "symbol": "PEARLUSDT",
+    "name": "Pearl",
+    "price": 1.39,
+    "change_24h": -4.41278,
+    "change_7d": -6.9718,
+    "rel_7d": -14.246,
+    "rsi": 36.54038,
+    "dist_from_ma20": -3.208061,
+    "volume_ratio": 0.6626403,
     "macd": {
-     "macd": 0.3899987,
-     "signal": 0.6124061,
-     "histogram": -0.2224073,
+     "macd": -0.01265449,
+     "signal": -0.007094614,
+     "histogram": -0.005559881,
      "crossover": null
     },
     "bollinger": {
-     "upper": 33.68417,
-     "lower": 31.85967,
-     "middle": 32.77192,
-     "percent_b": 0.1330933
+     "upper": 1.492678,
+     "lower": 1.379462,
+     "middle": 1.43607,
+     "percent_b": 0.05686771
     },
-    "score": 36.1,
+    "score": 38.2,
     "signals": [
      {
       "kind": "bull",
       "label": "Crollo 24h",
-      "value": "-3.70%"
+      "value": "-4.41%"
      },
      {
       "kind": "bull",
       "label": "BB inferiore",
-      "value": "%B 0.13"
+      "value": "%B 0.06"
      }
     ],
-    "flags": [],
-    "trending": false,
-    "mcap_rank": 48,
-    "volume_24h": 26860020.0,
+    "flags": [
+     {
+      "code": "liquidita",
+      "label": "Liquidità bassa",
+      "value": "4.9M$/24h"
+     }
+    ],
+    "trending": true,
+    "mcap_rank": 86,
+    "volume_24h": 4856667.0,
     "venue": "Kraken, Binance o altri exchange · imposta subito l'ordine stop",
     "daily": {
      "breakout20": false,
      "breakout55": false,
-     "hi20": 34.5274,
-     "dist_top20": 6.955635,
-     "ext": 18.11199,
-     "vr": 0.4908044,
-     "rsi_d": 63.18234,
-     "adx": 30.48505,
-     "bbw_pct": 0.8666667,
-     "accum": 0.7482019,
-     "above_ma50": true,
-     "atr_pct": 8.312311
+     "hi20": 1.7136,
+     "dist_top20": 18.76751,
+     "ext": -7.743086,
+     "vr": 0.4044977,
+     "rsi_d": 44.85865,
+     "adx": 9.976009,
+     "bbw_pct": null,
+     "accum": null,
+     "above_ma50": null,
+     "atr_pct": 11.70788
+    },
+    "signal": null
+   },
+   {
+    "type": "crypto",
+    "symbol": "ETHUSDT",
+    "name": "Ethereum",
+    "price": 1606.39,
+    "change_24h": 1.8528,
+    "change_7d": 4.1249,
+    "rel_7d": -3.1493,
+    "rsi": 63.31341,
+    "dist_from_ma20": 1.715414,
+    "volume_ratio": 0.5615319,
+    "macd": {
+     "macd": 17.97007,
+     "signal": 17.30393,
+     "histogram": 0.6661435,
+     "crossover": "bull"
+    },
+    "bollinger": {
+     "upper": 1613.81,
+     "lower": 1544.787,
+     "middle": 1579.299,
+     "percent_b": 0.9405999
+    },
+    "score": 35.0,
+    "signals": [
+     {
+      "kind": "bull",
+      "label": "MACD cross UP",
+      "value": "0.6661"
+     }
+    ],
+    "flags": [],
+    "trending": false,
+    "mcap_rank": 2,
+    "volume_24h": 4877326000.0,
+    "venue": "Trade Republic (lo stop lo controlli tu: accetta solo ordini a mercato) o Kraken/Binance con ordine stop",
+    "daily": {
+     "breakout20": false,
+     "breakout55": false,
+     "hi20": 1625.73,
+     "dist_top20": 0.9854035,
+     "ext": 7.846763,
+     "vr": 0.4277846,
+     "rsi_d": 54.98475,
+     "adx": 24.24291,
+     "bbw_pct": 0.6083333,
+     "accum": 0.7856143,
+     "above_ma50": false,
+     "atr_pct": 5.595972
+    },
+    "signal": null
+   },
+   {
+    "type": "crypto",
+    "symbol": "HBARUSDT",
+    "name": "Hedera",
+    "price": 0.04740937,
+    "change_24h": 2.06687,
+    "change_7d": 0.4641,
+    "rel_7d": -6.8101,
+    "rsi": 56.23037,
+    "dist_from_ma20": 0.403164,
+    "volume_ratio": 0.5807512,
+    "macd": {
+     "macd": 0.0001623331,
+     "signal": 0.0001604649,
+     "histogram": 1.868215e-06,
+     "crossover": "bull"
+    },
+    "bollinger": {
+     "upper": 0.04846643,
+     "lower": 0.04597157,
+     "middle": 0.047219,
+     "percent_b": 0.6126318
+    },
+    "score": 35.0,
+    "signals": [
+     {
+      "kind": "bull",
+      "label": "MACD cross UP",
+      "value": "0.0000"
+     }
+    ],
+    "flags": [],
+    "trending": false,
+    "mcap_rank": 39,
+    "volume_24h": 24424230.0,
+    "venue": "Kraken, Binance o altri exchange · imposta subito l'ordine stop",
+    "daily": {
+     "breakout20": false,
+     "breakout55": false,
+     "hi20": 0.05124,
+     "dist_top20": 7.279469,
+     "ext": 1.473729,
+     "vr": 0.4068686,
+     "rsi_d": 46.70438,
+     "adx": 32.38541,
+     "bbw_pct": 0.008333333,
+     "accum": 0.7174661,
+     "above_ma50": false,
+     "atr_pct": 6.096405
     },
     "signal": null
    },
@@ -493,24 +550,24 @@
     "type": "crypto",
     "symbol": "SHIBUSDT",
     "name": "Shiba Inu",
-    "price": 3.22e-06,
-    "change_24h": 1.88355,
-    "change_7d": 0.88,
-    "rel_7d": -6.78,
-    "rsi": 54.42487,
-    "dist_from_ma20": 0.5778541,
-    "volume_ratio": 0.452104,
+    "price": 3.23e-06,
+    "change_24h": 2.16148,
+    "change_7d": 1.4144,
+    "rel_7d": -5.8598,
+    "rsi": 55.76148,
+    "dist_from_ma20": 0.8744535,
+    "volume_ratio": 0.4961713,
     "macd": {
-     "macd": -2.988186e-10,
-     "signal": -1.732124e-09,
-     "histogram": 1.433306e-09,
+     "macd": 4.989022e-10,
+     "signal": -1.57258e-09,
+     "histogram": 2.071482e-09,
      "crossover": "bull"
     },
     "bollinger": {
-     "upper": 3.274514e-06,
-     "lower": 3.128486e-06,
-     "middle": 3.2015e-06,
-     "percent_b": 0.6266886
+     "upper": 3.275648e-06,
+     "lower": 3.128352e-06,
+     "middle": 3.202e-06,
+     "percent_b": 0.6900939
     },
     "score": 35.0,
     "signals": [
@@ -523,46 +580,98 @@
     "flags": [],
     "trending": false,
     "mcap_rank": 41,
-    "volume_24h": 27299030.0,
+    "volume_24h": 27716300.0,
     "venue": "Trade Republic (lo stop lo controlli tu: accetta solo ordini a mercato) o Kraken/Binance con ordine stop",
     "daily": {
      "breakout20": false,
      "breakout55": false,
      "hi20": 3.42e-06,
-     "dist_top20": 5.847953,
-     "ext": 0.2959041,
-     "vr": 0.4227677,
-     "rsi_d": 44.73355,
-     "adx": 28.79998,
+     "dist_top20": 5.555556,
+     "ext": 0.591716,
+     "vr": 0.4447992,
+     "rsi_d": 45.28884,
+     "adx": 28.61664,
      "bbw_pct": 0.008333333,
-     "accum": 0.7843914,
+     "accum": 0.786059,
      "above_ma50": false,
-     "atr_pct": 5.148029
+     "atr_pct": 5.17632
     },
     "signal": null
    },
    {
     "type": "crypto",
-    "symbol": "SPXUSDT",
-    "name": "SPX6900",
-    "price": 0.273974,
-    "change_24h": 4.18033,
-    "change_7d": 7.7544,
-    "rel_7d": 0.0944,
-    "rsi": 61.99442,
-    "dist_from_ma20": 2.658124,
-    "volume_ratio": 0.5678502,
+    "symbol": "ICPUSDT",
+    "name": "Internet Computer",
+    "price": 1.44,
+    "change_24h": 1.90293,
+    "change_7d": -4.2195,
+    "rel_7d": -11.4937,
+    "rsi": 50.24756,
+    "dist_from_ma20": -0.3908277,
+    "volume_ratio": 0.6217327,
     "macd": {
-     "macd": 0.003854403,
-     "signal": 0.003632443,
-     "histogram": 0.0002219594,
+     "macd": -0.004906151,
+     "signal": -0.005177984,
+     "histogram": 0.000271833,
      "crossover": "bull"
     },
     "bollinger": {
-     "upper": 0.2748819,
-     "lower": 0.2588781,
-     "middle": 0.26688,
-     "percent_b": 0.9448944
+     "upper": 1.488313,
+     "lower": 1.402987,
+     "middle": 1.44565,
+     "percent_b": 0.4806623
+    },
+    "score": 35.0,
+    "signals": [
+     {
+      "kind": "bull",
+      "label": "MACD cross UP",
+      "value": "0.0003"
+     }
+    ],
+    "flags": [],
+    "trending": false,
+    "mcap_rank": 69,
+    "volume_24h": 24994440.0,
+    "venue": "Kraken, Binance o altri exchange · imposta subito l'ordine stop",
+    "daily": {
+     "breakout20": false,
+     "breakout55": false,
+     "hi20": 1.676,
+     "dist_top20": 13.84248,
+     "ext": -2.197839,
+     "vr": 0.6746434,
+     "rsi_d": 39.52451,
+     "adx": 34.50699,
+     "bbw_pct": 0.025,
+     "accum": 0.6235154,
+     "above_ma50": false,
+     "atr_pct": 7.373104
+    },
+    "signal": null
+   },
+   {
+    "type": "crypto",
+    "symbol": "ZROUSDT",
+    "name": "LayerZero",
+    "price": 0.622158,
+    "change_24h": 0.42127,
+    "change_7d": -11.6317,
+    "rel_7d": -18.9059,
+    "rsi": 46.8639,
+    "dist_from_ma20": -1.213401,
+    "volume_ratio": 0.5473655,
+    "macd": {
+     "macd": -0.006083332,
+     "signal": -0.006320277,
+     "histogram": 0.0002369448,
+     "crossover": "bull"
+    },
+    "bollinger": {
+     "upper": 0.6578899,
+     "lower": 0.6017101,
+     "middle": 0.6298,
+     "percent_b": 0.3967599
     },
     "score": 35.0,
     "signals": [
@@ -572,134 +681,24 @@
       "value": "0.0002"
      }
     ],
-    "flags": [
-     {
-      "code": "liquidita",
-      "label": "Liquidità bassa",
-      "value": "3.0M$/24h"
-     }
-    ],
+    "flags": [],
     "trending": false,
-    "mcap_rank": 126,
-    "volume_24h": 3049463.0,
+    "mcap_rank": 101,
+    "volume_24h": 20777950.0,
     "venue": "Kraken, Binance o altri exchange · imposta subito l'ordine stop",
     "daily": {
      "breakout20": false,
      "breakout55": false,
-     "hi20": 0.2773,
-     "dist_top20": 1.298233,
-     "ext": 9.473432,
-     "vr": 0.8440132,
-     "rsi_d": 55.70854,
-     "adx": 21.7259,
-     "bbw_pct": 0.2166667,
-     "accum": 0.8732786,
+     "hi20": 0.755,
+     "dist_top20": 17.08609,
+     "ext": -3.677489,
+     "vr": 0.4356379,
+     "rsi_d": 35.57071,
+     "adx": 31.93353,
+     "bbw_pct": 0.01666667,
+     "accum": 0.5350246,
      "above_ma50": false,
-     "atr_pct": 6.818087
-    },
-    "signal": null
-   },
-   {
-    "type": "stock",
-    "symbol": "AAPL",
-    "name": "Apple",
-    "price": 345.67,
-    "change_24h": 0.9461849,
-    "change_7d": 5.153166,
-    "rel_7d": 1.884912,
-    "rsi": 53.08227,
-    "dist_from_ma20": 0.6563502,
-    "volume_ratio": 0.4981487,
-    "macd": {
-     "macd": -1.980863,
-     "signal": -2.39803,
-     "histogram": 0.4171664,
-     "crossover": "bull"
-    },
-    "bollinger": {
-     "upper": 361.5076,
-     "lower": 325.3244,
-     "middle": 343.416,
-     "percent_b": 0.5622943
-    },
-    "score": 35.0,
-    "signals": [
-     {
-      "kind": "bull",
-      "label": "MACD cross UP",
-      "value": "0.4172"
-     }
-    ],
-    "flags": [],
-    "trending": false,
-    "mcap_rank": null,
-    "volume_24h": null,
-    "venue": "Trade Republic",
-    "daily": {
-     "breakout20": false,
-     "breakout55": false,
-     "hi20": 359.5,
-     "dist_top20": 3.847006,
-     "ext": 0.6563502,
-     "vr": 0.5303279,
-     "rsi_d": 53.08227,
-     "adx": 15.77174,
-     "bbw_pct": 0.625,
-     "accum": 1.159831,
-     "above_ma50": true,
-     "atr_pct": 1.917669
-    },
-    "signal": null
-   },
-   {
-    "type": "stock",
-    "symbol": "SIE.DE",
-    "name": "Siemens",
-    "price": 263.55,
-    "change_24h": 1.48247,
-    "change_7d": 7.330476,
-    "rel_7d": 3.927722,
-    "rsi": 52.64908,
-    "dist_from_ma20": 1.670391,
-    "volume_ratio": 0.7876004,
-    "macd": {
-     "macd": -1.753522,
-     "signal": -2.243776,
-     "histogram": 0.4902547,
-     "crossover": "bull"
-    },
-    "bollinger": {
-     "upper": 271.9184,
-     "lower": 246.5216,
-     "middle": 259.22,
-     "percent_b": 0.670494
-    },
-    "score": 35.0,
-    "signals": [
-     {
-      "kind": "bull",
-      "label": "MACD cross UP",
-      "value": "0.4903"
-     }
-    ],
-    "flags": [],
-    "trending": false,
-    "mcap_rank": null,
-    "volume_24h": null,
-    "venue": "Trade Republic",
-    "daily": {
-     "breakout20": false,
-     "breakout55": false,
-     "hi20": 270.45,
-     "dist_top20": 2.551312,
-     "ext": 1.670391,
-     "vr": 0.866136,
-     "rsi_d": 52.64908,
-     "adx": 12.01164,
-     "bbw_pct": 0.5833333,
-     "accum": 1.122946,
-     "above_ma50": false,
-     "atr_pct": 2.531288
+     "atr_pct": 11.44169
     },
     "signal": null
    }
@@ -707,33 +706,106 @@
   "crypto": [
    {
     "type": "crypto",
-    "symbol": "KAIAUSDT",
-    "name": "Kaia",
-    "price": 0.02548164,
-    "change_24h": -5.22507,
-    "change_7d": -5.5669,
-    "rel_7d": -13.2269,
-    "rsi": 36.23084,
-    "dist_from_ma20": -4.261948,
-    "volume_ratio": 1.101923,
+    "symbol": "FFUSDT",
+    "name": "Falcon Finance",
+    "price": 0.0384088,
+    "change_24h": -3.01672,
+    "change_7d": -20.0806,
+    "rel_7d": -27.3548,
+    "rsi": 28.96649,
+    "dist_from_ma20": -6.975708,
+    "volume_ratio": 0.6823406,
     "macd": {
-     "macd": -0.0001552538,
-     "signal": -8.737483e-06,
-     "histogram": -0.0001465163,
+     "macd": -0.001131204,
+     "signal": -0.0009551788,
+     "histogram": -0.0001760251,
      "crossover": null
     },
     "bollinger": {
-     "upper": 0.02754061,
-     "lower": 0.02569139,
-     "middle": 0.026616,
-     "percent_b": -0.1575775
+     "upper": 0.04418897,
+     "lower": 0.03838903,
+     "middle": 0.041289,
+     "percent_b": -0.02569478
     },
-    "score": 74.2,
+    "score": 76.4,
+    "signals": [
+     {
+      "kind": "bull",
+      "label": "RSI ipervenduto",
+      "value": "29.0"
+     },
+     {
+      "kind": "bull",
+      "label": "Crollo 24h",
+      "value": "-3.02%"
+     },
+     {
+      "kind": "bull",
+      "label": "Sotto MA20",
+      "value": "-7.0%"
+     },
+     {
+      "kind": "bull",
+      "label": "Sotto BB inf",
+      "value": "%B -0.03"
+     }
+    ],
+    "flags": [
+     {
+      "code": "liquidita",
+      "label": "Liquidità bassa",
+      "value": "4.6M$/24h"
+     }
+    ],
+    "trending": false,
+    "mcap_rank": 174,
+    "volume_24h": 4590546.0,
+    "venue": "Kraken, Binance o altri exchange · imposta subito l'ordine stop",
+    "daily": {
+     "breakout20": false,
+     "breakout55": false,
+     "hi20": 0.06583,
+     "dist_top20": 41.91098,
+     "ext": -13.34987,
+     "vr": 0.1774698,
+     "rsi_d": 30.06401,
+     "adx": 22.99561,
+     "bbw_pct": 0.6416667,
+     "accum": 1.371616,
+     "above_ma50": false,
+     "atr_pct": 16.77724
+    },
+    "signal": null
+   },
+   {
+    "type": "crypto",
+    "symbol": "KAIAUSDT",
+    "name": "Kaia",
+    "price": 0.02547083,
+    "change_24h": -5.28465,
+    "change_7d": -6.3955,
+    "rel_7d": -13.6697,
+    "rsi": 37.3901,
+    "dist_from_ma20": -4.32413,
+    "volume_ratio": 1.179584,
+    "macd": {
+     "macd": -0.0001456811,
+     "signal": -6.822953e-06,
+     "histogram": -0.0001388582,
+     "crossover": null
+    },
+    "bollinger": {
+     "upper": 0.02751602,
+     "lower": 0.02572798,
+     "middle": 0.026622,
+     "percent_b": -0.1163203
+    },
+    "score": 74.5,
     "signals": [
      {
       "kind": "bull",
       "label": "Crollo 24h",
-      "value": "-5.23%"
+      "value": "-5.28%"
      },
      {
       "kind": "bull",
@@ -743,33 +815,33 @@
      {
       "kind": "bull",
       "label": "Sotto BB inf",
-      "value": "%B -0.16"
+      "value": "%B -0.12"
      }
     ],
     "flags": [
      {
       "code": "liquidita",
       "label": "Liquidità bassa",
-      "value": "3.4M$/24h"
+      "value": "3.2M$/24h"
      }
     ],
     "trending": false,
-    "mcap_rank": 159,
-    "volume_24h": 3374415.0,
+    "mcap_rank": 160,
+    "volume_24h": 3246554.0,
     "venue": "Kraken, Binance o altri exchange · imposta subito l'ordine stop",
     "daily": {
      "breakout20": false,
      "breakout55": false,
      "hi20": 0.031,
-     "dist_top20": 18.06452,
-     "ext": -2.581214,
-     "vr": 0.2981118,
-     "rsi_d": 43.30871,
+     "dist_top20": 17.67742,
+     "ext": -2.143487,
+     "vr": 0.3095992,
+     "rsi_d": 43.80254,
      "adx": 18.28309,
      "bbw_pct": 0.3666667,
-     "accum": 0.5501747,
+     "accum": 0.5516188,
      "above_ma50": false,
-     "atr_pct": 7.629432
+     "atr_pct": 7.593557
     },
     "signal": null
    },
@@ -777,62 +849,322 @@
     "type": "crypto",
     "symbol": "PEARLUSDT",
     "name": "Pearl",
-    "price": 1.38,
-    "change_24h": -4.96867,
-    "change_7d": -7.1264,
-    "rel_7d": -14.7864,
-    "rsi": 34.91199,
-    "dist_from_ma20": -3.883323,
-    "volume_ratio": 0.5147479,
+    "price": 1.39,
+    "change_24h": -4.41278,
+    "change_7d": -6.9718,
+    "rel_7d": -14.246,
+    "rsi": 36.54038,
+    "dist_from_ma20": -3.208061,
+    "volume_ratio": 0.6626403,
     "macd": {
-     "macd": -0.01315706,
-     "signal": -0.007195127,
-     "histogram": -0.005961932,
+     "macd": -0.01265449,
+     "signal": -0.007094614,
+     "histogram": -0.005559881,
      "crossover": null
     },
     "bollinger": {
-     "upper": 1.493535,
-     "lower": 1.377975,
-     "middle": 1.435755,
-     "percent_b": 0.01405828
+     "upper": 1.492678,
+     "lower": 1.379462,
+     "middle": 1.43607,
+     "percent_b": 0.05686771
     },
-    "score": 64.9,
+    "score": 38.2,
     "signals": [
      {
       "kind": "bull",
       "label": "Crollo 24h",
-      "value": "-4.97%"
+      "value": "-4.41%"
      },
      {
       "kind": "bull",
-      "label": "Sotto BB inf",
-      "value": "%B 0.01"
+      "label": "BB inferiore",
+      "value": "%B 0.06"
      }
     ],
     "flags": [
      {
       "code": "liquidita",
       "label": "Liquidità bassa",
-      "value": "4.7M$/24h"
+      "value": "4.9M$/24h"
      }
     ],
     "trending": true,
     "mcap_rank": 86,
-    "volume_24h": 4734296.0,
+    "volume_24h": 4856667.0,
     "venue": "Kraken, Binance o altri exchange · imposta subito l'ordine stop",
     "daily": {
      "breakout20": false,
      "breakout55": false,
      "hi20": 1.7136,
-     "dist_top20": 18.86671,
-     "ext": -7.850565,
-     "vr": 0.3545603,
-     "rsi_d": 44.79217,
+     "dist_top20": 18.76751,
+     "ext": -7.743086,
+     "vr": 0.4044977,
+     "rsi_d": 44.85865,
      "adx": 9.976009,
      "bbw_pct": null,
      "accum": null,
      "above_ma50": null,
-     "atr_pct": 11.72219
+     "atr_pct": 11.70788
+    },
+    "signal": null
+   },
+   {
+    "type": "crypto",
+    "symbol": "ETHUSDT",
+    "name": "Ethereum",
+    "price": 1606.39,
+    "change_24h": 1.8528,
+    "change_7d": 4.1249,
+    "rel_7d": -3.1493,
+    "rsi": 63.31341,
+    "dist_from_ma20": 1.715414,
+    "volume_ratio": 0.5615319,
+    "macd": {
+     "macd": 17.97007,
+     "signal": 17.30393,
+     "histogram": 0.6661435,
+     "crossover": "bull"
+    },
+    "bollinger": {
+     "upper": 1613.81,
+     "lower": 1544.787,
+     "middle": 1579.299,
+     "percent_b": 0.9405999
+    },
+    "score": 35.0,
+    "signals": [
+     {
+      "kind": "bull",
+      "label": "MACD cross UP",
+      "value": "0.6661"
+     }
+    ],
+    "flags": [],
+    "trending": false,
+    "mcap_rank": 2,
+    "volume_24h": 4877326000.0,
+    "venue": "Trade Republic (lo stop lo controlli tu: accetta solo ordini a mercato) o Kraken/Binance con ordine stop",
+    "daily": {
+     "breakout20": false,
+     "breakout55": false,
+     "hi20": 1625.73,
+     "dist_top20": 0.9854035,
+     "ext": 7.846763,
+     "vr": 0.4277846,
+     "rsi_d": 54.98475,
+     "adx": 24.24291,
+     "bbw_pct": 0.6083333,
+     "accum": 0.7856143,
+     "above_ma50": false,
+     "atr_pct": 5.595972
+    },
+    "signal": null
+   },
+   {
+    "type": "crypto",
+    "symbol": "HBARUSDT",
+    "name": "Hedera",
+    "price": 0.04740937,
+    "change_24h": 2.06687,
+    "change_7d": 0.4641,
+    "rel_7d": -6.8101,
+    "rsi": 56.23037,
+    "dist_from_ma20": 0.403164,
+    "volume_ratio": 0.5807512,
+    "macd": {
+     "macd": 0.0001623331,
+     "signal": 0.0001604649,
+     "histogram": 1.868215e-06,
+     "crossover": "bull"
+    },
+    "bollinger": {
+     "upper": 0.04846643,
+     "lower": 0.04597157,
+     "middle": 0.047219,
+     "percent_b": 0.6126318
+    },
+    "score": 35.0,
+    "signals": [
+     {
+      "kind": "bull",
+      "label": "MACD cross UP",
+      "value": "0.0000"
+     }
+    ],
+    "flags": [],
+    "trending": false,
+    "mcap_rank": 39,
+    "volume_24h": 24424230.0,
+    "venue": "Kraken, Binance o altri exchange · imposta subito l'ordine stop",
+    "daily": {
+     "breakout20": false,
+     "breakout55": false,
+     "hi20": 0.05124,
+     "dist_top20": 7.279469,
+     "ext": 1.473729,
+     "vr": 0.4068686,
+     "rsi_d": 46.70438,
+     "adx": 32.38541,
+     "bbw_pct": 0.008333333,
+     "accum": 0.7174661,
+     "above_ma50": false,
+     "atr_pct": 6.096405
+    },
+    "signal": null
+   },
+   {
+    "type": "crypto",
+    "symbol": "SHIBUSDT",
+    "name": "Shiba Inu",
+    "price": 3.23e-06,
+    "change_24h": 2.16148,
+    "change_7d": 1.4144,
+    "rel_7d": -5.8598,
+    "rsi": 55.76148,
+    "dist_from_ma20": 0.8744535,
+    "volume_ratio": 0.4961713,
+    "macd": {
+     "macd": 4.989022e-10,
+     "signal": -1.57258e-09,
+     "histogram": 2.071482e-09,
+     "crossover": "bull"
+    },
+    "bollinger": {
+     "upper": 3.275648e-06,
+     "lower": 3.128352e-06,
+     "middle": 3.202e-06,
+     "percent_b": 0.6900939
+    },
+    "score": 35.0,
+    "signals": [
+     {
+      "kind": "bull",
+      "label": "MACD cross UP",
+      "value": "0.0000"
+     }
+    ],
+    "flags": [],
+    "trending": false,
+    "mcap_rank": 41,
+    "volume_24h": 27716300.0,
+    "venue": "Trade Republic (lo stop lo controlli tu: accetta solo ordini a mercato) o Kraken/Binance con ordine stop",
+    "daily": {
+     "breakout20": false,
+     "breakout55": false,
+     "hi20": 3.42e-06,
+     "dist_top20": 5.555556,
+     "ext": 0.591716,
+     "vr": 0.4447992,
+     "rsi_d": 45.28884,
+     "adx": 28.61664,
+     "bbw_pct": 0.008333333,
+     "accum": 0.786059,
+     "above_ma50": false,
+     "atr_pct": 5.17632
+    },
+    "signal": null
+   },
+   {
+    "type": "crypto",
+    "symbol": "ICPUSDT",
+    "name": "Internet Computer",
+    "price": 1.44,
+    "change_24h": 1.90293,
+    "change_7d": -4.2195,
+    "rel_7d": -11.4937,
+    "rsi": 50.24756,
+    "dist_from_ma20": -0.3908277,
+    "volume_ratio": 0.6217327,
+    "macd": {
+     "macd": -0.004906151,
+     "signal": -0.005177984,
+     "histogram": 0.000271833,
+     "crossover": "bull"
+    },
+    "bollinger": {
+     "upper": 1.488313,
+     "lower": 1.402987,
+     "middle": 1.44565,
+     "percent_b": 0.4806623
+    },
+    "score": 35.0,
+    "signals": [
+     {
+      "kind": "bull",
+      "label": "MACD cross UP",
+      "value": "0.0003"
+     }
+    ],
+    "flags": [],
+    "trending": false,
+    "mcap_rank": 69,
+    "volume_24h": 24994440.0,
+    "venue": "Kraken, Binance o altri exchange · imposta subito l'ordine stop",
+    "daily": {
+     "breakout20": false,
+     "breakout55": false,
+     "hi20": 1.676,
+     "dist_top20": 13.84248,
+     "ext": -2.197839,
+     "vr": 0.6746434,
+     "rsi_d": 39.52451,
+     "adx": 34.50699,
+     "bbw_pct": 0.025,
+     "accum": 0.6235154,
+     "above_ma50": false,
+     "atr_pct": 7.373104
+    },
+    "signal": null
+   },
+   {
+    "type": "crypto",
+    "symbol": "ZROUSDT",
+    "name": "LayerZero",
+    "price": 0.622158,
+    "change_24h": 0.42127,
+    "change_7d": -11.6317,
+    "rel_7d": -18.9059,
+    "rsi": 46.8639,
+    "dist_from_ma20": -1.213401,
+    "volume_ratio": 0.5473655,
+    "macd": {
+     "macd": -0.006083332,
+     "signal": -0.006320277,
+     "histogram": 0.0002369448,
+     "crossover": "bull"
+    },
+    "bollinger": {
+     "upper": 0.6578899,
+     "lower": 0.6017101,
+     "middle": 0.6298,
+     "percent_b": 0.3967599
+    },
+    "score": 35.0,
+    "signals": [
+     {
+      "kind": "bull",
+      "label": "MACD cross UP",
+      "value": "0.0002"
+     }
+    ],
+    "flags": [],
+    "trending": false,
+    "mcap_rank": 101,
+    "volume_24h": 20777950.0,
+    "venue": "Kraken, Binance o altri exchange · imposta subito l'ordine stop",
+    "daily": {
+     "breakout20": false,
+     "breakout55": false,
+     "hi20": 0.755,
+     "dist_top20": 17.08609,
+     "ext": -3.677489,
+     "vr": 0.4356379,
+     "rsi_d": 35.57071,
+     "adx": 31.93353,
+     "bbw_pct": 0.01666667,
+     "accum": 0.5350246,
+     "above_ma50": false,
+     "atr_pct": 11.44169
     },
     "signal": null
    },
@@ -840,36 +1172,36 @@
     "type": "crypto",
     "symbol": "GRTUSDT",
     "name": "The Graph",
-    "price": 0.0137455,
-    "change_24h": -1.76807,
-    "change_7d": -4.9412,
-    "rel_7d": -12.6012,
-    "rsi": 42.71568,
-    "dist_from_ma20": -2.254222,
-    "volume_ratio": 1.912547,
+    "price": 0.01379527,
+    "change_24h": -1.36435,
+    "change_7d": -4.3381,
+    "rel_7d": -11.6123,
+    "rsi": 44.76361,
+    "dist_from_ma20": -1.928198,
+    "volume_ratio": 1.961488,
     "macd": {
-     "macd": -2.072863e-05,
-     "signal": 7.940333e-06,
-     "histogram": -2.866896e-05,
+     "macd": -1.434686e-05,
+     "signal": 9.216686e-06,
+     "histogram": -2.356355e-05,
      "crossover": null
     },
     "bollinger": {
-     "upper": 0.0143947,
-     "lower": 0.0137303,
-     "middle": 0.0140625,
-     "percent_b": 0.02964689
+     "upper": 0.0143852,
+     "lower": 0.0137478,
+     "middle": 0.0140665,
+     "percent_b": 0.1289638
     },
-    "score": 58.0,
+    "score": 33.2,
     "signals": [
      {
       "kind": "bull",
-      "label": "Volume 1.9x",
+      "label": "Volume 2.0x",
       "value": ""
      },
      {
       "kind": "bull",
-      "label": "Sotto BB inf",
-      "value": "%B 0.03"
+      "label": "BB inferiore",
+      "value": "%B 0.13"
      }
     ],
     "flags": [
@@ -881,314 +1213,21 @@
     ],
     "trending": false,
     "mcap_rank": 168,
-    "volume_24h": 5458017.0,
+    "volume_24h": 5537578.0,
     "venue": "Kraken, Binance o altri exchange · imposta subito l'ordine stop",
     "daily": {
      "breakout20": false,
      "breakout55": false,
      "hi20": 0.01544,
-     "dist_top20": 10.9456,
-     "ext": -2.706528,
-     "vr": 2.448492,
-     "rsi_d": 40.85748,
+     "dist_top20": 10.42746,
+     "ext": -2.168146,
+     "vr": 2.477276,
+     "rsi_d": 41.5019,
      "adx": 21.93938,
      "bbw_pct": 0.008333333,
-     "accum": 0.7027857,
+     "accum": 0.7044518,
      "above_ma50": false,
-     "atr_pct": 6.470074
-    },
-    "signal": null
-   },
-   {
-    "type": "crypto",
-    "symbol": "VVVUSDT",
-    "name": "Venice Token",
-    "price": 32.13,
-    "change_24h": -3.69786,
-    "change_7d": 0.0745,
-    "rel_7d": -7.5855,
-    "rsi": 49.66194,
-    "dist_from_ma20": -1.95875,
-    "volume_ratio": 0.5645007,
-    "macd": {
-     "macd": 0.3899987,
-     "signal": 0.6124061,
-     "histogram": -0.2224073,
-     "crossover": null
-    },
-    "bollinger": {
-     "upper": 33.68417,
-     "lower": 31.85967,
-     "middle": 32.77192,
-     "percent_b": 0.1330933
-    },
-    "score": 36.1,
-    "signals": [
-     {
-      "kind": "bull",
-      "label": "Crollo 24h",
-      "value": "-3.70%"
-     },
-     {
-      "kind": "bull",
-      "label": "BB inferiore",
-      "value": "%B 0.13"
-     }
-    ],
-    "flags": [],
-    "trending": false,
-    "mcap_rank": 48,
-    "volume_24h": 26860020.0,
-    "venue": "Kraken, Binance o altri exchange · imposta subito l'ordine stop",
-    "daily": {
-     "breakout20": false,
-     "breakout55": false,
-     "hi20": 34.5274,
-     "dist_top20": 6.955635,
-     "ext": 18.11199,
-     "vr": 0.4908044,
-     "rsi_d": 63.18234,
-     "adx": 30.48505,
-     "bbw_pct": 0.8666667,
-     "accum": 0.7482019,
-     "above_ma50": true,
-     "atr_pct": 8.312311
-    },
-    "signal": null
-   },
-   {
-    "type": "crypto",
-    "symbol": "SHIBUSDT",
-    "name": "Shiba Inu",
-    "price": 3.22e-06,
-    "change_24h": 1.88355,
-    "change_7d": 0.88,
-    "rel_7d": -6.78,
-    "rsi": 54.42487,
-    "dist_from_ma20": 0.5778541,
-    "volume_ratio": 0.452104,
-    "macd": {
-     "macd": -2.988186e-10,
-     "signal": -1.732124e-09,
-     "histogram": 1.433306e-09,
-     "crossover": "bull"
-    },
-    "bollinger": {
-     "upper": 3.274514e-06,
-     "lower": 3.128486e-06,
-     "middle": 3.2015e-06,
-     "percent_b": 0.6266886
-    },
-    "score": 35.0,
-    "signals": [
-     {
-      "kind": "bull",
-      "label": "MACD cross UP",
-      "value": "0.0000"
-     }
-    ],
-    "flags": [],
-    "trending": false,
-    "mcap_rank": 41,
-    "volume_24h": 27299030.0,
-    "venue": "Trade Republic (lo stop lo controlli tu: accetta solo ordini a mercato) o Kraken/Binance con ordine stop",
-    "daily": {
-     "breakout20": false,
-     "breakout55": false,
-     "hi20": 3.42e-06,
-     "dist_top20": 5.847953,
-     "ext": 0.2959041,
-     "vr": 0.4227677,
-     "rsi_d": 44.73355,
-     "adx": 28.79998,
-     "bbw_pct": 0.008333333,
-     "accum": 0.7843914,
-     "above_ma50": false,
-     "atr_pct": 5.148029
-    },
-    "signal": null
-   },
-   {
-    "type": "crypto",
-    "symbol": "SPXUSDT",
-    "name": "SPX6900",
-    "price": 0.273974,
-    "change_24h": 4.18033,
-    "change_7d": 7.7544,
-    "rel_7d": 0.0944,
-    "rsi": 61.99442,
-    "dist_from_ma20": 2.658124,
-    "volume_ratio": 0.5678502,
-    "macd": {
-     "macd": 0.003854403,
-     "signal": 0.003632443,
-     "histogram": 0.0002219594,
-     "crossover": "bull"
-    },
-    "bollinger": {
-     "upper": 0.2748819,
-     "lower": 0.2588781,
-     "middle": 0.26688,
-     "percent_b": 0.9448944
-    },
-    "score": 35.0,
-    "signals": [
-     {
-      "kind": "bull",
-      "label": "MACD cross UP",
-      "value": "0.0002"
-     }
-    ],
-    "flags": [
-     {
-      "code": "liquidita",
-      "label": "Liquidità bassa",
-      "value": "3.0M$/24h"
-     }
-    ],
-    "trending": false,
-    "mcap_rank": 126,
-    "volume_24h": 3049463.0,
-    "venue": "Kraken, Binance o altri exchange · imposta subito l'ordine stop",
-    "daily": {
-     "breakout20": false,
-     "breakout55": false,
-     "hi20": 0.2773,
-     "dist_top20": 1.298233,
-     "ext": 9.473432,
-     "vr": 0.8440132,
-     "rsi_d": 55.70854,
-     "adx": 21.7259,
-     "bbw_pct": 0.2166667,
-     "accum": 0.8732786,
-     "above_ma50": false,
-     "atr_pct": 6.818087
-    },
-    "signal": null
-   },
-   {
-    "type": "crypto",
-    "symbol": "ZBCNUSDT",
-    "name": "Zebec Network",
-    "price": 0.00136093,
-    "change_24h": -3.29696,
-    "change_7d": -6.7334,
-    "rel_7d": -14.3934,
-    "rsi": 41.44147,
-    "dist_from_ma20": -3.654384,
-    "volume_ratio": 0.636697,
-    "macd": {
-     "macd": -1.389504e-05,
-     "signal": -6.496013e-06,
-     "histogram": -7.399026e-06,
-     "crossover": null
-    },
-    "bollinger": {
-     "upper": 0.001476978,
-     "lower": 0.001348122,
-     "middle": 0.00141255,
-     "percent_b": 0.1465056
-    },
-    "score": 34.9,
-    "signals": [
-     {
-      "kind": "bull",
-      "label": "Crollo 24h",
-      "value": "-3.30%"
-     },
-     {
-      "kind": "bull",
-      "label": "BB inferiore",
-      "value": "%B 0.15"
-     }
-    ],
-    "flags": [
-     {
-      "code": "liquidita",
-      "label": "Liquidità bassa",
-      "value": "7.3M$/24h"
-     }
-    ],
-    "trending": false,
-    "mcap_rank": 179,
-    "volume_24h": 7264741.0,
-    "venue": "Kraken, Binance o altri exchange · imposta subito l'ordine stop",
-    "daily": {
-     "breakout20": false,
-     "breakout55": false,
-     "hi20": 0.001734,
-     "dist_top20": 21.16494,
-     "ext": -0.7910589,
-     "vr": 0.8087532,
-     "rsi_d": 41.78457,
-     "adx": 19.24318,
-     "bbw_pct": 0.05833333,
-     "accum": 0.6025212,
-     "above_ma50": false,
-     "atr_pct": 8.708054
-    },
-    "signal": null
-   },
-   {
-    "type": "crypto",
-    "symbol": "FFUSDT",
-    "name": "Falcon Finance",
-    "price": 0.03932025,
-    "change_24h": -0.34912,
-    "change_7d": -17.443,
-    "rel_7d": -25.103,
-    "rsi": 33.24069,
-    "dist_from_ma20": -4.892606,
-    "volume_ratio": 0.4115783,
-    "macd": {
-     "macd": -0.00104505,
-     "signal": -0.000937948,
-     "histogram": -0.000107102,
-     "crossover": null
-    },
-    "bollinger": {
-     "upper": 0.04404749,
-     "lower": 0.03863851,
-     "middle": 0.041343,
-     "percent_b": 0.1259928
-    },
-    "score": 34.8,
-    "signals": [
-     {
-      "kind": "bull",
-      "label": "Sotto MA20",
-      "value": "-4.9%"
-     },
-     {
-      "kind": "bull",
-      "label": "BB inferiore",
-      "value": "%B 0.13"
-     }
-    ],
-    "flags": [
-     {
-      "code": "liquidita",
-      "label": "Liquidità bassa",
-      "value": "4.8M$/24h"
-     }
-    ],
-    "trending": false,
-    "mcap_rank": 171,
-    "volume_24h": 4831155.0,
-    "venue": "Kraken, Binance o altri exchange · imposta subito l'ordine stop",
-    "daily": {
-     "breakout20": false,
-     "breakout55": false,
-     "hi20": 0.06583,
-     "dist_top20": 40.27039,
-     "ext": -11.01153,
-     "vr": 0.1338624,
-     "rsi_d": 30.86298,
-     "adx": 22.79962,
-     "bbw_pct": 0.6416667,
-     "accum": 1.360616,
-     "above_ma50": false,
-     "atr_pct": 16.06392
+     "atr_pct": 6.432647
     },
     "signal": null
    },
@@ -1196,24 +1235,24 @@
     "type": "crypto",
     "symbol": "RUNEUSDT",
     "name": "THORChain",
-    "price": 0.491791,
-    "change_24h": 3.76266,
-    "change_7d": 7.885,
-    "rel_7d": 0.225,
-    "rsi": 64.58702,
-    "dist_from_ma20": 2.285982,
-    "volume_ratio": 4.871151,
+    "price": 0.493754,
+    "change_24h": 4.33633,
+    "change_7d": 8.5475,
+    "rel_7d": 1.2733,
+    "rsi": 65.58758,
+    "dist_from_ma20": 2.683581,
+    "volume_ratio": 4.881045,
     "macd": {
-     "macd": 0.007449003,
-     "signal": 0.007157126,
-     "histogram": 0.0002918765,
+     "macd": 0.007528775,
+     "signal": 0.00717308,
+     "histogram": 0.0003556942,
      "crossover": "bull"
     },
     "bollinger": {
-     "upper": 0.4931548,
-     "lower": 0.4684452,
-     "middle": 0.4808,
-     "percent_b": 0.993737
+     "upper": 0.4934083,
+     "lower": 0.4682917,
+     "middle": 0.48085,
+     "percent_b": 1.02356
     },
     "score": 25.5,
     "signals": [
@@ -1225,90 +1264,38 @@
      {
       "kind": "bull",
       "label": "MACD cross UP",
-      "value": "0.0003"
+      "value": "0.0004"
      },
      {
       "kind": "bear",
       "label": "Sopra BB sup",
-      "value": "%B 0.99"
+      "value": "%B 1.02"
      }
     ],
     "flags": [
      {
       "code": "volume_anomalo",
       "label": "Volume anomalo",
-      "value": "85% della cap"
+      "value": "83% della cap"
      }
     ],
     "trending": false,
     "mcap_rank": 163,
-    "volume_24h": 137627300.0,
+    "volume_24h": 134609400.0,
     "venue": "Kraken, Binance o altri exchange · imposta subito l'ordine stop",
     "daily": {
      "breakout20": false,
      "breakout55": false,
      "hi20": 0.497,
-     "dist_top20": 0.804829,
-     "ext": 9.349007,
-     "vr": 2.419141,
-     "rsi_d": 55.19467,
+     "dist_top20": 0.6036217,
+     "ext": 9.55866,
+     "vr": 2.423205,
+     "rsi_d": 55.40155,
      "adx": 12.78913,
      "bbw_pct": 0.275,
-     "accum": 0.2896286,
+     "accum": 0.2897483,
      "above_ma50": false,
-     "atr_pct": 6.155363
-    },
-    "signal": null
-   },
-   {
-    "type": "crypto",
-    "symbol": "ADAUSDT",
-    "name": "Cardano",
-    "price": 0.125815,
-    "change_24h": -1.03453,
-    "change_7d": -4.7491,
-    "rel_7d": -12.4091,
-    "rsi": 42.45074,
-    "dist_from_ma20": -2.40847,
-    "volume_ratio": 0.7010285,
-    "macd": {
-     "macd": -0.0005440356,
-     "signal": -0.0001847341,
-     "histogram": -0.0003593014,
-     "crossover": null
-    },
-    "bollinger": {
-     "upper": 0.1332755,
-     "lower": 0.1245645,
-     "middle": 0.12892,
-     "percent_b": 0.1533121
-    },
-    "score": 25.0,
-    "signals": [
-     {
-      "kind": "bull",
-      "label": "BB inferiore",
-      "value": "%B 0.15"
-     }
-    ],
-    "flags": [],
-    "trending": false,
-    "mcap_rank": 19,
-    "volume_24h": 155664900.0,
-    "venue": "Trade Republic (lo stop lo controlli tu: accetta solo ordini a mercato) o Kraken/Binance con ordine stop",
-    "daily": {
-     "breakout20": false,
-     "breakout55": false,
-     "hi20": 0.155,
-     "dist_top20": 18.77419,
-     "ext": -0.7254376,
-     "vr": 0.5625785,
-     "rsi_d": 42.18534,
-     "adx": 30.29713,
-     "bbw_pct": 0.01666667,
-     "accum": 0.8003319,
-     "above_ma50": false,
-     "atr_pct": 6.932514
+     "atr_pct": 6.142902
     },
     "signal": null
    }
@@ -2455,33 +2442,106 @@
     },
     {
      "type": "crypto",
-     "symbol": "KAIAUSDT",
-     "name": "Kaia",
-     "price": 0.02548164,
-     "change_24h": -5.22507,
-     "change_7d": -5.5669,
-     "rel_7d": -13.2269,
-     "rsi": 36.23084,
-     "dist_from_ma20": -4.261948,
-     "volume_ratio": 1.101923,
+     "symbol": "FFUSDT",
+     "name": "Falcon Finance",
+     "price": 0.0384088,
+     "change_24h": -3.01672,
+     "change_7d": -20.0806,
+     "rel_7d": -27.3548,
+     "rsi": 28.96649,
+     "dist_from_ma20": -6.975708,
+     "volume_ratio": 0.6823406,
      "macd": {
-      "macd": -0.0001552538,
-      "signal": -8.737483e-06,
-      "histogram": -0.0001465163,
+      "macd": -0.001131204,
+      "signal": -0.0009551788,
+      "histogram": -0.0001760251,
       "crossover": null
      },
      "bollinger": {
-      "upper": 0.02754061,
-      "lower": 0.02569139,
-      "middle": 0.026616,
-      "percent_b": -0.1575775
+      "upper": 0.04418897,
+      "lower": 0.03838903,
+      "middle": 0.041289,
+      "percent_b": -0.02569478
      },
-     "score": 74.2,
+     "score": 76.4,
+     "signals": [
+      {
+       "kind": "bull",
+       "label": "RSI ipervenduto",
+       "value": "29.0"
+      },
+      {
+       "kind": "bull",
+       "label": "Crollo 24h",
+       "value": "-3.02%"
+      },
+      {
+       "kind": "bull",
+       "label": "Sotto MA20",
+       "value": "-7.0%"
+      },
+      {
+       "kind": "bull",
+       "label": "Sotto BB inf",
+       "value": "%B -0.03"
+      }
+     ],
+     "flags": [
+      {
+       "code": "liquidita",
+       "label": "Liquidità bassa",
+       "value": "4.6M$/24h"
+      }
+     ],
+     "trending": false,
+     "mcap_rank": 174,
+     "volume_24h": 4590546.0,
+     "venue": "Kraken, Binance o altri exchange · imposta subito l'ordine stop",
+     "daily": {
+      "breakout20": false,
+      "breakout55": false,
+      "hi20": 0.06583,
+      "dist_top20": 41.91098,
+      "ext": -13.34987,
+      "vr": 0.1774698,
+      "rsi_d": 30.06401,
+      "adx": 22.99561,
+      "bbw_pct": 0.6416667,
+      "accum": 1.371616,
+      "above_ma50": false,
+      "atr_pct": 16.77724
+     },
+     "signal": null
+    },
+    {
+     "type": "crypto",
+     "symbol": "KAIAUSDT",
+     "name": "Kaia",
+     "price": 0.02547083,
+     "change_24h": -5.28465,
+     "change_7d": -6.3955,
+     "rel_7d": -13.6697,
+     "rsi": 37.3901,
+     "dist_from_ma20": -4.32413,
+     "volume_ratio": 1.179584,
+     "macd": {
+      "macd": -0.0001456811,
+      "signal": -6.822953e-06,
+      "histogram": -0.0001388582,
+      "crossover": null
+     },
+     "bollinger": {
+      "upper": 0.02751602,
+      "lower": 0.02572798,
+      "middle": 0.026622,
+      "percent_b": -0.1163203
+     },
+     "score": 74.5,
      "signals": [
       {
        "kind": "bull",
        "label": "Crollo 24h",
-       "value": "-5.23%"
+       "value": "-5.28%"
       },
       {
        "kind": "bull",
@@ -2491,159 +2551,33 @@
       {
        "kind": "bull",
        "label": "Sotto BB inf",
-       "value": "%B -0.16"
+       "value": "%B -0.12"
       }
      ],
      "flags": [
       {
        "code": "liquidita",
        "label": "Liquidità bassa",
-       "value": "3.4M$/24h"
+       "value": "3.2M$/24h"
       }
      ],
      "trending": false,
-     "mcap_rank": 159,
-     "volume_24h": 3374415.0,
+     "mcap_rank": 160,
+     "volume_24h": 3246554.0,
      "venue": "Kraken, Binance o altri exchange · imposta subito l'ordine stop",
      "daily": {
       "breakout20": false,
       "breakout55": false,
       "hi20": 0.031,
-      "dist_top20": 18.06452,
-      "ext": -2.581214,
-      "vr": 0.2981118,
-      "rsi_d": 43.30871,
+      "dist_top20": 17.67742,
+      "ext": -2.143487,
+      "vr": 0.3095992,
+      "rsi_d": 43.80254,
       "adx": 18.28309,
       "bbw_pct": 0.3666667,
-      "accum": 0.5501747,
+      "accum": 0.5516188,
       "above_ma50": false,
-      "atr_pct": 7.629432
-     },
-     "signal": null
-    },
-    {
-     "type": "crypto",
-     "symbol": "PEARLUSDT",
-     "name": "Pearl",
-     "price": 1.38,
-     "change_24h": -4.96867,
-     "change_7d": -7.1264,
-     "rel_7d": -14.7864,
-     "rsi": 34.91199,
-     "dist_from_ma20": -3.883323,
-     "volume_ratio": 0.5147479,
-     "macd": {
-      "macd": -0.01315706,
-      "signal": -0.007195127,
-      "histogram": -0.005961932,
-      "crossover": null
-     },
-     "bollinger": {
-      "upper": 1.493535,
-      "lower": 1.377975,
-      "middle": 1.435755,
-      "percent_b": 0.01405828
-     },
-     "score": 64.9,
-     "signals": [
-      {
-       "kind": "bull",
-       "label": "Crollo 24h",
-       "value": "-4.97%"
-      },
-      {
-       "kind": "bull",
-       "label": "Sotto BB inf",
-       "value": "%B 0.01"
-      }
-     ],
-     "flags": [
-      {
-       "code": "liquidita",
-       "label": "Liquidità bassa",
-       "value": "4.7M$/24h"
-      }
-     ],
-     "trending": true,
-     "mcap_rank": 86,
-     "volume_24h": 4734296.0,
-     "venue": "Kraken, Binance o altri exchange · imposta subito l'ordine stop",
-     "daily": {
-      "breakout20": false,
-      "breakout55": false,
-      "hi20": 1.7136,
-      "dist_top20": 18.86671,
-      "ext": -7.850565,
-      "vr": 0.3545603,
-      "rsi_d": 44.79217,
-      "adx": 9.976009,
-      "bbw_pct": null,
-      "accum": null,
-      "above_ma50": null,
-      "atr_pct": 11.72219
-     },
-     "signal": null
-    },
-    {
-     "type": "crypto",
-     "symbol": "GRTUSDT",
-     "name": "The Graph",
-     "price": 0.0137455,
-     "change_24h": -1.76807,
-     "change_7d": -4.9412,
-     "rel_7d": -12.6012,
-     "rsi": 42.71568,
-     "dist_from_ma20": -2.254222,
-     "volume_ratio": 1.912547,
-     "macd": {
-      "macd": -2.072863e-05,
-      "signal": 7.940333e-06,
-      "histogram": -2.866896e-05,
-      "crossover": null
-     },
-     "bollinger": {
-      "upper": 0.0143947,
-      "lower": 0.0137303,
-      "middle": 0.0140625,
-      "percent_b": 0.02964689
-     },
-     "score": 58.0,
-     "signals": [
-      {
-       "kind": "bull",
-       "label": "Volume 1.9x",
-       "value": ""
-      },
-      {
-       "kind": "bull",
-       "label": "Sotto BB inf",
-       "value": "%B 0.03"
-      }
-     ],
-     "flags": [
-      {
-       "code": "liquidita",
-       "label": "Liquidità bassa",
-       "value": "5.5M$/24h"
-      }
-     ],
-     "trending": false,
-     "mcap_rank": 168,
-     "volume_24h": 5458017.0,
-     "venue": "Kraken, Binance o altri exchange · imposta subito l'ordine stop",
-     "daily": {
-      "breakout20": false,
-      "breakout55": false,
-      "hi20": 0.01544,
-      "dist_top20": 10.9456,
-      "ext": -2.706528,
-      "vr": 2.448492,
-      "rsi_d": 40.85748,
-      "adx": 21.93938,
-      "bbw_pct": 0.008333333,
-      "accum": 0.7027857,
-      "above_ma50": false,
-      "atr_pct": 6.470074
+      "atr_pct": 7.593557
      },
      "signal": null
     },
@@ -2706,58 +2640,168 @@
     },
     {
      "type": "crypto",
-     "symbol": "VVVUSDT",
-     "name": "Venice Token",
-     "price": 32.13,
-     "change_24h": -3.69786,
-     "change_7d": 0.0745,
-     "rel_7d": -7.5855,
-     "rsi": 49.66194,
-     "dist_from_ma20": -1.95875,
-     "volume_ratio": 0.5645007,
+     "symbol": "PEARLUSDT",
+     "name": "Pearl",
+     "price": 1.39,
+     "change_24h": -4.41278,
+     "change_7d": -6.9718,
+     "rel_7d": -14.246,
+     "rsi": 36.54038,
+     "dist_from_ma20": -3.208061,
+     "volume_ratio": 0.6626403,
      "macd": {
-      "macd": 0.3899987,
-      "signal": 0.6124061,
-      "histogram": -0.2224073,
+      "macd": -0.01265449,
+      "signal": -0.007094614,
+      "histogram": -0.005559881,
       "crossover": null
      },
      "bollinger": {
-      "upper": 33.68417,
-      "lower": 31.85967,
-      "middle": 32.77192,
-      "percent_b": 0.1330933
+      "upper": 1.492678,
+      "lower": 1.379462,
+      "middle": 1.43607,
+      "percent_b": 0.05686771
      },
-     "score": 36.1,
+     "score": 38.2,
      "signals": [
       {
        "kind": "bull",
        "label": "Crollo 24h",
-       "value": "-3.70%"
+       "value": "-4.41%"
       },
       {
        "kind": "bull",
        "label": "BB inferiore",
-       "value": "%B 0.13"
+       "value": "%B 0.06"
       }
      ],
-     "flags": [],
-     "trending": false,
-     "mcap_rank": 48,
-     "volume_24h": 26860020.0,
+     "flags": [
+      {
+       "code": "liquidita",
+       "label": "Liquidità bassa",
+       "value": "4.9M$/24h"
+      }
+     ],
+     "trending": true,
+     "mcap_rank": 86,
+     "volume_24h": 4856667.0,
      "venue": "Kraken, Binance o altri exchange · imposta subito l'ordine stop",
      "daily": {
       "breakout20": false,
       "breakout55": false,
-      "hi20": 34.5274,
-      "dist_top20": 6.955635,
-      "ext": 18.11199,
-      "vr": 0.4908044,
-      "rsi_d": 63.18234,
-      "adx": 30.48505,
-      "bbw_pct": 0.8666667,
-      "accum": 0.7482019,
-      "above_ma50": true,
-      "atr_pct": 8.312311
+      "hi20": 1.7136,
+      "dist_top20": 18.76751,
+      "ext": -7.743086,
+      "vr": 0.4044977,
+      "rsi_d": 44.85865,
+      "adx": 9.976009,
+      "bbw_pct": null,
+      "accum": null,
+      "above_ma50": null,
+      "atr_pct": 11.70788
+     },
+     "signal": null
+    },
+    {
+     "type": "crypto",
+     "symbol": "ETHUSDT",
+     "name": "Ethereum",
+     "price": 1606.39,
+     "change_24h": 1.8528,
+     "change_7d": 4.1249,
+     "rel_7d": -3.1493,
+     "rsi": 63.31341,
+     "dist_from_ma20": 1.715414,
+     "volume_ratio": 0.5615319,
+     "macd": {
+      "macd": 17.97007,
+      "signal": 17.30393,
+      "histogram": 0.6661435,
+      "crossover": "bull"
+     },
+     "bollinger": {
+      "upper": 1613.81,
+      "lower": 1544.787,
+      "middle": 1579.299,
+      "percent_b": 0.9405999
+     },
+     "score": 35.0,
+     "signals": [
+      {
+       "kind": "bull",
+       "label": "MACD cross UP",
+       "value": "0.6661"
+      }
+     ],
+     "flags": [],
+     "trending": false,
+     "mcap_rank": 2,
+     "volume_24h": 4877326000.0,
+     "venue": "Trade Republic (lo stop lo controlli tu: accetta solo ordini a mercato) o Kraken/Binance con ordine stop",
+     "daily": {
+      "breakout20": false,
+      "breakout55": false,
+      "hi20": 1625.73,
+      "dist_top20": 0.9854035,
+      "ext": 7.846763,
+      "vr": 0.4277846,
+      "rsi_d": 54.98475,
+      "adx": 24.24291,
+      "bbw_pct": 0.6083333,
+      "accum": 0.7856143,
+      "above_ma50": false,
+      "atr_pct": 5.595972
+     },
+     "signal": null
+    },
+    {
+     "type": "crypto",
+     "symbol": "HBARUSDT",
+     "name": "Hedera",
+     "price": 0.04740937,
+     "change_24h": 2.06687,
+     "change_7d": 0.4641,
+     "rel_7d": -6.8101,
+     "rsi": 56.23037,
+     "dist_from_ma20": 0.403164,
+     "volume_ratio": 0.5807512,
+     "macd": {
+      "macd": 0.0001623331,
+      "signal": 0.0001604649,
+      "histogram": 1.868215e-06,
+      "crossover": "bull"
+     },
+     "bollinger": {
+      "upper": 0.04846643,
+      "lower": 0.04597157,
+      "middle": 0.047219,
+      "percent_b": 0.6126318
+     },
+     "score": 35.0,
+     "signals": [
+      {
+       "kind": "bull",
+       "label": "MACD cross UP",
+       "value": "0.0000"
+      }
+     ],
+     "flags": [],
+     "trending": false,
+     "mcap_rank": 39,
+     "volume_24h": 24424230.0,
+     "venue": "Kraken, Binance o altri exchange · imposta subito l'ordine stop",
+     "daily": {
+      "breakout20": false,
+      "breakout55": false,
+      "hi20": 0.05124,
+      "dist_top20": 7.279469,
+      "ext": 1.473729,
+      "vr": 0.4068686,
+      "rsi_d": 46.70438,
+      "adx": 32.38541,
+      "bbw_pct": 0.008333333,
+      "accum": 0.7174661,
+      "above_ma50": false,
+      "atr_pct": 6.096405
      },
      "signal": null
     },
@@ -2765,24 +2809,24 @@
      "type": "crypto",
      "symbol": "SHIBUSDT",
      "name": "Shiba Inu",
-     "price": 3.22e-06,
-     "change_24h": 1.88355,
-     "change_7d": 0.88,
-     "rel_7d": -6.78,
-     "rsi": 54.42487,
-     "dist_from_ma20": 0.5778541,
-     "volume_ratio": 0.452104,
+     "price": 3.23e-06,
+     "change_24h": 2.16148,
+     "change_7d": 1.4144,
+     "rel_7d": -5.8598,
+     "rsi": 55.76148,
+     "dist_from_ma20": 0.8744535,
+     "volume_ratio": 0.4961713,
      "macd": {
-      "macd": -2.988186e-10,
-      "signal": -1.732124e-09,
-      "histogram": 1.433306e-09,
+      "macd": 4.989022e-10,
+      "signal": -1.57258e-09,
+      "histogram": 2.071482e-09,
       "crossover": "bull"
      },
      "bollinger": {
-      "upper": 3.274514e-06,
-      "lower": 3.128486e-06,
-      "middle": 3.2015e-06,
-      "percent_b": 0.6266886
+      "upper": 3.275648e-06,
+      "lower": 3.128352e-06,
+      "middle": 3.202e-06,
+      "percent_b": 0.6900939
      },
      "score": 35.0,
      "signals": [
@@ -2795,46 +2839,98 @@
      "flags": [],
      "trending": false,
      "mcap_rank": 41,
-     "volume_24h": 27299030.0,
+     "volume_24h": 27716300.0,
      "venue": "Trade Republic (lo stop lo controlli tu: accetta solo ordini a mercato) o Kraken/Binance con ordine stop",
      "daily": {
       "breakout20": false,
       "breakout55": false,
       "hi20": 3.42e-06,
-      "dist_top20": 5.847953,
-      "ext": 0.2959041,
-      "vr": 0.4227677,
-      "rsi_d": 44.73355,
-      "adx": 28.79998,
+      "dist_top20": 5.555556,
+      "ext": 0.591716,
+      "vr": 0.4447992,
+      "rsi_d": 45.28884,
+      "adx": 28.61664,
       "bbw_pct": 0.008333333,
-      "accum": 0.7843914,
+      "accum": 0.786059,
       "above_ma50": false,
-      "atr_pct": 5.148029
+      "atr_pct": 5.17632
      },
      "signal": null
     },
     {
      "type": "crypto",
-     "symbol": "SPXUSDT",
-     "name": "SPX6900",
-     "price": 0.273974,
-     "change_24h": 4.18033,
-     "change_7d": 7.7544,
-     "rel_7d": 0.0944,
-     "rsi": 61.99442,
-     "dist_from_ma20": 2.658124,
-     "volume_ratio": 0.5678502,
+     "symbol": "ICPUSDT",
+     "name": "Internet Computer",
+     "price": 1.44,
+     "change_24h": 1.90293,
+     "change_7d": -4.2195,
+     "rel_7d": -11.4937,
+     "rsi": 50.24756,
+     "dist_from_ma20": -0.3908277,
+     "volume_ratio": 0.6217327,
      "macd": {
-      "macd": 0.003854403,
-      "signal": 0.003632443,
-      "histogram": 0.0002219594,
+      "macd": -0.004906151,
+      "signal": -0.005177984,
+      "histogram": 0.000271833,
       "crossover": "bull"
      },
      "bollinger": {
-      "upper": 0.2748819,
-      "lower": 0.2588781,
-      "middle": 0.26688,
-      "percent_b": 0.9448944
+      "upper": 1.488313,
+      "lower": 1.402987,
+      "middle": 1.44565,
+      "percent_b": 0.4806623
+     },
+     "score": 35.0,
+     "signals": [
+      {
+       "kind": "bull",
+       "label": "MACD cross UP",
+       "value": "0.0003"
+      }
+     ],
+     "flags": [],
+     "trending": false,
+     "mcap_rank": 69,
+     "volume_24h": 24994440.0,
+     "venue": "Kraken, Binance o altri exchange · imposta subito l'ordine stop",
+     "daily": {
+      "breakout20": false,
+      "breakout55": false,
+      "hi20": 1.676,
+      "dist_top20": 13.84248,
+      "ext": -2.197839,
+      "vr": 0.6746434,
+      "rsi_d": 39.52451,
+      "adx": 34.50699,
+      "bbw_pct": 0.025,
+      "accum": 0.6235154,
+      "above_ma50": false,
+      "atr_pct": 7.373104
+     },
+     "signal": null
+    },
+    {
+     "type": "crypto",
+     "symbol": "ZROUSDT",
+     "name": "LayerZero",
+     "price": 0.622158,
+     "change_24h": 0.42127,
+     "change_7d": -11.6317,
+     "rel_7d": -18.9059,
+     "rsi": 46.8639,
+     "dist_from_ma20": -1.213401,
+     "volume_ratio": 0.5473655,
+     "macd": {
+      "macd": -0.006083332,
+      "signal": -0.006320277,
+      "histogram": 0.0002369448,
+      "crossover": "bull"
+     },
+     "bollinger": {
+      "upper": 0.6578899,
+      "lower": 0.6017101,
+      "middle": 0.6298,
+      "percent_b": 0.3967599
      },
      "score": 35.0,
      "signals": [
@@ -2844,134 +2940,24 @@
        "value": "0.0002"
       }
      ],
-     "flags": [
-      {
-       "code": "liquidita",
-       "label": "Liquidità bassa",
-       "value": "3.0M$/24h"
-      }
-     ],
+     "flags": [],
      "trending": false,
-     "mcap_rank": 126,
-     "volume_24h": 3049463.0,
+     "mcap_rank": 101,
+     "volume_24h": 20777950.0,
      "venue": "Kraken, Binance o altri exchange · imposta subito l'ordine stop",
      "daily": {
       "breakout20": false,
       "breakout55": false,
-      "hi20": 0.2773,
-      "dist_top20": 1.298233,
-      "ext": 9.473432,
-      "vr": 0.8440132,
-      "rsi_d": 55.70854,
-      "adx": 21.7259,
-      "bbw_pct": 0.2166667,
-      "accum": 0.8732786,
+      "hi20": 0.755,
+      "dist_top20": 17.08609,
+      "ext": -3.677489,
+      "vr": 0.4356379,
+      "rsi_d": 35.57071,
+      "adx": 31.93353,
+      "bbw_pct": 0.01666667,
+      "accum": 0.5350246,
       "above_ma50": false,
-      "atr_pct": 6.818087
-     },
-     "signal": null
-    },
-    {
-     "type": "stock",
-     "symbol": "AAPL",
-     "name": "Apple",
-     "price": 345.67,
-     "change_24h": 0.9461849,
-     "change_7d": 5.153166,
-     "rel_7d": 1.884912,
-     "rsi": 53.08227,
-     "dist_from_ma20": 0.6563502,
-     "volume_ratio": 0.4981487,
-     "macd": {
-      "macd": -1.980863,
-      "signal": -2.39803,
-      "histogram": 0.4171664,
-      "crossover": "bull"
-     },
-     "bollinger": {
-      "upper": 361.5076,
-      "lower": 325.3244,
-      "middle": 343.416,
-      "percent_b": 0.5622943
-     },
-     "score": 35.0,
-     "signals": [
-      {
-       "kind": "bull",
-       "label": "MACD cross UP",
-       "value": "0.4172"
-      }
-     ],
-     "flags": [],
-     "trending": false,
-     "mcap_rank": null,
-     "volume_24h": null,
-     "venue": "Trade Republic",
-     "daily": {
-      "breakout20": false,
-      "breakout55": false,
-      "hi20": 359.5,
-      "dist_top20": 3.847006,
-      "ext": 0.6563502,
-      "vr": 0.5303279,
-      "rsi_d": 53.08227,
-      "adx": 15.77174,
-      "bbw_pct": 0.625,
-      "accum": 1.159831,
-      "above_ma50": true,
-      "atr_pct": 1.917669
-     },
-     "signal": null
-    },
-    {
-     "type": "stock",
-     "symbol": "SIE.DE",
-     "name": "Siemens",
-     "price": 263.55,
-     "change_24h": 1.48247,
-     "change_7d": 7.330476,
-     "rel_7d": 3.927722,
-     "rsi": 52.64908,
-     "dist_from_ma20": 1.670391,
-     "volume_ratio": 0.7876004,
-     "macd": {
-      "macd": -1.753522,
-      "signal": -2.243776,
-      "histogram": 0.4902547,
-      "crossover": "bull"
-     },
-     "bollinger": {
-      "upper": 271.9184,
-      "lower": 246.5216,
-      "middle": 259.22,
-      "percent_b": 0.670494
-     },
-     "score": 35.0,
-     "signals": [
-      {
-       "kind": "bull",
-       "label": "MACD cross UP",
-       "value": "0.4903"
-      }
-     ],
-     "flags": [],
-     "trending": false,
-     "mcap_rank": null,
-     "volume_24h": null,
-     "venue": "Trade Republic",
-     "daily": {
-      "breakout20": false,
-      "breakout55": false,
-      "hi20": 270.45,
-      "dist_top20": 2.551312,
-      "ext": 1.670391,
-      "vr": 0.866136,
-      "rsi_d": 52.64908,
-      "adx": 12.01164,
-      "bbw_pct": 0.5833333,
-      "accum": 1.122946,
-      "above_ma50": false,
-      "atr_pct": 2.531288
+      "atr_pct": 11.44169
      },
      "signal": null
     }
@@ -2979,33 +2965,106 @@
    "crypto": [
     {
      "type": "crypto",
-     "symbol": "KAIAUSDT",
-     "name": "Kaia",
-     "price": 0.02548164,
-     "change_24h": -5.22507,
-     "change_7d": -5.5669,
-     "rel_7d": -13.2269,
-     "rsi": 36.23084,
-     "dist_from_ma20": -4.261948,
-     "volume_ratio": 1.101923,
+     "symbol": "FFUSDT",
+     "name": "Falcon Finance",
+     "price": 0.0384088,
+     "change_24h": -3.01672,
+     "change_7d": -20.0806,
+     "rel_7d": -27.3548,
+     "rsi": 28.96649,
+     "dist_from_ma20": -6.975708,
+     "volume_ratio": 0.6823406,
      "macd": {
-      "macd": -0.0001552538,
-      "signal": -8.737483e-06,
-      "histogram": -0.0001465163,
+      "macd": -0.001131204,
+      "signal": -0.0009551788,
+      "histogram": -0.0001760251,
       "crossover": null
      },
      "bollinger": {
-      "upper": 0.02754061,
-      "lower": 0.02569139,
-      "middle": 0.026616,
-      "percent_b": -0.1575775
+      "upper": 0.04418897,
+      "lower": 0.03838903,
+      "middle": 0.041289,
+      "percent_b": -0.02569478
      },
-     "score": 74.2,
+     "score": 76.4,
+     "signals": [
+      {
+       "kind": "bull",
+       "label": "RSI ipervenduto",
+       "value": "29.0"
+      },
+      {
+       "kind": "bull",
+       "label": "Crollo 24h",
+       "value": "-3.02%"
+      },
+      {
+       "kind": "bull",
+       "label": "Sotto MA20",
+       "value": "-7.0%"
+      },
+      {
+       "kind": "bull",
+       "label": "Sotto BB inf",
+       "value": "%B -0.03"
+      }
+     ],
+     "flags": [
+      {
+       "code": "liquidita",
+       "label": "Liquidità bassa",
+       "value": "4.6M$/24h"
+      }
+     ],
+     "trending": false,
+     "mcap_rank": 174,
+     "volume_24h": 4590546.0,
+     "venue": "Kraken, Binance o altri exchange · imposta subito l'ordine stop",
+     "daily": {
+      "breakout20": false,
+      "breakout55": false,
+      "hi20": 0.06583,
+      "dist_top20": 41.91098,
+      "ext": -13.34987,
+      "vr": 0.1774698,
+      "rsi_d": 30.06401,
+      "adx": 22.99561,
+      "bbw_pct": 0.6416667,
+      "accum": 1.371616,
+      "above_ma50": false,
+      "atr_pct": 16.77724
+     },
+     "signal": null
+    },
+    {
+     "type": "crypto",
+     "symbol": "KAIAUSDT",
+     "name": "Kaia",
+     "price": 0.02547083,
+     "change_24h": -5.28465,
+     "change_7d": -6.3955,
+     "rel_7d": -13.6697,
+     "rsi": 37.3901,
+     "dist_from_ma20": -4.32413,
+     "volume_ratio": 1.179584,
+     "macd": {
+      "macd": -0.0001456811,
+      "signal": -6.822953e-06,
+      "histogram": -0.0001388582,
+      "crossover": null
+     },
+     "bollinger": {
+      "upper": 0.02751602,
+      "lower": 0.02572798,
+      "middle": 0.026622,
+      "percent_b": -0.1163203
+     },
+     "score": 74.5,
      "signals": [
       {
        "kind": "bull",
        "label": "Crollo 24h",
-       "value": "-5.23%"
+       "value": "-5.28%"
       },
       {
        "kind": "bull",
@@ -3015,33 +3074,33 @@
       {
        "kind": "bull",
        "label": "Sotto BB inf",
-       "value": "%B -0.16"
+       "value": "%B -0.12"
       }
      ],
      "flags": [
       {
        "code": "liquidita",
        "label": "Liquidità bassa",
-       "value": "3.4M$/24h"
+       "value": "3.2M$/24h"
       }
      ],
      "trending": false,
-     "mcap_rank": 159,
-     "volume_24h": 3374415.0,
+     "mcap_rank": 160,
+     "volume_24h": 3246554.0,
      "venue": "Kraken, Binance o altri exchange · imposta subito l'ordine stop",
      "daily": {
       "breakout20": false,
       "breakout55": false,
       "hi20": 0.031,
-      "dist_top20": 18.06452,
-      "ext": -2.581214,
-      "vr": 0.2981118,
-      "rsi_d": 43.30871,
+      "dist_top20": 17.67742,
+      "ext": -2.143487,
+      "vr": 0.3095992,
+      "rsi_d": 43.80254,
       "adx": 18.28309,
       "bbw_pct": 0.3666667,
-      "accum": 0.5501747,
+      "accum": 0.5516188,
       "above_ma50": false,
-      "atr_pct": 7.629432
+      "atr_pct": 7.593557
      },
      "signal": null
     },
@@ -3049,62 +3108,322 @@
      "type": "crypto",
      "symbol": "PEARLUSDT",
      "name": "Pearl",
-     "price": 1.38,
-     "change_24h": -4.96867,
-     "change_7d": -7.1264,
-     "rel_7d": -14.7864,
-     "rsi": 34.91199,
-     "dist_from_ma20": -3.883323,
-     "volume_ratio": 0.5147479,
+     "price": 1.39,
+     "change_24h": -4.41278,
+     "change_7d": -6.9718,
+     "rel_7d": -14.246,
+     "rsi": 36.54038,
+     "dist_from_ma20": -3.208061,
+     "volume_ratio": 0.6626403,
      "macd": {
-      "macd": -0.01315706,
-      "signal": -0.007195127,
-      "histogram": -0.005961932,
+      "macd": -0.01265449,
+      "signal": -0.007094614,
+      "histogram": -0.005559881,
       "crossover": null
      },
      "bollinger": {
-      "upper": 1.493535,
-      "lower": 1.377975,
-      "middle": 1.435755,
-      "percent_b": 0.01405828
+      "upper": 1.492678,
+      "lower": 1.379462,
+      "middle": 1.43607,
+      "percent_b": 0.05686771
      },
-     "score": 64.9,
+     "score": 38.2,
      "signals": [
       {
        "kind": "bull",
        "label": "Crollo 24h",
-       "value": "-4.97%"
+       "value": "-4.41%"
       },
       {
        "kind": "bull",
-       "label": "Sotto BB inf",
-       "value": "%B 0.01"
+       "label": "BB inferiore",
+       "value": "%B 0.06"
       }
      ],
      "flags": [
       {
        "code": "liquidita",
        "label": "Liquidità bassa",
-       "value": "4.7M$/24h"
+       "value": "4.9M$/24h"
       }
      ],
      "trending": true,
      "mcap_rank": 86,
-     "volume_24h": 4734296.0,
+     "volume_24h": 4856667.0,
      "venue": "Kraken, Binance o altri exchange · imposta subito l'ordine stop",
      "daily": {
       "breakout20": false,
       "breakout55": false,
       "hi20": 1.7136,
-      "dist_top20": 18.86671,
-      "ext": -7.850565,
-      "vr": 0.3545603,
-      "rsi_d": 44.79217,
+      "dist_top20": 18.76751,
+      "ext": -7.743086,
+      "vr": 0.4044977,
+      "rsi_d": 44.85865,
       "adx": 9.976009,
       "bbw_pct": null,
       "accum": null,
       "above_ma50": null,
-      "atr_pct": 11.72219
+      "atr_pct": 11.70788
+     },
+     "signal": null
+    },
+    {
+     "type": "crypto",
+     "symbol": "ETHUSDT",
+     "name": "Ethereum",
+     "price": 1606.39,
+     "change_24h": 1.8528,
+     "change_7d": 4.1249,
+     "rel_7d": -3.1493,
+     "rsi": 63.31341,
+     "dist_from_ma20": 1.715414,
+     "volume_ratio": 0.5615319,
+     "macd": {
+      "macd": 17.97007,
+      "signal": 17.30393,
+      "histogram": 0.6661435,
+      "crossover": "bull"
+     },
+     "bollinger": {
+      "upper": 1613.81,
+      "lower": 1544.787,
+      "middle": 1579.299,
+      "percent_b": 0.9405999
+     },
+     "score": 35.0,
+     "signals": [
+      {
+       "kind": "bull",
+       "label": "MACD cross UP",
+       "value": "0.6661"
+      }
+     ],
+     "flags": [],
+     "trending": false,
+     "mcap_rank": 2,
+     "volume_24h": 4877326000.0,
+     "venue": "Trade Republic (lo stop lo controlli tu: accetta solo ordini a mercato) o Kraken/Binance con ordine stop",
+     "daily": {
+      "breakout20": false,
+      "breakout55": false,
+      "hi20": 1625.73,
+      "dist_top20": 0.9854035,
+      "ext": 7.846763,
+      "vr": 0.4277846,
+      "rsi_d": 54.98475,
+      "adx": 24.24291,
+      "bbw_pct": 0.6083333,
+      "accum": 0.7856143,
+      "above_ma50": false,
+      "atr_pct": 5.595972
+     },
+     "signal": null
+    },
+    {
+     "type": "crypto",
+     "symbol": "HBARUSDT",
+     "name": "Hedera",
+     "price": 0.04740937,
+     "change_24h": 2.06687,
+     "change_7d": 0.4641,
+     "rel_7d": -6.8101,
+     "rsi": 56.23037,
+     "dist_from_ma20": 0.403164,
+     "volume_ratio": 0.5807512,
+     "macd": {
+      "macd": 0.0001623331,
+      "signal": 0.0001604649,
+      "histogram": 1.868215e-06,
+      "crossover": "bull"
+     },
+     "bollinger": {
+      "upper": 0.04846643,
+      "lower": 0.04597157,
+      "middle": 0.047219,
+      "percent_b": 0.6126318
+     },
+     "score": 35.0,
+     "signals": [
+      {
+       "kind": "bull",
+       "label": "MACD cross UP",
+       "value": "0.0000"
+      }
+     ],
+     "flags": [],
+     "trending": false,
+     "mcap_rank": 39,
+     "volume_24h": 24424230.0,
+     "venue": "Kraken, Binance o altri exchange · imposta subito l'ordine stop",
+     "daily": {
+      "breakout20": false,
+      "breakout55": false,
+      "hi20": 0.05124,
+      "dist_top20": 7.279469,
+      "ext": 1.473729,
+      "vr": 0.4068686,
+      "rsi_d": 46.70438,
+      "adx": 32.38541,
+      "bbw_pct": 0.008333333,
+      "accum": 0.7174661,
+      "above_ma50": false,
+      "atr_pct": 6.096405
+     },
+     "signal": null
+    },
+    {
+     "type": "crypto",
+     "symbol": "SHIBUSDT",
+     "name": "Shiba Inu",
+     "price": 3.23e-06,
+     "change_24h": 2.16148,
+     "change_7d": 1.4144,
+     "rel_7d": -5.8598,
+     "rsi": 55.76148,
+     "dist_from_ma20": 0.8744535,
+     "volume_ratio": 0.4961713,
+     "macd": {
+      "macd": 4.989022e-10,
+      "signal": -1.57258e-09,
+      "histogram": 2.071482e-09,
+      "crossover": "bull"
+     },
+     "bollinger": {
+      "upper": 3.275648e-06,
+      "lower": 3.128352e-06,
+      "middle": 3.202e-06,
+      "percent_b": 0.6900939
+     },
+     "score": 35.0,
+     "signals": [
+      {
+       "kind": "bull",
+       "label": "MACD cross UP",
+       "value": "0.0000"
+      }
+     ],
+     "flags": [],
+     "trending": false,
+     "mcap_rank": 41,
+     "volume_24h": 27716300.0,
+     "venue": "Trade Republic (lo stop lo controlli tu: accetta solo ordini a mercato) o Kraken/Binance con ordine stop",
+     "daily": {
+      "breakout20": false,
+      "breakout55": false,
+      "hi20": 3.42e-06,
+      "dist_top20": 5.555556,
+      "ext": 0.591716,
+      "vr": 0.4447992,
+      "rsi_d": 45.28884,
+      "adx": 28.61664,
+      "bbw_pct": 0.008333333,
+      "accum": 0.786059,
+      "above_ma50": false,
+      "atr_pct": 5.17632
+     },
+     "signal": null
+    },
+    {
+     "type": "crypto",
+     "symbol": "ICPUSDT",
+     "name": "Internet Computer",
+     "price": 1.44,
+     "change_24h": 1.90293,
+     "change_7d": -4.2195,
+     "rel_7d": -11.4937,
+     "rsi": 50.24756,
+     "dist_from_ma20": -0.3908277,
+     "volume_ratio": 0.6217327,
+     "macd": {
+      "macd": -0.004906151,
+      "signal": -0.005177984,
+      "histogram": 0.000271833,
+      "crossover": "bull"
+     },
+     "bollinger": {
+      "upper": 1.488313,
+      "lower": 1.402987,
+      "middle": 1.44565,
+      "percent_b": 0.4806623
+     },
+     "score": 35.0,
+     "signals": [
+      {
+       "kind": "bull",
+       "label": "MACD cross UP",
+       "value": "0.0003"
+      }
+     ],
+     "flags": [],
+     "trending": false,
+     "mcap_rank": 69,
+     "volume_24h": 24994440.0,
+     "venue": "Kraken, Binance o altri exchange · imposta subito l'ordine stop",
+     "daily": {
+      "breakout20": false,
+      "breakout55": false,
+      "hi20": 1.676,
+      "dist_top20": 13.84248,
+      "ext": -2.197839,
+      "vr": 0.6746434,
+      "rsi_d": 39.52451,
+      "adx": 34.50699,
+      "bbw_pct": 0.025,
+      "accum": 0.6235154,
+      "above_ma50": false,
+      "atr_pct": 7.373104
+     },
+     "signal": null
+    },
+    {
+     "type": "crypto",
+     "symbol": "ZROUSDT",
+     "name": "LayerZero",
+     "price": 0.622158,
+     "change_24h": 0.42127,
+     "change_7d": -11.6317,
+     "rel_7d": -18.9059,
+     "rsi": 46.8639,
+     "dist_from_ma20": -1.213401,
+     "volume_ratio": 0.5473655,
+     "macd": {
+      "macd": -0.006083332,
+      "signal": -0.006320277,
+      "histogram": 0.0002369448,
+      "crossover": "bull"
+     },
+     "bollinger": {
+      "upper": 0.6578899,
+      "lower": 0.6017101,
+      "middle": 0.6298,
+      "percent_b": 0.3967599
+     },
+     "score": 35.0,
+     "signals": [
+      {
+       "kind": "bull",
+       "label": "MACD cross UP",
+       "value": "0.0002"
+      }
+     ],
+     "flags": [],
+     "trending": false,
+     "mcap_rank": 101,
+     "volume_24h": 20777950.0,
+     "venue": "Kraken, Binance o altri exchange · imposta subito l'ordine stop",
+     "daily": {
+      "breakout20": false,
+      "breakout55": false,
+      "hi20": 0.755,
+      "dist_top20": 17.08609,
+      "ext": -3.677489,
+      "vr": 0.4356379,
+      "rsi_d": 35.57071,
+      "adx": 31.93353,
+      "bbw_pct": 0.01666667,
+      "accum": 0.5350246,
+      "above_ma50": false,
+      "atr_pct": 11.44169
      },
      "signal": null
     },
@@ -3112,36 +3431,36 @@
      "type": "crypto",
      "symbol": "GRTUSDT",
      "name": "The Graph",
-     "price": 0.0137455,
-     "change_24h": -1.76807,
-     "change_7d": -4.9412,
-     "rel_7d": -12.6012,
-     "rsi": 42.71568,
-     "dist_from_ma20": -2.254222,
-     "volume_ratio": 1.912547,
+     "price": 0.01379527,
+     "change_24h": -1.36435,
+     "change_7d": -4.3381,
+     "rel_7d": -11.6123,
+     "rsi": 44.76361,
+     "dist_from_ma20": -1.928198,
+     "volume_ratio": 1.961488,
      "macd": {
-      "macd": -2.072863e-05,
-      "signal": 7.940333e-06,
-      "histogram": -2.866896e-05,
+      "macd": -1.434686e-05,
+      "signal": 9.216686e-06,
+      "histogram": -2.356355e-05,
       "crossover": null
      },
      "bollinger": {
-      "upper": 0.0143947,
-      "lower": 0.0137303,
-      "middle": 0.0140625,
-      "percent_b": 0.02964689
+      "upper": 0.0143852,
+      "lower": 0.0137478,
+      "middle": 0.0140665,
+      "percent_b": 0.1289638
      },
-     "score": 58.0,
+     "score": 33.2,
      "signals": [
       {
        "kind": "bull",
-       "label": "Volume 1.9x",
+       "label": "Volume 2.0x",
        "value": ""
       },
       {
        "kind": "bull",
-       "label": "Sotto BB inf",
-       "value": "%B 0.03"
+       "label": "BB inferiore",
+       "value": "%B 0.13"
       }
      ],
      "flags": [
@@ -3153,314 +3472,21 @@
      ],
      "trending": false,
      "mcap_rank": 168,
-     "volume_24h": 5458017.0,
+     "volume_24h": 5537578.0,
      "venue": "Kraken, Binance o altri exchange · imposta subito l'ordine stop",
      "daily": {
       "breakout20": false,
       "breakout55": false,
       "hi20": 0.01544,
-      "dist_top20": 10.9456,
-      "ext": -2.706528,
-      "vr": 2.448492,
-      "rsi_d": 40.85748,
+      "dist_top20": 10.42746,
+      "ext": -2.168146,
+      "vr": 2.477276,
+      "rsi_d": 41.5019,
       "adx": 21.93938,
       "bbw_pct": 0.008333333,
-      "accum": 0.7027857,
+      "accum": 0.7044518,
       "above_ma50": false,
-      "atr_pct": 6.470074
-     },
-     "signal": null
-    },
-    {
-     "type": "crypto",
-     "symbol": "VVVUSDT",
-     "name": "Venice Token",
-     "price": 32.13,
-     "change_24h": -3.69786,
-     "change_7d": 0.0745,
-     "rel_7d": -7.5855,
-     "rsi": 49.66194,
-     "dist_from_ma20": -1.95875,
-     "volume_ratio": 0.5645007,
-     "macd": {
-      "macd": 0.3899987,
-      "signal": 0.6124061,
-      "histogram": -0.2224073,
-      "crossover": null
-     },
-     "bollinger": {
-      "upper": 33.68417,
-      "lower": 31.85967,
-      "middle": 32.77192,
-      "percent_b": 0.1330933
-     },
-     "score": 36.1,
-     "signals": [
-      {
-       "kind": "bull",
-       "label": "Crollo 24h",
-       "value": "-3.70%"
-      },
-      {
-       "kind": "bull",
-       "label": "BB inferiore",
-       "value": "%B 0.13"
-      }
-     ],
-     "flags": [],
-     "trending": false,
-     "mcap_rank": 48,
-     "volume_24h": 26860020.0,
-     "venue": "Kraken, Binance o altri exchange · imposta subito l'ordine stop",
-     "daily": {
-      "breakout20": false,
-      "breakout55": false,
-      "hi20": 34.5274,
-      "dist_top20": 6.955635,
-      "ext": 18.11199,
-      "vr": 0.4908044,
-      "rsi_d": 63.18234,
-      "adx": 30.48505,
-      "bbw_pct": 0.8666667,
-      "accum": 0.7482019,
-      "above_ma50": true,
-      "atr_pct": 8.312311
-     },
-     "signal": null
-    },
-    {
-     "type": "crypto",
-     "symbol": "SHIBUSDT",
-     "name": "Shiba Inu",
-     "price": 3.22e-06,
-     "change_24h": 1.88355,
-     "change_7d": 0.88,
-     "rel_7d": -6.78,
-     "rsi": 54.42487,
-     "dist_from_ma20": 0.5778541,
-     "volume_ratio": 0.452104,
-     "macd": {
-      "macd": -2.988186e-10,
-      "signal": -1.732124e-09,
-      "histogram": 1.433306e-09,
-      "crossover": "bull"
-     },
-     "bollinger": {
-      "upper": 3.274514e-06,
-      "lower": 3.128486e-06,
-      "middle": 3.2015e-06,
-      "percent_b": 0.6266886
-     },
-     "score": 35.0,
-     "signals": [
-      {
-       "kind": "bull",
-       "label": "MACD cross UP",
-       "value": "0.0000"
-      }
-     ],
-     "flags": [],
-     "trending": false,
-     "mcap_rank": 41,
-     "volume_24h": 27299030.0,
-     "venue": "Trade Republic (lo stop lo controlli tu: accetta solo ordini a mercato) o Kraken/Binance con ordine stop",
-     "daily": {
-      "breakout20": false,
-      "breakout55": false,
-      "hi20": 3.42e-06,
-      "dist_top20": 5.847953,
-      "ext": 0.2959041,
-      "vr": 0.4227677,
-      "rsi_d": 44.73355,
-      "adx": 28.79998,
-      "bbw_pct": 0.008333333,
-      "accum": 0.7843914,
-      "above_ma50": false,
-      "atr_pct": 5.148029
-     },
-     "signal": null
-    },
-    {
-     "type": "crypto",
-     "symbol": "SPXUSDT",
-     "name": "SPX6900",
-     "price": 0.273974,
-     "change_24h": 4.18033,
-     "change_7d": 7.7544,
-     "rel_7d": 0.0944,
-     "rsi": 61.99442,
-     "dist_from_ma20": 2.658124,
-     "volume_ratio": 0.5678502,
-     "macd": {
-      "macd": 0.003854403,
-      "signal": 0.003632443,
-      "histogram": 0.0002219594,
-      "crossover": "bull"
-     },
-     "bollinger": {
-      "upper": 0.2748819,
-      "lower": 0.2588781,
-      "middle": 0.26688,
-      "percent_b": 0.9448944
-     },
-     "score": 35.0,
-     "signals": [
-      {
-       "kind": "bull",
-       "label": "MACD cross UP",
-       "value": "0.0002"
-      }
-     ],
-     "flags": [
-      {
-       "code": "liquidita",
-       "label": "Liquidità bassa",
-       "value": "3.0M$/24h"
-      }
-     ],
-     "trending": false,
-     "mcap_rank": 126,
-     "volume_24h": 3049463.0,
-     "venue": "Kraken, Binance o altri exchange · imposta subito l'ordine stop",
-     "daily": {
-      "breakout20": false,
-      "breakout55": false,
-      "hi20": 0.2773,
-      "dist_top20": 1.298233,
-      "ext": 9.473432,
-      "vr": 0.8440132,
-      "rsi_d": 55.70854,
-      "adx": 21.7259,
-      "bbw_pct": 0.2166667,
-      "accum": 0.8732786,
-      "above_ma50": false,
-      "atr_pct": 6.818087
-     },
-     "signal": null
-    },
-    {
-     "type": "crypto",
-     "symbol": "ZBCNUSDT",
-     "name": "Zebec Network",
-     "price": 0.00136093,
-     "change_24h": -3.29696,
-     "change_7d": -6.7334,
-     "rel_7d": -14.3934,
-     "rsi": 41.44147,
-     "dist_from_ma20": -3.654384,
-     "volume_ratio": 0.636697,
-     "macd": {
-      "macd": -1.389504e-05,
-      "signal": -6.496013e-06,
-      "histogram": -7.399026e-06,
-      "crossover": null
-     },
-     "bollinger": {
-      "upper": 0.001476978,
-      "lower": 0.001348122,
-      "middle": 0.00141255,
-      "percent_b": 0.1465056
-     },
-     "score": 34.9,
-     "signals": [
-      {
-       "kind": "bull",
-       "label": "Crollo 24h",
-       "value": "-3.30%"
-      },
-      {
-       "kind": "bull",
-       "label": "BB inferiore",
-       "value": "%B 0.15"
-      }
-     ],
-     "flags": [
-      {
-       "code": "liquidita",
-       "label": "Liquidità bassa",
-       "value": "7.3M$/24h"
-      }
-     ],
-     "trending": false,
-     "mcap_rank": 179,
-     "volume_24h": 7264741.0,
-     "venue": "Kraken, Binance o altri exchange · imposta subito l'ordine stop",
-     "daily": {
-      "breakout20": false,
-      "breakout55": false,
-      "hi20": 0.001734,
-      "dist_top20": 21.16494,
-      "ext": -0.7910589,
-      "vr": 0.8087532,
-      "rsi_d": 41.78457,
-      "adx": 19.24318,
-      "bbw_pct": 0.05833333,
-      "accum": 0.6025212,
-      "above_ma50": false,
-      "atr_pct": 8.708054
-     },
-     "signal": null
-    },
-    {
-     "type": "crypto",
-     "symbol": "FFUSDT",
-     "name": "Falcon Finance",
-     "price": 0.03932025,
-     "change_24h": -0.34912,
-     "change_7d": -17.443,
-     "rel_7d": -25.103,
-     "rsi": 33.24069,
-     "dist_from_ma20": -4.892606,
-     "volume_ratio": 0.4115783,
-     "macd": {
-      "macd": -0.00104505,
-      "signal": -0.000937948,
-      "histogram": -0.000107102,
-      "crossover": null
-     },
-     "bollinger": {
-      "upper": 0.04404749,
-      "lower": 0.03863851,
-      "middle": 0.041343,
-      "percent_b": 0.1259928
-     },
-     "score": 34.8,
-     "signals": [
-      {
-       "kind": "bull",
-       "label": "Sotto MA20",
-       "value": "-4.9%"
-      },
-      {
-       "kind": "bull",
-       "label": "BB inferiore",
-       "value": "%B 0.13"
-      }
-     ],
-     "flags": [
-      {
-       "code": "liquidita",
-       "label": "Liquidità bassa",
-       "value": "4.8M$/24h"
-      }
-     ],
-     "trending": false,
-     "mcap_rank": 171,
-     "volume_24h": 4831155.0,
-     "venue": "Kraken, Binance o altri exchange · imposta subito l'ordine stop",
-     "daily": {
-      "breakout20": false,
-      "breakout55": false,
-      "hi20": 0.06583,
-      "dist_top20": 40.27039,
-      "ext": -11.01153,
-      "vr": 0.1338624,
-      "rsi_d": 30.86298,
-      "adx": 22.79962,
-      "bbw_pct": 0.6416667,
-      "accum": 1.360616,
-      "above_ma50": false,
-      "atr_pct": 16.06392
+      "atr_pct": 6.432647
      },
      "signal": null
     },
@@ -3468,24 +3494,24 @@
      "type": "crypto",
      "symbol": "RUNEUSDT",
      "name": "THORChain",
-     "price": 0.491791,
-     "change_24h": 3.76266,
-     "change_7d": 7.885,
-     "rel_7d": 0.225,
-     "rsi": 64.58702,
-     "dist_from_ma20": 2.285982,
-     "volume_ratio": 4.871151,
+     "price": 0.493754,
+     "change_24h": 4.33633,
+     "change_7d": 8.5475,
+     "rel_7d": 1.2733,
+     "rsi": 65.58758,
+     "dist_from_ma20": 2.683581,
+     "volume_ratio": 4.881045,
      "macd": {
-      "macd": 0.007449003,
-      "signal": 0.007157126,
-      "histogram": 0.0002918765,
+      "macd": 0.007528775,
+      "signal": 0.00717308,
+      "histogram": 0.0003556942,
       "crossover": "bull"
      },
      "bollinger": {
-      "upper": 0.4931548,
-      "lower": 0.4684452,
-      "middle": 0.4808,
-      "percent_b": 0.993737
+      "upper": 0.4934083,
+      "lower": 0.4682917,
+      "middle": 0.48085,
+      "percent_b": 1.02356
      },
      "score": 25.5,
      "signals": [
@@ -3497,90 +3523,38 @@
       {
        "kind": "bull",
        "label": "MACD cross UP",
-       "value": "0.0003"
+       "value": "0.0004"
       },
       {
        "kind": "bear",
        "label": "Sopra BB sup",
-       "value": "%B 0.99"
+       "value": "%B 1.02"
       }
      ],
      "flags": [
       {
        "code": "volume_anomalo",
        "label": "Volume anomalo",
-       "value": "85% della cap"
+       "value": "83% della cap"
       }
      ],
      "trending": false,
      "mcap_rank": 163,
-     "volume_24h": 137627300.0,
+     "volume_24h": 134609400.0,
      "venue": "Kraken, Binance o altri exchange · imposta subito l'ordine stop",
      "daily": {
       "breakout20": false,
       "breakout55": false,
       "hi20": 0.497,
-      "dist_top20": 0.804829,
-      "ext": 9.349007,
-      "vr": 2.419141,
-      "rsi_d": 55.19467,
+      "dist_top20": 0.6036217,
+      "ext": 9.55866,
+      "vr": 2.423205,
+      "rsi_d": 55.40155,
       "adx": 12.78913,
       "bbw_pct": 0.275,
-      "accum": 0.2896286,
+      "accum": 0.2897483,
       "above_ma50": false,
-      "atr_pct": 6.155363
-     },
-     "signal": null
-    },
-    {
-     "type": "crypto",
-     "symbol": "ADAUSDT",
-     "name": "Cardano",
-     "price": 0.125815,
-     "change_24h": -1.03453,
-     "change_7d": -4.7491,
-     "rel_7d": -12.4091,
-     "rsi": 42.45074,
-     "dist_from_ma20": -2.40847,
-     "volume_ratio": 0.7010285,
-     "macd": {
-      "macd": -0.0005440356,
-      "signal": -0.0001847341,
-      "histogram": -0.0003593014,
-      "crossover": null
-     },
-     "bollinger": {
-      "upper": 0.1332755,
-      "lower": 0.1245645,
-      "middle": 0.12892,
-      "percent_b": 0.1533121
-     },
-     "score": 25.0,
-     "signals": [
-      {
-       "kind": "bull",
-       "label": "BB inferiore",
-       "value": "%B 0.15"
-      }
-     ],
-     "flags": [],
-     "trending": false,
-     "mcap_rank": 19,
-     "volume_24h": 155664900.0,
-     "venue": "Trade Republic (lo stop lo controlli tu: accetta solo ordini a mercato) o Kraken/Binance con ordine stop",
-     "daily": {
-      "breakout20": false,
-      "breakout55": false,
-      "hi20": 0.155,
-      "dist_top20": 18.77419,
-      "ext": -0.7254376,
-      "vr": 0.5625785,
-      "rsi_d": 42.18534,
-      "adx": 30.29713,
-      "bbw_pct": 0.01666667,
-      "accum": 0.8003319,
-      "above_ma50": false,
-      "atr_pct": 6.932514
+      "atr_pct": 6.142902
      },
      "signal": null
     }
@@ -4418,9 +4392,9 @@
      "symbol": "SN51USDT",
      "name": "lium",
      "price": 22.73,
-     "change_24h": 6.98124,
-     "change_7d": 40.7762,
-     "rel_7d": 33.1162,
+     "change_24h": 6.97805,
+     "change_7d": 39.1594,
+     "rel_7d": 31.8852,
      "rsi": 81.58422,
      "dist_from_ma20": 10.81048,
      "volume_ratio": 0.3148319,
@@ -4436,7 +4410,7 @@
       "middle": 20.5125,
       "percent_b": 0.8429674
      },
-     "score": 72.1,
+     "score": 71.1,
      "signals": [
       {
        "kind": "bull",
@@ -4446,7 +4420,7 @@
       {
        "kind": "bull",
        "label": "Forza vs BTC",
-       "value": "+33%"
+       "value": "+32%"
       },
       {
        "kind": "bull",
@@ -4473,7 +4447,7 @@
      ],
      "trending": false,
      "mcap_rank": 198,
-     "volume_24h": 4766090.0,
+     "volume_24h": 4765984.0,
      "venue": "Kraken, Binance o altri exchange · imposta subito l'ordine stop",
      "daily": {
       "breakout20": true,
@@ -4563,6 +4537,163 @@
       "atr_pct": 1.595315
      },
      "signal": null
+    },
+    {
+     "type": "crypto",
+     "symbol": "PUMPUSDT",
+     "name": "Pump.fun",
+     "price": 0.00345552,
+     "change_24h": 13.2505,
+     "change_7d": 21.46,
+     "rel_7d": 14.1858,
+     "rsi": 76.80197,
+     "dist_from_ma20": 10.33302,
+     "volume_ratio": 1.067047,
+     "macd": {
+      "macd": 0.0001124173,
+      "signal": 0.000100158,
+      "histogram": 1.225935e-05,
+      "crossover": "bull"
+     },
+     "bollinger": {
+      "upper": 0.003314658,
+      "lower": 0.002949142,
+      "middle": 0.0031319,
+      "percent_b": 1.42226
+     },
+     "score": 61.9,
+     "signals": [
+      {
+       "kind": "bull",
+       "label": "Breakout 20g",
+       "value": "> 0.003275"
+      },
+      {
+       "kind": "bull",
+       "label": "Forza vs BTC",
+       "value": "+14%"
+      },
+      {
+       "kind": "bull",
+       "label": "Rialzo 24h",
+       "value": "+13.3%"
+      },
+      {
+       "kind": "bull",
+       "label": "MACD in accelerazione",
+       "value": ""
+      }
+     ],
+     "flags": [],
+     "trending": false,
+     "mcap_rank": 58,
+     "volume_24h": 106350300.0,
+     "venue": "Kraken, Binance o altri exchange · imposta subito l'ordine stop",
+     "daily": {
+      "breakout20": true,
+      "breakout55": false,
+      "hi20": 0.003275,
+      "dist_top20": -5.923664,
+      "ext": 29.92023,
+      "vr": 0.802189,
+      "rsi_d": 68.8368,
+      "adx": 20.52441,
+      "bbw_pct": 0.6416667,
+      "accum": 0.8096177,
+      "above_ma50": true,
+      "atr_pct": 7.711526
+     },
+     "signal": {
+      "kind": "momentum",
+      "status": "sotto_soglia",
+      "alert": true,
+      "portfolio": "crypto_v4",
+      "regime": false
+     }
+    },
+    {
+     "type": "crypto",
+     "symbol": "SPXUSDT",
+     "name": "SPX6900",
+     "price": 0.276595,
+     "change_24h": 5.25217,
+     "change_7d": 9.2986,
+     "rel_7d": 2.0244,
+     "rsi": 63.47248,
+     "dist_from_ma20": 3.603334,
+     "volume_ratio": 0.580679,
+     "macd": {
+      "macd": 0.00400597,
+      "signal": 0.003662757,
+      "histogram": 0.0003432129,
+      "crossover": "bull"
+     },
+     "bollinger": {
+      "upper": 0.2753492,
+      "lower": 0.2586008,
+      "middle": 0.266975,
+      "percent_b": 1.032886
+     },
+     "score": 60.8,
+     "signals": [
+      {
+       "kind": "bull",
+       "label": "Breakout 20g",
+       "value": "> 0.277300"
+      },
+      {
+       "kind": "bull",
+       "label": "Forza vs BTC",
+       "value": "+2%"
+      },
+      {
+       "kind": "bull",
+       "label": "Rialzo 24h",
+       "value": "+5.3%"
+      },
+      {
+       "kind": "bull",
+       "label": "MACD in accelerazione",
+       "value": ""
+      },
+      {
+       "kind": "bull",
+       "label": "In tendenza",
+       "value": "CoinGecko"
+      }
+     ],
+     "flags": [
+      {
+       "code": "liquidita",
+       "label": "Liquidità bassa",
+       "value": "3.1M$/24h"
+      }
+     ],
+     "trending": true,
+     "mcap_rank": 126,
+     "volume_24h": 3101806.0,
+     "venue": "Kraken, Binance o altri exchange · imposta subito l'ordine stop",
+     "daily": {
+      "breakout20": true,
+      "breakout55": false,
+      "hi20": 0.2773,
+      "dist_top20": -0.1081861,
+      "ext": 10.9468,
+      "vr": 0.8531972,
+      "rsi_d": 57.05498,
+      "adx": 21.89297,
+      "bbw_pct": 0.2166667,
+      "accum": 0.8753996,
+      "above_ma50": true,
+      "atr_pct": 6.791773
+     },
+     "signal": {
+      "kind": "momentum",
+      "status": "sotto_soglia",
+      "alert": true,
+      "portfolio": "crypto_v4",
+      "regime": false
+     }
     },
     {
      "type": "stock",
@@ -4697,141 +4828,6 @@
       "atr_pct": 2.247903
      },
      "signal": null
-    },
-    {
-     "type": "crypto",
-     "symbol": "PUMPUSDT",
-     "name": "Pump.fun",
-     "price": 0.00338277,
-     "change_24h": 10.79526,
-     "change_7d": 14.8315,
-     "rel_7d": 7.1715,
-     "rsi": 75.26328,
-     "dist_from_ma20": 8.099895,
-     "volume_ratio": 0.8977771,
-     "macd": {
-      "macd": 0.0001082692,
-      "signal": 9.932836e-05,
-      "histogram": 8.940828e-06,
-      "crossover": "bull"
-     },
-     "bollinger": {
-      "upper": 0.00329332,
-      "lower": 0.00296528,
-      "middle": 0.0031293,
-      "percent_b": 1.377029
-     },
-     "score": 54.4,
-     "signals": [
-      {
-       "kind": "bull",
-       "label": "Breakout 20g",
-       "value": "> 0.003275"
-      },
-      {
-       "kind": "bull",
-       "label": "Forza vs BTC",
-       "value": "+7%"
-      },
-      {
-       "kind": "bull",
-       "label": "Rialzo 24h",
-       "value": "+10.8%"
-      },
-      {
-       "kind": "bull",
-       "label": "MACD in accelerazione",
-       "value": ""
-      }
-     ],
-     "flags": [],
-     "trending": false,
-     "mcap_rank": 58,
-     "volume_24h": 95293500.0,
-     "venue": "Kraken, Binance o altri exchange · imposta subito l'ordine stop",
-     "daily": {
-      "breakout20": true,
-      "breakout55": false,
-      "hi20": 0.003275,
-      "dist_top20": -4.335878,
-      "ext": 28.09747,
-      "vr": 0.6949046,
-      "rsi_d": 67.96751,
-      "adx": 20.34056,
-      "bbw_pct": 0.625,
-      "accum": 0.8007521,
-      "above_ma50": true,
-      "atr_pct": 7.690914
-     },
-     "signal": {
-      "kind": "momentum",
-      "status": "sotto_soglia",
-      "alert": true,
-      "portfolio": "crypto_v4",
-      "regime": false
-     }
-    },
-    {
-     "type": "stock",
-     "symbol": "AMZN",
-     "name": "Amazon",
-     "price": 274.21,
-     "change_24h": 0.3549997,
-     "change_7d": 5.697105,
-     "rel_7d": 2.428851,
-     "rsi": 63.69271,
-     "dist_from_ma20": 5.591687,
-     "volume_ratio": 0.5785241,
-     "macd": {
-      "macd": 3.680709,
-      "signal": 1.362665,
-      "histogram": 2.318044,
-      "crossover": null
-     },
-     "bollinger": {
-      "upper": 274.8125,
-      "lower": 244.5655,
-      "middle": 259.689,
-      "percent_b": 0.9800808
-     },
-     "score": 41.9,
-     "signals": [
-      {
-       "kind": "bull",
-       "label": "Breakout 20g",
-       "value": "> 273.50"
-      },
-      {
-       "kind": "bull",
-       "label": "Forza vs indice",
-       "value": "+2%"
-      },
-      {
-       "kind": "bull",
-       "label": "MACD in accelerazione",
-       "value": ""
-      }
-     ],
-     "flags": [],
-     "trending": false,
-     "mcap_rank": null,
-     "volume_24h": null,
-     "venue": "Trade Republic",
-     "daily": {
-      "breakout20": true,
-      "breakout55": false,
-      "hi20": 273.5,
-      "dist_top20": -0.2595947,
-      "ext": 5.591687,
-      "vr": 0.5309919,
-      "rsi_d": 63.69271,
-      "adx": 11.67431,
-      "bbw_pct": 0.7083333,
-      "accum": 0.9492074,
-      "above_ma50": true,
-      "atr_pct": 2.625129
-     },
-     "signal": null
     }
    ],
    "crypto": [
@@ -4840,9 +4836,9 @@
      "symbol": "SN51USDT",
      "name": "lium",
      "price": 22.73,
-     "change_24h": 6.98124,
-     "change_7d": 40.7762,
-     "rel_7d": 33.1162,
+     "change_24h": 6.97805,
+     "change_7d": 39.1594,
+     "rel_7d": 31.8852,
      "rsi": 81.58422,
      "dist_from_ma20": 10.81048,
      "volume_ratio": 0.3148319,
@@ -4858,7 +4854,7 @@
       "middle": 20.5125,
       "percent_b": 0.8429674
      },
-     "score": 72.1,
+     "score": 71.1,
      "signals": [
       {
        "kind": "bull",
@@ -4868,7 +4864,7 @@
       {
        "kind": "bull",
        "label": "Forza vs BTC",
-       "value": "+33%"
+       "value": "+32%"
       },
       {
        "kind": "bull",
@@ -4895,7 +4891,7 @@
      ],
      "trending": false,
      "mcap_rank": 198,
-     "volume_24h": 4766090.0,
+     "volume_24h": 4765984.0,
      "venue": "Kraken, Binance o altri exchange · imposta subito l'ordine stop",
      "daily": {
       "breakout20": true,
@@ -4923,26 +4919,26 @@
      "type": "crypto",
      "symbol": "PUMPUSDT",
      "name": "Pump.fun",
-     "price": 0.00338277,
-     "change_24h": 10.79526,
-     "change_7d": 14.8315,
-     "rel_7d": 7.1715,
-     "rsi": 75.26328,
-     "dist_from_ma20": 8.099895,
-     "volume_ratio": 0.8977771,
+     "price": 0.00345552,
+     "change_24h": 13.2505,
+     "change_7d": 21.46,
+     "rel_7d": 14.1858,
+     "rsi": 76.80197,
+     "dist_from_ma20": 10.33302,
+     "volume_ratio": 1.067047,
      "macd": {
-      "macd": 0.0001082692,
-      "signal": 9.932836e-05,
-      "histogram": 8.940828e-06,
+      "macd": 0.0001124173,
+      "signal": 0.000100158,
+      "histogram": 1.225935e-05,
       "crossover": "bull"
      },
      "bollinger": {
-      "upper": 0.00329332,
-      "lower": 0.00296528,
-      "middle": 0.0031293,
-      "percent_b": 1.377029
+      "upper": 0.003314658,
+      "lower": 0.002949142,
+      "middle": 0.0031319,
+      "percent_b": 1.42226
      },
-     "score": 54.4,
+     "score": 61.9,
      "signals": [
       {
        "kind": "bull",
@@ -4952,12 +4948,12 @@
       {
        "kind": "bull",
        "label": "Forza vs BTC",
-       "value": "+7%"
+       "value": "+14%"
       },
       {
        "kind": "bull",
        "label": "Rialzo 24h",
-       "value": "+10.8%"
+       "value": "+13.3%"
       },
       {
        "kind": "bull",
@@ -4968,21 +4964,168 @@
      "flags": [],
      "trending": false,
      "mcap_rank": 58,
-     "volume_24h": 95293500.0,
+     "volume_24h": 106350300.0,
      "venue": "Kraken, Binance o altri exchange · imposta subito l'ordine stop",
      "daily": {
       "breakout20": true,
       "breakout55": false,
       "hi20": 0.003275,
-      "dist_top20": -4.335878,
-      "ext": 28.09747,
-      "vr": 0.6949046,
-      "rsi_d": 67.96751,
-      "adx": 20.34056,
-      "bbw_pct": 0.625,
-      "accum": 0.8007521,
+      "dist_top20": -5.923664,
+      "ext": 29.92023,
+      "vr": 0.802189,
+      "rsi_d": 68.8368,
+      "adx": 20.52441,
+      "bbw_pct": 0.6416667,
+      "accum": 0.8096177,
       "above_ma50": true,
-      "atr_pct": 7.690914
+      "atr_pct": 7.711526
+     },
+     "signal": {
+      "kind": "momentum",
+      "status": "sotto_soglia",
+      "alert": true,
+      "portfolio": "crypto_v4",
+      "regime": false
+     }
+    },
+    {
+     "type": "crypto",
+     "symbol": "SPXUSDT",
+     "name": "SPX6900",
+     "price": 0.276595,
+     "change_24h": 5.25217,
+     "change_7d": 9.2986,
+     "rel_7d": 2.0244,
+     "rsi": 63.47248,
+     "dist_from_ma20": 3.603334,
+     "volume_ratio": 0.580679,
+     "macd": {
+      "macd": 0.00400597,
+      "signal": 0.003662757,
+      "histogram": 0.0003432129,
+      "crossover": "bull"
+     },
+     "bollinger": {
+      "upper": 0.2753492,
+      "lower": 0.2586008,
+      "middle": 0.266975,
+      "percent_b": 1.032886
+     },
+     "score": 60.8,
+     "signals": [
+      {
+       "kind": "bull",
+       "label": "Breakout 20g",
+       "value": "> 0.277300"
+      },
+      {
+       "kind": "bull",
+       "label": "Forza vs BTC",
+       "value": "+2%"
+      },
+      {
+       "kind": "bull",
+       "label": "Rialzo 24h",
+       "value": "+5.3%"
+      },
+      {
+       "kind": "bull",
+       "label": "MACD in accelerazione",
+       "value": ""
+      },
+      {
+       "kind": "bull",
+       "label": "In tendenza",
+       "value": "CoinGecko"
+      }
+     ],
+     "flags": [
+      {
+       "code": "liquidita",
+       "label": "Liquidità bassa",
+       "value": "3.1M$/24h"
+      }
+     ],
+     "trending": true,
+     "mcap_rank": 126,
+     "volume_24h": 3101806.0,
+     "venue": "Kraken, Binance o altri exchange · imposta subito l'ordine stop",
+     "daily": {
+      "breakout20": true,
+      "breakout55": false,
+      "hi20": 0.2773,
+      "dist_top20": -0.1081861,
+      "ext": 10.9468,
+      "vr": 0.8531972,
+      "rsi_d": 57.05498,
+      "adx": 21.89297,
+      "bbw_pct": 0.2166667,
+      "accum": 0.8753996,
+      "above_ma50": true,
+      "atr_pct": 6.791773
+     },
+     "signal": {
+      "kind": "momentum",
+      "status": "sotto_soglia",
+      "alert": true,
+      "portfolio": "crypto_v4",
+      "regime": false
+     }
+    },
+    {
+     "type": "crypto",
+     "symbol": "UNIUSDT",
+     "name": "Uniswap",
+     "price": 4.61,
+     "change_24h": 3.11312,
+     "change_7d": 3.4087,
+     "rel_7d": -3.8655,
+     "rsi": 62.39639,
+     "dist_from_ma20": 2.451275,
+     "volume_ratio": 1.38699,
+     "macd": {
+      "macd": 0.06658414,
+      "signal": 0.05205572,
+      "histogram": 0.01452842,
+      "crossover": null
+     },
+     "bollinger": {
+      "upper": 4.661944,
+      "lower": 4.337456,
+      "middle": 4.4997,
+      "percent_b": 0.8861459
+     },
+     "score": 32.5,
+     "signals": [
+      {
+       "kind": "bull",
+       "label": "Breakout 20g",
+       "value": "> 4.620"
+      },
+      {
+       "kind": "bull",
+       "label": "Rialzo 24h",
+       "value": "+3.1%"
+      }
+     ],
+     "flags": [],
+     "trending": false,
+     "mcap_rank": 28,
+     "volume_24h": 219923900.0,
+     "venue": "Trade Republic (lo stop lo controlli tu: accetta solo ordini a mercato) o Kraken/Binance con ordine stop",
+     "daily": {
+      "breakout20": true,
+      "breakout55": false,
+      "hi20": 4.62,
+      "dist_top20": -0.1082251,
+      "ext": 11.53582,
+      "vr": 0.8343597,
+      "rsi_d": 56.56239,
+      "adx": 22.84655,
+      "bbw_pct": 0.275,
+      "accum": 0.5335273,
+      "above_ma50": false,
+      "atr_pct": 6.669219
      },
      "signal": {
       "kind": "momentum",
@@ -5615,13 +5758,13 @@
      "type": "crypto",
      "symbol": "SUNUSDT",
      "name": "Sun Token",
-     "price": 0.01307034,
-     "change_24h": 0.12447,
-     "change_7d": 0.1018,
-     "rel_7d": -7.5582,
+     "price": 0.01306871,
+     "change_24h": 0.11872,
+     "change_7d": -0.098,
+     "rel_7d": -7.3722,
      "rsi": 48.7175,
-     "dist_from_ma20": -0.1158534,
-     "volume_ratio": 0.2229156,
+     "dist_from_ma20": -0.12831,
+     "volume_ratio": 0.2230687,
      "macd": {
       "macd": 4.732335e-07,
       "signal": 2.720745e-06,
@@ -5666,7 +5809,7 @@
      ],
      "trending": false,
      "mcap_rank": 129,
-     "volume_24h": 8283746.0,
+     "volume_24h": 8277655.0,
      "venue": "Kraken, Binance o altri exchange · imposta subito l'ordine stop",
      "daily": {
       "breakout20": false,
@@ -5674,11 +5817,11 @@
       "hi20": 0.01329,
       "dist_top20": 1.65538,
       "ext": 0.01147798,
-      "vr": 0.1782719,
+      "vr": 0.1783176,
       "rsi_d": 39.85519,
       "adx": 42.72341,
       "bbw_pct": 0.008333333,
-      "accum": 0.3141298,
+      "accum": 0.3141319,
       "above_ma50": false,
       "atr_pct": 1.435781
      },
@@ -5688,24 +5831,24 @@
      "type": "crypto",
      "symbol": "CAKEUSDT",
      "name": "PancakeSwap",
-     "price": 1.53,
-     "change_24h": 0.97944,
-     "change_7d": 7.74,
-     "rel_7d": 0.08,
-     "rsi": 62.24413,
-     "dist_from_ma20": 1.08351,
-     "volume_ratio": 0.5292669,
+     "price": 1.54,
+     "change_24h": 1.12509,
+     "change_7d": 7.566,
+     "rel_7d": 0.2918,
+     "rsi": 63.98525,
+     "dist_from_ma20": 1.720664,
+     "volume_ratio": 0.5629626,
      "macd": {
-      "macd": 0.0195569,
-      "signal": 0.0206733,
-      "histogram": -0.001116398,
+      "macd": 0.0201153,
+      "signal": 0.02078498,
+      "histogram": -0.0006696743,
       "crossover": null
      },
      "bollinger": {
-      "upper": 1.545433,
-      "lower": 1.481767,
-      "middle": 1.5136,
-      "percent_b": 0.8047122
+      "upper": 1.546768,
+      "lower": 1.481132,
+      "middle": 1.51395,
+      "percent_b": 0.8968916
      },
      "score": 82.5,
      "signals": [
@@ -5717,7 +5860,7 @@
       {
        "kind": "bull",
        "label": "Vicino al tetto",
-       "value": "-0.9%"
+       "value": "-0.5%"
       },
       {
        "kind": "bull",
@@ -5728,21 +5871,21 @@
      "flags": [],
      "trending": false,
      "mcap_rank": 90,
-     "volume_24h": 22860900.0,
+     "volume_24h": 23691250.0,
      "venue": "Kraken, Binance o altri exchange · imposta subito l'ordine stop",
      "daily": {
       "breakout20": false,
       "breakout55": false,
       "hi20": 1.547,
-      "dist_top20": 0.9049774,
-      "ext": 8.308605,
-      "vr": 0.2704608,
-      "rsi_d": 59.32839,
+      "dist_top20": 0.4524887,
+      "ext": 8.776267,
+      "vr": 0.2811624,
+      "rsi_d": 60.05041,
       "adx": 23.15337,
       "bbw_pct": 0.1166667,
-      "accum": 0.4177515,
+      "accum": 0.4184049,
       "above_ma50": true,
-      "atr_pct": 4.367727
+      "atr_pct": 4.375703
      },
      "signal": null
     },
@@ -5750,24 +5893,24 @@
      "type": "crypto",
      "symbol": "ADIUSDT",
      "name": "ADI",
-     "price": 6.94,
-     "change_24h": 0.18279,
-     "change_7d": -0.3791,
-     "rel_7d": -8.0391,
-     "rsi": 40.4374,
-     "dist_from_ma20": 0.01361857,
-     "volume_ratio": 1.353239,
+     "price": 6.93,
+     "change_24h": 0.14995,
+     "change_7d": -0.4656,
+     "rel_7d": -7.7398,
+     "rsi": 39.45799,
+     "dist_from_ma20": -0.1294858,
+     "volume_ratio": 1.404554,
      "macd": {
-      "macd": -0.006811596,
-      "signal": -0.004607829,
-      "histogram": -0.002203767,
+      "macd": -0.006923277,
+      "signal": -0.004630166,
+      "histogram": -0.002293112,
       "crossover": null
      },
      "bollinger": {
-      "upper": 6.96852,
-      "lower": 6.90959,
-      "middle": 6.939055,
-      "percent_b": 0.2004113
+      "upper": 6.968624,
+      "lower": 6.909346,
+      "middle": 6.938985,
+      "percent_b": 0.1797292
      },
      "score": 78.8,
      "signals": [
@@ -5791,26 +5934,88 @@
       {
        "code": "liquidita",
        "label": "Liquidità bassa",
-       "value": "6.5M$/24h"
+       "value": "6.4M$/24h"
       }
      ],
      "trending": false,
      "mcap_rank": 118,
-     "volume_24h": 6474528.0,
+     "volume_24h": 6449760.0,
      "venue": "Kraken, Binance o altri exchange · imposta subito l'ordine stop",
      "daily": {
       "breakout20": false,
       "breakout55": false,
       "hi20": 7.1272,
-      "dist_top20": 2.887529,
-      "ext": -0.5965157,
-      "vr": 0.7948267,
-      "rsi_d": 32.99682,
+      "dist_top20": 2.907173,
+      "ext": -0.615623,
+      "vr": 0.8113914,
+      "rsi_d": 32.86537,
       "adx": 44.79175,
       "bbw_pct": 0.008333333,
-      "accum": 0.3545294,
+      "accum": 0.3554869,
       "above_ma50": false,
-      "atr_pct": 1.171025
+      "atr_pct": 1.171262
+     },
+     "signal": null
+    },
+    {
+     "type": "crypto",
+     "symbol": "BCHUSDT",
+     "name": "Bitcoin Cash",
+     "price": 189.1,
+     "change_24h": 2.05091,
+     "change_7d": 2.4493,
+     "rel_7d": -4.8249,
+     "rsi": 62.19339,
+     "dist_from_ma20": 1.601118,
+     "volume_ratio": 0.4343919,
+     "macd": {
+      "macd": 1.413407,
+      "signal": 1.229118,
+      "histogram": 0.1842894,
+      "crossover": null
+     },
+     "bollinger": {
+      "upper": 189.5942,
+      "lower": 182.6458,
+      "middle": 186.12,
+      "percent_b": 1.015219
+     },
+     "score": 76.2,
+     "signals": [
+      {
+       "kind": "bull",
+       "label": "Volatilità ai minimi",
+       "value": "2° pct"
+      },
+      {
+       "kind": "bull",
+       "label": "Vicino al tetto",
+       "value": "-2.0%"
+      },
+      {
+       "kind": "bear",
+       "label": "Sotto MA50",
+       "value": ""
+      }
+     ],
+     "flags": [],
+     "trending": false,
+     "mcap_rank": 22,
+     "volume_24h": 52823610.0,
+     "venue": "Trade Republic (lo stop lo controlli tu: accetta solo ordini a mercato) o Kraken/Binance con ordine stop",
+     "daily": {
+      "breakout20": false,
+      "breakout55": false,
+      "hi20": 193.6,
+      "dist_top20": 2.014463,
+      "ext": 3.291498,
+      "vr": 0.2875756,
+      "rsi_d": 50.23672,
+      "adx": 23.53354,
+      "bbw_pct": 0.025,
+      "accum": 0.7890409,
+      "above_ma50": false,
+      "atr_pct": 5.572176
      },
      "signal": null
     },
@@ -5818,36 +6023,36 @@
      "type": "crypto",
      "symbol": "PENDLEUSDT",
      "name": "Pendle",
-     "price": 0.976998,
-     "change_24h": 2.96547,
-     "change_7d": 5.4021,
-     "rel_7d": -2.2579,
-     "rsi": 59.83874,
-     "dist_from_ma20": 1.828965,
-     "volume_ratio": 0.8276632,
+     "price": 0.982824,
+     "change_24h": 3.58052,
+     "change_7d": 6.5327,
+     "rel_7d": -0.7415,
+     "rsi": 61.36751,
+     "dist_from_ma20": 2.404168,
+     "volume_ratio": 0.8758266,
      "macd": {
-      "macd": 0.0111078,
-      "signal": 0.009903286,
-      "histogram": 0.001204511,
+      "macd": 0.01158643,
+      "signal": 0.009999013,
+      "histogram": 0.001587417,
       "crossover": null
      },
      "bollinger": {
-      "upper": 0.9905014,
-      "lower": 0.9283986,
-      "middle": 0.95945,
-      "percent_b": 0.8631075
+      "upper": 0.991768,
+      "lower": 0.927732,
+      "middle": 0.95975,
+      "percent_b": 0.9411586
      },
-     "score": 77.5,
+     "score": 76.2,
      "signals": [
       {
        "kind": "bull",
        "label": "Volatilità ai minimi",
-       "value": "8° pct"
+       "value": "9° pct"
       },
       {
        "kind": "bull",
        "label": "Vicino al tetto",
-       "value": "-2.3%"
+       "value": "-1.7%"
       },
       {
        "kind": "bull",
@@ -5862,84 +6067,22 @@
      ],
      "flags": [],
      "trending": false,
-     "mcap_rank": 157,
-     "volume_24h": 22615090.0,
+     "mcap_rank": 156,
+     "volume_24h": 23267380.0,
      "venue": "Kraken, Binance o altri exchange · imposta subito l'ordine stop",
      "daily": {
       "breakout20": false,
       "breakout55": false,
       "hi20": 1.005,
-      "dist_top20": 2.288557,
-      "ext": 6.013171,
-      "vr": 0.3705313,
-      "rsi_d": 47.36334,
-      "adx": 35.92479,
-      "bbw_pct": 0.08333333,
-      "accum": 0.5126332,
+      "dist_top20": 1.691542,
+      "ext": 6.626376,
+      "vr": 0.3851268,
+      "rsi_d": 47.99648,
+      "adx": 35.84612,
+      "bbw_pct": 0.09166667,
+      "accum": 0.5137248,
       "above_ma50": false,
-      "atr_pct": 7.354176
-     },
-     "signal": null
-    },
-    {
-     "type": "crypto",
-     "symbol": "BCHUSDT",
-     "name": "Bitcoin Cash",
-     "price": 188.89,
-     "change_24h": 1.9598,
-     "change_7d": 2.246,
-     "rel_7d": -5.414,
-     "rsi": 61.19727,
-     "dist_from_ma20": 1.501921,
-     "volume_ratio": 0.3874109,
-     "macd": {
-      "macd": 1.373521,
-      "signal": 1.22114,
-      "histogram": 0.1523806,
-      "crossover": null
-     },
-     "bollinger": {
-      "upper": 189.4717,
-      "lower": 182.7183,
-      "middle": 186.095,
-      "percent_b": 0.9597725
-     },
-     "score": 76.2,
-     "signals": [
-      {
-       "kind": "bull",
-       "label": "Volatilità ai minimi",
-       "value": "2° pct"
-      },
-      {
-       "kind": "bull",
-       "label": "Vicino al tetto",
-       "value": "-2.3%"
-      },
-      {
-       "kind": "bear",
-       "label": "Sotto MA50",
-       "value": ""
-      }
-     ],
-     "flags": [],
-     "trending": false,
-     "mcap_rank": 22,
-     "volume_24h": 51901340.0,
-     "venue": "Trade Republic (lo stop lo controlli tu: accetta solo ordini a mercato) o Kraken/Binance con ordine stop",
-     "daily": {
-      "breakout20": false,
-      "breakout55": false,
-      "hi20": 193.6,
-      "dist_top20": 2.272727,
-      "ext": 3.033273,
-      "vr": 0.2688204,
-      "rsi_d": 49.83876,
-      "adx": 23.63716,
-      "bbw_pct": 0.025,
-      "accum": 0.7874512,
-      "above_ma50": false,
-      "atr_pct": 5.556699
+      "atr_pct": 7.338434
      },
      "signal": null
     },
@@ -5947,24 +6090,24 @@
      "type": "crypto",
      "symbol": "JTOUSDT",
      "name": "Jito",
-     "price": 0.164363,
-     "change_24h": -2.00021,
-     "change_7d": 10.5388,
-     "rel_7d": 2.8788,
-     "rsi": 50.98919,
-     "dist_from_ma20": -2.469663,
-     "volume_ratio": 0.2300073,
+     "price": 0.16476,
+     "change_24h": -1.89777,
+     "change_7d": 10.5932,
+     "rel_7d": 3.319,
+     "rsi": 51.98637,
+     "dist_from_ma20": -2.248591,
+     "volume_ratio": 0.2418599,
      "macd": {
-      "macd": 0.002437393,
-      "signal": 0.003869618,
-      "histogram": -0.001432226,
+      "macd": 0.002477279,
+      "signal": 0.003877596,
+      "histogram": -0.001400317,
       "crossover": null
      },
      "bollinger": {
-      "upper": 0.1768077,
-      "lower": 0.1602423,
-      "middle": 0.168525,
-      "percent_b": 0.263061
+      "upper": 0.1767881,
+      "lower": 0.1603119,
+      "middle": 0.16855,
+      "percent_b": 0.2906066
      },
      "score": 75.0,
      "signals": [
@@ -5993,26 +6136,26 @@
       {
        "code": "liquidita",
        "label": "Liquidità bassa",
-       "value": "7.3M$/24h"
+       "value": "8.2M$/24h"
       }
      ],
      "trending": false,
      "mcap_rank": 244,
-     "volume_24h": 7278460.0,
+     "volume_24h": 8234458.0,
      "venue": "Kraken, Binance o altri exchange · imposta subito l'ordine stop",
      "daily": {
       "breakout20": false,
       "breakout55": false,
       "hi20": 0.1868,
-      "dist_top20": 11.88437,
-      "ext": 6.060118,
-      "vr": 0.2753069,
-      "rsi_d": 43.67763,
+      "dist_top20": 11.6167,
+      "ext": 6.365159,
+      "vr": 0.2820038,
+      "rsi_d": 43.91129,
       "adx": 30.61238,
       "bbw_pct": 0.06666667,
-      "accum": 1.281123,
+      "accum": 1.282105,
       "above_ma50": false,
-      "atr_pct": 9.161748
+      "atr_pct": 9.134002
      },
      "signal": null
     },
@@ -6020,24 +6163,24 @@
      "type": "crypto",
      "symbol": "FETUSDT",
      "name": "Artificial Superintelligence Alliance",
-     "price": 0.079036,
-     "change_24h": -0.58363,
-     "change_7d": -5.4547,
-     "rel_7d": -13.1147,
-     "rsi": 44.08409,
-     "dist_from_ma20": -1.285206,
-     "volume_ratio": 0.4456096,
+     "price": 0.079498,
+     "change_24h": -0.13398,
+     "change_7d": -5.1004,
+     "rel_7d": -12.3746,
+     "rsi": 46.93315,
+     "dist_from_ma20": -0.7391684,
+     "volume_ratio": 0.4689691,
      "macd": {
-      "macd": -0.0006017684,
-      "signal": -0.0005442505,
-      "histogram": -5.751784e-05,
+      "macd": -0.0005618823,
+      "signal": -0.0005362733,
+      "histogram": -2.560901e-05,
       "crossover": null
      },
      "bollinger": {
-      "upper": 0.08220628,
-      "lower": 0.07792372,
-      "middle": 0.080065,
-      "percent_b": 0.274668
+      "upper": 0.08219704,
+      "lower": 0.07798296,
+      "middle": 0.08009,
+      "percent_b": 0.3837229
      },
      "score": 73.8,
      "signals": [
@@ -6058,23 +6201,23 @@
       }
      ],
      "flags": [],
-     "trending": false,
+     "trending": true,
      "mcap_rank": 150,
-     "volume_24h": 26561140.0,
+     "volume_24h": 26776580.0,
      "venue": "Kraken, Binance o altri exchange · imposta subito l'ordine stop",
      "daily": {
       "breakout20": false,
       "breakout55": false,
       "hi20": 0.096,
-      "dist_top20": 17.60417,
-      "ext": -5.331817,
-      "vr": 0.3047317,
-      "rsi_d": 33.15613,
+      "dist_top20": 17.08333,
+      "ext": -4.761905,
+      "vr": 0.311623,
+      "rsi_d": 33.92642,
       "adx": 35.33367,
       "bbw_pct": 0.008333333,
-      "accum": 1.129432,
+      "accum": 1.130231,
       "above_ma50": false,
-      "atr_pct": 8.85711
+      "atr_pct": 8.810448
      },
      "signal": null
     },
@@ -6144,24 +6287,24 @@
      "type": "crypto",
      "symbol": "AVAXUSDT",
      "name": "Avalanche",
-     "price": 5.77,
-     "change_24h": 0.78203,
-     "change_7d": -3.6685,
-     "rel_7d": -11.3285,
-     "rsi": 46.62239,
-     "dist_from_ma20": -1.418076,
-     "volume_ratio": 0.4647898,
+     "price": 5.79,
+     "change_24h": 1.16562,
+     "change_7d": -3.4448,
+     "rel_7d": -10.719,
+     "rsi": 48.7916,
+     "dist_from_ma20": -1.098338,
+     "volume_ratio": 0.5033029,
      "macd": {
-      "macd": -0.02462588,
-      "signal": -0.01700472,
-      "histogram": -0.007621163,
+      "macd": -0.02255181,
+      "signal": -0.01658991,
+      "histogram": -0.005961904,
       "crossover": null
      },
      "bollinger": {
-      "upper": 6.074647,
-      "lower": 5.631353,
-      "middle": 5.853,
-      "percent_b": 0.3353234
+      "upper": 6.074519,
+      "lower": 5.634081,
+      "middle": 5.8543,
+      "percent_b": 0.3903365
      },
      "score": 68.8,
      "signals": [
@@ -6184,21 +6327,21 @@
      "flags": [],
      "trending": false,
      "mcap_rank": 29,
-     "volume_24h": 80282600.0,
+     "volume_24h": 85879640.0,
      "venue": "Trade Republic (lo stop lo controlli tu: accetta solo ordini a mercato) o Kraken/Binance con ordine stop",
      "daily": {
       "breakout20": false,
       "breakout55": false,
       "hi20": 6.222,
-      "dist_top20": 7.103825,
-      "ext": -0.2691697,
-      "vr": 0.3640191,
-      "rsi_d": 43.07037,
+      "dist_top20": 6.685953,
+      "ext": 0.1569805,
+      "vr": 0.3817847,
+      "rsi_d": 43.84627,
       "adx": 19.59567,
       "bbw_pct": 0.008333333,
-      "accum": 0.5133655,
+      "accum": 0.5144523,
       "above_ma50": false,
-      "atr_pct": 5.683477
+      "atr_pct": 5.661717
      },
      "signal": null
     },
@@ -6206,24 +6349,24 @@
      "type": "crypto",
      "symbol": "SUIUSDT",
      "name": "Sui",
-     "price": 0.573055,
-     "change_24h": 0.71678,
-     "change_7d": -3.2874,
-     "rel_7d": -10.9474,
-     "rsi": 48.79242,
-     "dist_from_ma20": -1.006253,
-     "volume_ratio": 0.4749107,
+     "price": 0.57544,
+     "change_24h": 1.19982,
+     "change_7d": -3.1019,
+     "rel_7d": -10.3761,
+     "rsi": 50.80053,
+     "dist_from_ma20": -0.6208606,
+     "volume_ratio": 0.5088827,
      "macd": {
-      "macd": -0.000591767,
-      "signal": 0.000214929,
-      "histogram": -0.000806696,
+      "macd": -0.0003444736,
+      "signal": 0.0002643877,
+      "histogram": -0.0006088613,
       "crossover": null
      },
      "bollinger": {
-      "upper": 0.5959055,
-      "lower": 0.5618545,
-      "middle": 0.57888,
-      "percent_b": 0.3508117
+      "upper": 0.5959286,
+      "lower": 0.5621414,
+      "middle": 0.579035,
+      "percent_b": 0.4368103
      },
      "score": 68.8,
      "signals": [
@@ -6246,21 +6389,21 @@
      "flags": [],
      "trending": false,
      "mcap_rank": 35,
-     "volume_24h": 110246600.0,
+     "volume_24h": 117398600.0,
      "venue": "Kraken, Binance o altri exchange · imposta subito l'ordine stop",
      "daily": {
       "breakout20": false,
       "breakout55": false,
       "hi20": 0.6249,
-      "dist_top20": 8.177308,
-      "ext": -0.04442083,
-      "vr": 0.4347644,
-      "rsi_d": 43.72036,
+      "dist_top20": 7.681229,
+      "ext": 0.4684697,
+      "vr": 0.4509239,
+      "rsi_d": 44.5044,
       "adx": 27.3945,
       "bbw_pct": 0.008333333,
-      "accum": 0.6206217,
+      "accum": 0.6217014,
       "above_ma50": false,
-      "atr_pct": 6.346602
+      "atr_pct": 6.312499
      },
      "signal": null
     }
@@ -6270,13 +6413,13 @@
      "type": "crypto",
      "symbol": "SUNUSDT",
      "name": "Sun Token",
-     "price": 0.01307034,
-     "change_24h": 0.12447,
-     "change_7d": 0.1018,
-     "rel_7d": -7.5582,
+     "price": 0.01306871,
+     "change_24h": 0.11872,
+     "change_7d": -0.098,
+     "rel_7d": -7.3722,
      "rsi": 48.7175,
-     "dist_from_ma20": -0.1158534,
-     "volume_ratio": 0.2229156,
+     "dist_from_ma20": -0.12831,
+     "volume_ratio": 0.2230687,
      "macd": {
       "macd": 4.732335e-07,
       "signal": 2.720745e-06,
@@ -6321,7 +6464,7 @@
      ],
      "trending": false,
      "mcap_rank": 129,
-     "volume_24h": 8283746.0,
+     "volume_24h": 8277655.0,
      "venue": "Kraken, Binance o altri exchange · imposta subito l'ordine stop",
      "daily": {
       "breakout20": false,
@@ -6329,11 +6472,11 @@
       "hi20": 0.01329,
       "dist_top20": 1.65538,
       "ext": 0.01147798,
-      "vr": 0.1782719,
+      "vr": 0.1783176,
       "rsi_d": 39.85519,
       "adx": 42.72341,
       "bbw_pct": 0.008333333,
-      "accum": 0.3141298,
+      "accum": 0.3141319,
       "above_ma50": false,
       "atr_pct": 1.435781
      },
@@ -6343,24 +6486,24 @@
      "type": "crypto",
      "symbol": "CAKEUSDT",
      "name": "PancakeSwap",
-     "price": 1.53,
-     "change_24h": 0.97944,
-     "change_7d": 7.74,
-     "rel_7d": 0.08,
-     "rsi": 62.24413,
-     "dist_from_ma20": 1.08351,
-     "volume_ratio": 0.5292669,
+     "price": 1.54,
+     "change_24h": 1.12509,
+     "change_7d": 7.566,
+     "rel_7d": 0.2918,
+     "rsi": 63.98525,
+     "dist_from_ma20": 1.720664,
+     "volume_ratio": 0.5629626,
      "macd": {
-      "macd": 0.0195569,
-      "signal": 0.0206733,
-      "histogram": -0.001116398,
+      "macd": 0.0201153,
+      "signal": 0.02078498,
+      "histogram": -0.0006696743,
       "crossover": null
      },
      "bollinger": {
-      "upper": 1.545433,
-      "lower": 1.481767,
-      "middle": 1.5136,
-      "percent_b": 0.8047122
+      "upper": 1.546768,
+      "lower": 1.481132,
+      "middle": 1.51395,
+      "percent_b": 0.8968916
      },
      "score": 82.5,
      "signals": [
@@ -6372,7 +6515,7 @@
       {
        "kind": "bull",
        "label": "Vicino al tetto",
-       "value": "-0.9%"
+       "value": "-0.5%"
       },
       {
        "kind": "bull",
@@ -6383,21 +6526,21 @@
      "flags": [],
      "trending": false,
      "mcap_rank": 90,
-     "volume_24h": 22860900.0,
+     "volume_24h": 23691250.0,
      "venue": "Kraken, Binance o altri exchange · imposta subito l'ordine stop",
      "daily": {
       "breakout20": false,
       "breakout55": false,
       "hi20": 1.547,
-      "dist_top20": 0.9049774,
-      "ext": 8.308605,
-      "vr": 0.2704608,
-      "rsi_d": 59.32839,
+      "dist_top20": 0.4524887,
+      "ext": 8.776267,
+      "vr": 0.2811624,
+      "rsi_d": 60.05041,
       "adx": 23.15337,
       "bbw_pct": 0.1166667,
-      "accum": 0.4177515,
+      "accum": 0.4184049,
       "above_ma50": true,
-      "atr_pct": 4.367727
+      "atr_pct": 4.375703
      },
      "signal": null
     },
@@ -6405,24 +6548,24 @@
      "type": "crypto",
      "symbol": "ADIUSDT",
      "name": "ADI",
-     "price": 6.94,
-     "change_24h": 0.18279,
-     "change_7d": -0.3791,
-     "rel_7d": -8.0391,
-     "rsi": 40.4374,
-     "dist_from_ma20": 0.01361857,
-     "volume_ratio": 1.353239,
+     "price": 6.93,
+     "change_24h": 0.14995,
+     "change_7d": -0.4656,
+     "rel_7d": -7.7398,
+     "rsi": 39.45799,
+     "dist_from_ma20": -0.1294858,
+     "volume_ratio": 1.404554,
      "macd": {
-      "macd": -0.006811596,
-      "signal": -0.004607829,
-      "histogram": -0.002203767,
+      "macd": -0.006923277,
+      "signal": -0.004630166,
+      "histogram": -0.002293112,
       "crossover": null
      },
      "bollinger": {
-      "upper": 6.96852,
-      "lower": 6.90959,
-      "middle": 6.939055,
-      "percent_b": 0.2004113
+      "upper": 6.968624,
+      "lower": 6.909346,
+      "middle": 6.938985,
+      "percent_b": 0.1797292
      },
      "score": 78.8,
      "signals": [
@@ -6446,26 +6589,88 @@
       {
        "code": "liquidita",
        "label": "Liquidità bassa",
-       "value": "6.5M$/24h"
+       "value": "6.4M$/24h"
       }
      ],
      "trending": false,
      "mcap_rank": 118,
-     "volume_24h": 6474528.0,
+     "volume_24h": 6449760.0,
      "venue": "Kraken, Binance o altri exchange · imposta subito l'ordine stop",
      "daily": {
       "breakout20": false,
       "breakout55": false,
       "hi20": 7.1272,
-      "dist_top20": 2.887529,
-      "ext": -0.5965157,
-      "vr": 0.7948267,
-      "rsi_d": 32.99682,
+      "dist_top20": 2.907173,
+      "ext": -0.615623,
+      "vr": 0.8113914,
+      "rsi_d": 32.86537,
       "adx": 44.79175,
       "bbw_pct": 0.008333333,
-      "accum": 0.3545294,
+      "accum": 0.3554869,
       "above_ma50": false,
-      "atr_pct": 1.171025
+      "atr_pct": 1.171262
+     },
+     "signal": null
+    },
+    {
+     "type": "crypto",
+     "symbol": "BCHUSDT",
+     "name": "Bitcoin Cash",
+     "price": 189.1,
+     "change_24h": 2.05091,
+     "change_7d": 2.4493,
+     "rel_7d": -4.8249,
+     "rsi": 62.19339,
+     "dist_from_ma20": 1.601118,
+     "volume_ratio": 0.4343919,
+     "macd": {
+      "macd": 1.413407,
+      "signal": 1.229118,
+      "histogram": 0.1842894,
+      "crossover": null
+     },
+     "bollinger": {
+      "upper": 189.5942,
+      "lower": 182.6458,
+      "middle": 186.12,
+      "percent_b": 1.015219
+     },
+     "score": 76.2,
+     "signals": [
+      {
+       "kind": "bull",
+       "label": "Volatilità ai minimi",
+       "value": "2° pct"
+      },
+      {
+       "kind": "bull",
+       "label": "Vicino al tetto",
+       "value": "-2.0%"
+      },
+      {
+       "kind": "bear",
+       "label": "Sotto MA50",
+       "value": ""
+      }
+     ],
+     "flags": [],
+     "trending": false,
+     "mcap_rank": 22,
+     "volume_24h": 52823610.0,
+     "venue": "Trade Republic (lo stop lo controlli tu: accetta solo ordini a mercato) o Kraken/Binance con ordine stop",
+     "daily": {
+      "breakout20": false,
+      "breakout55": false,
+      "hi20": 193.6,
+      "dist_top20": 2.014463,
+      "ext": 3.291498,
+      "vr": 0.2875756,
+      "rsi_d": 50.23672,
+      "adx": 23.53354,
+      "bbw_pct": 0.025,
+      "accum": 0.7890409,
+      "above_ma50": false,
+      "atr_pct": 5.572176
      },
      "signal": null
     },
@@ -6473,36 +6678,36 @@
      "type": "crypto",
      "symbol": "PENDLEUSDT",
      "name": "Pendle",
-     "price": 0.976998,
-     "change_24h": 2.96547,
-     "change_7d": 5.4021,
-     "rel_7d": -2.2579,
-     "rsi": 59.83874,
-     "dist_from_ma20": 1.828965,
-     "volume_ratio": 0.8276632,
+     "price": 0.982824,
+     "change_24h": 3.58052,
+     "change_7d": 6.5327,
+     "rel_7d": -0.7415,
+     "rsi": 61.36751,
+     "dist_from_ma20": 2.404168,
+     "volume_ratio": 0.8758266,
      "macd": {
-      "macd": 0.0111078,
-      "signal": 0.009903286,
-      "histogram": 0.001204511,
+      "macd": 0.01158643,
+      "signal": 0.009999013,
+      "histogram": 0.001587417,
       "crossover": null
      },
      "bollinger": {
-      "upper": 0.9905014,
-      "lower": 0.9283986,
-      "middle": 0.95945,
-      "percent_b": 0.8631075
+      "upper": 0.991768,
+      "lower": 0.927732,
+      "middle": 0.95975,
+      "percent_b": 0.9411586
      },
-     "score": 77.5,
+     "score": 76.2,
      "signals": [
       {
        "kind": "bull",
        "label": "Volatilità ai minimi",
-       "value": "8° pct"
+       "value": "9° pct"
       },
       {
        "kind": "bull",
        "label": "Vicino al tetto",
-       "value": "-2.3%"
+       "value": "-1.7%"
       },
       {
        "kind": "bull",
@@ -6517,84 +6722,22 @@
      ],
      "flags": [],
      "trending": false,
-     "mcap_rank": 157,
-     "volume_24h": 22615090.0,
+     "mcap_rank": 156,
+     "volume_24h": 23267380.0,
      "venue": "Kraken, Binance o altri exchange · imposta subito l'ordine stop",
      "daily": {
       "breakout20": false,
       "breakout55": false,
       "hi20": 1.005,
-      "dist_top20": 2.288557,
-      "ext": 6.013171,
-      "vr": 0.3705313,
-      "rsi_d": 47.36334,
-      "adx": 35.92479,
-      "bbw_pct": 0.08333333,
-      "accum": 0.5126332,
+      "dist_top20": 1.691542,
+      "ext": 6.626376,
+      "vr": 0.3851268,
+      "rsi_d": 47.99648,
+      "adx": 35.84612,
+      "bbw_pct": 0.09166667,
+      "accum": 0.5137248,
       "above_ma50": false,
-      "atr_pct": 7.354176
-     },
-     "signal": null
-    },
-    {
-     "type": "crypto",
-     "symbol": "BCHUSDT",
-     "name": "Bitcoin Cash",
-     "price": 188.89,
-     "change_24h": 1.9598,
-     "change_7d": 2.246,
-     "rel_7d": -5.414,
-     "rsi": 61.19727,
-     "dist_from_ma20": 1.501921,
-     "volume_ratio": 0.3874109,
-     "macd": {
-      "macd": 1.373521,
-      "signal": 1.22114,
-      "histogram": 0.1523806,
-      "crossover": null
-     },
-     "bollinger": {
-      "upper": 189.4717,
-      "lower": 182.7183,
-      "middle": 186.095,
-      "percent_b": 0.9597725
-     },
-     "score": 76.2,
-     "signals": [
-      {
-       "kind": "bull",
-       "label": "Volatilità ai minimi",
-       "value": "2° pct"
-      },
-      {
-       "kind": "bull",
-       "label": "Vicino al tetto",
-       "value": "-2.3%"
-      },
-      {
-       "kind": "bear",
-       "label": "Sotto MA50",
-       "value": ""
-      }
-     ],
-     "flags": [],
-     "trending": false,
-     "mcap_rank": 22,
-     "volume_24h": 51901340.0,
-     "venue": "Trade Republic (lo stop lo controlli tu: accetta solo ordini a mercato) o Kraken/Binance con ordine stop",
-     "daily": {
-      "breakout20": false,
-      "breakout55": false,
-      "hi20": 193.6,
-      "dist_top20": 2.272727,
-      "ext": 3.033273,
-      "vr": 0.2688204,
-      "rsi_d": 49.83876,
-      "adx": 23.63716,
-      "bbw_pct": 0.025,
-      "accum": 0.7874512,
-      "above_ma50": false,
-      "atr_pct": 5.556699
+      "atr_pct": 7.338434
      },
      "signal": null
     },
@@ -6602,24 +6745,24 @@
      "type": "crypto",
      "symbol": "JTOUSDT",
      "name": "Jito",
-     "price": 0.164363,
-     "change_24h": -2.00021,
-     "change_7d": 10.5388,
-     "rel_7d": 2.8788,
-     "rsi": 50.98919,
-     "dist_from_ma20": -2.469663,
-     "volume_ratio": 0.2300073,
+     "price": 0.16476,
+     "change_24h": -1.89777,
+     "change_7d": 10.5932,
+     "rel_7d": 3.319,
+     "rsi": 51.98637,
+     "dist_from_ma20": -2.248591,
+     "volume_ratio": 0.2418599,
      "macd": {
-      "macd": 0.002437393,
-      "signal": 0.003869618,
-      "histogram": -0.001432226,
+      "macd": 0.002477279,
+      "signal": 0.003877596,
+      "histogram": -0.001400317,
       "crossover": null
      },
      "bollinger": {
-      "upper": 0.1768077,
-      "lower": 0.1602423,
-      "middle": 0.168525,
-      "percent_b": 0.263061
+      "upper": 0.1767881,
+      "lower": 0.1603119,
+      "middle": 0.16855,
+      "percent_b": 0.2906066
      },
      "score": 75.0,
      "signals": [
@@ -6648,26 +6791,26 @@
       {
        "code": "liquidita",
        "label": "Liquidità bassa",
-       "value": "7.3M$/24h"
+       "value": "8.2M$/24h"
       }
      ],
      "trending": false,
      "mcap_rank": 244,
-     "volume_24h": 7278460.0,
+     "volume_24h": 8234458.0,
      "venue": "Kraken, Binance o altri exchange · imposta subito l'ordine stop",
      "daily": {
       "breakout20": false,
       "breakout55": false,
       "hi20": 0.1868,
-      "dist_top20": 11.88437,
-      "ext": 6.060118,
-      "vr": 0.2753069,
-      "rsi_d": 43.67763,
+      "dist_top20": 11.6167,
+      "ext": 6.365159,
+      "vr": 0.2820038,
+      "rsi_d": 43.91129,
       "adx": 30.61238,
       "bbw_pct": 0.06666667,
-      "accum": 1.281123,
+      "accum": 1.282105,
       "above_ma50": false,
-      "atr_pct": 9.161748
+      "atr_pct": 9.134002
      },
      "signal": null
     },
@@ -6675,24 +6818,24 @@
      "type": "crypto",
      "symbol": "FETUSDT",
      "name": "Artificial Superintelligence Alliance",
-     "price": 0.079036,
-     "change_24h": -0.58363,
-     "change_7d": -5.4547,
-     "rel_7d": -13.1147,
-     "rsi": 44.08409,
-     "dist_from_ma20": -1.285206,
-     "volume_ratio": 0.4456096,
+     "price": 0.079498,
+     "change_24h": -0.13398,
+     "change_7d": -5.1004,
+     "rel_7d": -12.3746,
+     "rsi": 46.93315,
+     "dist_from_ma20": -0.7391684,
+     "volume_ratio": 0.4689691,
      "macd": {
-      "macd": -0.0006017684,
-      "signal": -0.0005442505,
-      "histogram": -5.751784e-05,
+      "macd": -0.0005618823,
+      "signal": -0.0005362733,
+      "histogram": -2.560901e-05,
       "crossover": null
      },
      "bollinger": {
-      "upper": 0.08220628,
-      "lower": 0.07792372,
-      "middle": 0.080065,
-      "percent_b": 0.274668
+      "upper": 0.08219704,
+      "lower": 0.07798296,
+      "middle": 0.08009,
+      "percent_b": 0.3837229
      },
      "score": 73.8,
      "signals": [
@@ -6713,23 +6856,23 @@
       }
      ],
      "flags": [],
-     "trending": false,
+     "trending": true,
      "mcap_rank": 150,
-     "volume_24h": 26561140.0,
+     "volume_24h": 26776580.0,
      "venue": "Kraken, Binance o altri exchange · imposta subito l'ordine stop",
      "daily": {
       "breakout20": false,
       "breakout55": false,
       "hi20": 0.096,
-      "dist_top20": 17.60417,
-      "ext": -5.331817,
-      "vr": 0.3047317,
-      "rsi_d": 33.15613,
+      "dist_top20": 17.08333,
+      "ext": -4.761905,
+      "vr": 0.311623,
+      "rsi_d": 33.92642,
       "adx": 35.33367,
       "bbw_pct": 0.008333333,
-      "accum": 1.129432,
+      "accum": 1.130231,
       "above_ma50": false,
-      "atr_pct": 8.85711
+      "atr_pct": 8.810448
      },
      "signal": null
     },
@@ -6737,24 +6880,24 @@
      "type": "crypto",
      "symbol": "AVAXUSDT",
      "name": "Avalanche",
-     "price": 5.77,
-     "change_24h": 0.78203,
-     "change_7d": -3.6685,
-     "rel_7d": -11.3285,
-     "rsi": 46.62239,
-     "dist_from_ma20": -1.418076,
-     "volume_ratio": 0.4647898,
+     "price": 5.79,
+     "change_24h": 1.16562,
+     "change_7d": -3.4448,
+     "rel_7d": -10.719,
+     "rsi": 48.7916,
+     "dist_from_ma20": -1.098338,
+     "volume_ratio": 0.5033029,
      "macd": {
-      "macd": -0.02462588,
-      "signal": -0.01700472,
-      "histogram": -0.007621163,
+      "macd": -0.02255181,
+      "signal": -0.01658991,
+      "histogram": -0.005961904,
       "crossover": null
      },
      "bollinger": {
-      "upper": 6.074647,
-      "lower": 5.631353,
-      "middle": 5.853,
-      "percent_b": 0.3353234
+      "upper": 6.074519,
+      "lower": 5.634081,
+      "middle": 5.8543,
+      "percent_b": 0.3903365
      },
      "score": 68.8,
      "signals": [
@@ -6777,21 +6920,21 @@
      "flags": [],
      "trending": false,
      "mcap_rank": 29,
-     "volume_24h": 80282600.0,
+     "volume_24h": 85879640.0,
      "venue": "Trade Republic (lo stop lo controlli tu: accetta solo ordini a mercato) o Kraken/Binance con ordine stop",
      "daily": {
       "breakout20": false,
       "breakout55": false,
       "hi20": 6.222,
-      "dist_top20": 7.103825,
-      "ext": -0.2691697,
-      "vr": 0.3640191,
-      "rsi_d": 43.07037,
+      "dist_top20": 6.685953,
+      "ext": 0.1569805,
+      "vr": 0.3817847,
+      "rsi_d": 43.84627,
       "adx": 19.59567,
       "bbw_pct": 0.008333333,
-      "accum": 0.5133655,
+      "accum": 0.5144523,
       "above_ma50": false,
-      "atr_pct": 5.683477
+      "atr_pct": 5.661717
      },
      "signal": null
     },
@@ -6799,24 +6942,24 @@
      "type": "crypto",
      "symbol": "SUIUSDT",
      "name": "Sui",
-     "price": 0.573055,
-     "change_24h": 0.71678,
-     "change_7d": -3.2874,
-     "rel_7d": -10.9474,
-     "rsi": 48.79242,
-     "dist_from_ma20": -1.006253,
-     "volume_ratio": 0.4749107,
+     "price": 0.57544,
+     "change_24h": 1.19982,
+     "change_7d": -3.1019,
+     "rel_7d": -10.3761,
+     "rsi": 50.80053,
+     "dist_from_ma20": -0.6208606,
+     "volume_ratio": 0.5088827,
      "macd": {
-      "macd": -0.000591767,
-      "signal": 0.000214929,
-      "histogram": -0.000806696,
+      "macd": -0.0003444736,
+      "signal": 0.0002643877,
+      "histogram": -0.0006088613,
       "crossover": null
      },
      "bollinger": {
-      "upper": 0.5959055,
-      "lower": 0.5618545,
-      "middle": 0.57888,
-      "percent_b": 0.3508117
+      "upper": 0.5959286,
+      "lower": 0.5621414,
+      "middle": 0.579035,
+      "percent_b": 0.4368103
      },
      "score": 68.8,
      "signals": [
@@ -6839,21 +6982,21 @@
      "flags": [],
      "trending": false,
      "mcap_rank": 35,
-     "volume_24h": 110246600.0,
+     "volume_24h": 117398600.0,
      "venue": "Kraken, Binance o altri exchange · imposta subito l'ordine stop",
      "daily": {
       "breakout20": false,
       "breakout55": false,
       "hi20": 0.6249,
-      "dist_top20": 8.177308,
-      "ext": -0.04442083,
-      "vr": 0.4347644,
-      "rsi_d": 43.72036,
+      "dist_top20": 7.681229,
+      "ext": 0.4684697,
+      "vr": 0.4509239,
+      "rsi_d": 44.5044,
       "adx": 27.3945,
       "bbw_pct": 0.008333333,
-      "accum": 0.6206217,
+      "accum": 0.6217014,
       "above_ma50": false,
-      "atr_pct": 6.346602
+      "atr_pct": 6.312499
      },
      "signal": null
     },
@@ -6861,24 +7004,24 @@
      "type": "crypto",
      "symbol": "SKYUSDT",
      "name": "Sky",
-     "price": 0.04451587,
-     "change_24h": 1.23196,
-     "change_7d": -1.4486,
-     "rel_7d": -9.1086,
-     "rsi": 54.12844,
-     "dist_from_ma20": 1.387881,
-     "volume_ratio": 0.139167,
+     "price": 0.044678,
+     "change_24h": 1.59195,
+     "change_7d": -1.1245,
+     "rel_7d": -8.3987,
+     "rsi": 55.19356,
+     "dist_from_ma20": 1.739764,
+     "volume_ratio": 0.1547869,
      "macd": {
-      "macd": 7.276617e-05,
-      "signal": -5.08057e-05,
-      "histogram": 0.0001235719,
+      "macd": 8.473199e-05,
+      "signal": -4.841254e-05,
+      "histogram": 0.0001331445,
       "crossover": null
      },
      "bollinger": {
-      "upper": 0.04500135,
-      "lower": 0.04281165,
-      "middle": 0.0439065,
-      "percent_b": 0.8075771
+      "upper": 0.04502907,
+      "lower": 0.04279893,
+      "middle": 0.043914,
+      "percent_b": 0.8658971
      },
      "score": 68.8,
      "signals": [
@@ -6902,26 +7045,26 @@
       {
        "code": "liquidita",
        "label": "Liquidità bassa",
-       "value": "5.5M$/24h"
+       "value": "6.2M$/24h"
       }
      ],
      "trending": false,
      "mcap_rank": 63,
-     "volume_24h": 5453882.0,
+     "volume_24h": 6201929.0,
      "venue": "Kraken, Binance o altri exchange · imposta subito l'ordine stop",
      "daily": {
       "breakout20": false,
       "breakout55": false,
       "hi20": 0.04979,
-      "dist_top20": 10.46395,
-      "ext": 1.783146,
-      "vr": 0.302897,
-      "rsi_d": 48.0406,
-      "adx": 16.89265,
+      "dist_top20": 10.16268,
+      "ext": 2.108135,
+      "vr": 0.3143627,
+      "rsi_d": 48.41789,
+      "adx": 16.93436,
       "bbw_pct": 0.04166667,
-      "accum": 1.174286,
+      "accum": 1.175281,
       "above_ma50": false,
-      "atr_pct": 8.366976
+      "atr_pct": 8.361274
      },
      "signal": null
     }
@@ -7181,10 +7324,10 @@
       "median": -0.3621402
      },
      "3d": {
-      "n": 729,
-      "win": 48.69684,
-      "avg": -0.6814752,
-      "median": -0.1013171
+      "n": 730,
+      "win": 48.63014,
+      "avg": -0.6847757,
+      "median": -0.1123509
      },
      "7d": {
       "n": 569,
@@ -7204,10 +7347,10 @@
       "median": -0.7189405
      },
      "3d": {
-      "n": 153,
-      "win": 48.36601,
-      "avg": -1.166396,
-      "median": -0.2862776
+      "n": 154,
+      "win": 48.05195,
+      "avg": -1.158822,
+      "median": -0.1530591
      },
      "7d": {
       "n": 118,
@@ -7280,8 +7423,8 @@
      "3d": null,
      "7d": null
     },
-    "last_ret": 0.0,
-    "max_up": 0.0,
+    "last_ret": 0.9566601,
+    "max_up": 0.9566601,
     "max_down": 0.0,
     "alerted": false,
     "kind": null,
@@ -7301,9 +7444,9 @@
      "3d": null,
      "7d": null
     },
-    "last_ret": -1.016881,
+    "last_ret": -1.058873,
     "max_up": 0.0,
-    "max_down": -1.016881,
+    "max_down": -1.058873,
     "alerted": false,
     "kind": null,
     "status": null,
@@ -7322,8 +7465,8 @@
      "3d": null,
      "7d": null
     },
-    "last_ret": -0.006506406,
-    "max_up": 0.0,
+    "last_ret": 0.3926209,
+    "max_up": 0.3926209,
     "max_down": -0.2061717,
     "alerted": false,
     "kind": null,
@@ -7343,8 +7486,8 @@
      "3d": null,
      "7d": null
     },
-    "last_ret": -0.151407,
-    "max_up": 0.0,
+    "last_ret": 0.3367501,
+    "max_up": 0.3367501,
     "max_down": -0.2680079,
     "alerted": false,
     "kind": null,
@@ -7364,8 +7507,8 @@
      "3d": null,
      "7d": null
     },
-    "last_ret": 2.993186,
-    "max_up": 2.993186,
+    "last_ret": 5.208162,
+    "max_up": 5.208162,
     "max_down": -0.5261139,
     "alerted": false,
     "kind": "momentum",
@@ -7385,8 +7528,8 @@
      "3d": null,
      "7d": null
     },
-    "last_ret": 0.0,
-    "max_up": 0.0,
+    "last_ret": 0.5457948,
+    "max_up": 0.5457948,
     "max_down": -0.1852698,
     "alerted": false,
     "kind": null,
@@ -7406,7 +7549,7 @@
      "3d": null,
      "7d": null
     },
-    "last_ret": -0.6870185,
+    "last_ret": -0.08554275,
     "max_up": 0.0,
     "max_down": -0.6870185,
     "alerted": false,
@@ -7448,8 +7591,8 @@
      "3d": null,
      "7d": null
     },
-    "last_ret": 0.0,
-    "max_up": 0.2631579,
+    "last_ret": 0.7894737,
+    "max_up": 0.7894737,
     "max_down": 0.0,
     "alerted": false,
     "kind": null,
@@ -7469,8 +7612,8 @@
      "3d": null,
      "7d": null
     },
-    "last_ret": -0.2793296,
-    "max_up": 0.6207325,
+    "last_ret": 0.7759156,
+    "max_up": 0.7759156,
     "max_down": -0.4345127,
     "alerted": false,
     "kind": null,
@@ -7490,7 +7633,7 @@
      "3d": null,
      "7d": null
     },
-    "last_ret": 0.0,
+    "last_ret": 0.4784689,
     "max_up": 0.4784689,
     "max_down": -0.4784689,
     "alerted": false,
@@ -7511,8 +7654,8 @@
      "3d": null,
      "7d": null
     },
-    "last_ret": 0.2560265,
-    "max_up": 0.5319041,
+    "last_ret": 0.7314317,
+    "max_up": 0.7314317,
     "max_down": -0.1817127,
     "alerted": false,
     "kind": null,
@@ -7532,8 +7675,8 @@
      "3d": null,
      "7d": null
     },
-    "last_ret": 0.9135591,
-    "max_up": 0.9135591,
+    "last_ret": 1.025751,
+    "max_up": 1.025751,
     "max_down": -0.9990384,
     "alerted": false,
     "kind": null,
@@ -7553,8 +7696,8 @@
      "3d": null,
      "7d": null
     },
-    "last_ret": 0.1997913,
-    "max_up": 0.8125589,
+    "last_ret": 0.9470553,
+    "max_up": 0.9470553,
     "max_down": -0.4481352,
     "alerted": false,
     "kind": null,
@@ -7574,7 +7717,7 @@
      "3d": null,
      "7d": null
     },
-    "last_ret": -1.426002,
+    "last_ret": -1.389838,
     "max_up": 0.8112506,
     "max_down": -1.62408,
     "alerted": false,
@@ -7595,7 +7738,7 @@
      "3d": null,
      "7d": null
     },
-    "last_ret": -0.181143,
+    "last_ret": -0.1672089,
     "max_up": 0.1497913,
     "max_down": -0.181143,
     "alerted": false,
@@ -7616,8 +7759,8 @@
      "3d": null,
      "7d": null
     },
-    "last_ret": 0.282426,
-    "max_up": 0.303608,
+    "last_ret": 0.3318506,
+    "max_up": 0.3318506,
     "max_down": -0.03530325,
     "alerted": false,
     "kind": null,
@@ -7637,7 +7780,7 @@
      "3d": null,
      "7d": null
     },
-    "last_ret": -0.85479,
+    "last_ret": -0.0312728,
     "max_up": 0.0,
     "max_down": -1.157094,
     "alerted": false,
@@ -7658,7 +7801,7 @@
      "3d": null,
      "7d": null
     },
-    "last_ret": 1.764394,
+    "last_ret": 2.115091,
     "max_up": 2.702703,
     "max_down": -0.3569313,
     "alerted": false,
@@ -7679,8 +7822,8 @@
      "3d": null,
      "7d": null
     },
-    "last_ret": 0.2813426,
-    "max_up": 0.6896538,
+    "last_ret": 0.8793368,
+    "max_up": 0.8793368,
     "max_down": -0.5151618,
     "alerted": false,
     "kind": null,
@@ -7741,7 +7884,7 @@
     "rule": "crypto_v4",
     "started": "2026-10-31T10:01:18+00:00",
     "bench": {
-     "BTC": -35.48871
+     "BTC": -35.20043
     },
     "initial": 10000.0,
     "cash": 10000.0,
@@ -7758,511 +7901,511 @@
     "verdict": {
      "code": "raccolta",
      "label": "In raccolta · 0/20 operazioni",
-     "market": -35.48871
+     "market": -35.20043
     },
     "history": [
      [
-      "2026-11-27T06:01:26+00:00",
+      "2026-11-27T06:31:10+00:00",
       10000.0
      ],
      [
-      "2026-11-27T12:01:26+00:00",
+      "2026-11-27T12:31:13+00:00",
       10000.0
      ],
      [
-      "2026-11-27T17:12:47+00:00",
+      "2026-11-27T17:31:06+00:00",
       10000.0
      ],
      [
-      "2026-11-27T23:01:23+00:00",
+      "2026-11-27T23:31:03+00:00",
       10000.0
      ],
      [
-      "2026-11-28T05:01:19+00:00",
+      "2026-11-28T05:31:09+00:00",
       10000.0
      ],
      [
-      "2026-11-28T10:31:10+00:00",
+      "2026-11-28T11:01:18+00:00",
       10000.0
      ],
      [
-      "2026-11-28T16:31:12+00:00",
+      "2026-11-28T17:01:20+00:00",
       10000.0
      ],
      [
-      "2026-11-28T22:19:19+00:00",
+      "2026-11-28T22:31:12+00:00",
       10000.0
      ],
      [
-      "2026-11-29T04:01:22+00:00",
+      "2026-11-29T04:31:08+00:00",
       10000.0
      ],
      [
-      "2026-11-29T10:01:21+00:00",
+      "2026-11-29T10:31:08+00:00",
       10000.0
      ],
      [
-      "2026-11-29T16:01:21+00:00",
+      "2026-11-29T16:31:11+00:00",
       10000.0
      ],
      [
-      "2026-11-29T22:01:21+00:00",
+      "2026-11-29T22:24:39+00:00",
       10000.0
      ],
      [
-      "2026-11-30T04:00:11+00:00",
+      "2026-11-30T04:31:09+00:00",
       10000.0
      ],
      [
-      "2026-11-30T10:01:28+00:00",
+      "2026-11-30T10:31:14+00:00",
       10000.0
      ],
      [
-      "2026-11-30T15:31:13+00:00",
+      "2026-11-30T16:01:27+00:00",
       10000.0
      ],
      [
-      "2026-11-30T21:31:19+00:00",
+      "2026-11-30T22:01:31+00:00",
       10000.0
      ],
      [
-      "2026-12-01T03:31:14+00:00",
+      "2026-12-01T04:01:21+00:00",
       10000.0
      ],
      [
-      "2026-12-01T09:15:35+00:00",
+      "2026-12-01T09:31:12+00:00",
       10000.0
      ],
      [
-      "2026-12-01T15:01:31+00:00",
+      "2026-12-01T15:31:13+00:00",
       10000.0
      ],
      [
-      "2026-12-01T21:01:23+00:00",
+      "2026-12-01T21:31:18+00:00",
       10000.0
      ],
      [
-      "2026-12-02T03:01:19+00:00",
+      "2026-12-02T03:31:05+00:00",
       10000.0
      ],
      [
-      "2026-12-02T09:01:23+00:00",
+      "2026-12-02T09:31:13+00:00",
       10000.0
      ],
      [
-      "2026-12-02T15:01:26+00:00",
+      "2026-12-02T15:31:17+00:00",
       10000.0
      ],
      [
-      "2026-12-02T21:01:29+00:00",
+      "2026-12-02T21:31:15+00:00",
       10000.0
      ],
      [
-      "2026-12-03T03:01:22+00:00",
+      "2026-12-03T03:31:03+00:00",
       10000.0
      ],
      [
-      "2026-12-03T09:01:24+00:00",
+      "2026-12-03T09:17:24+00:00",
       10000.0
      ],
      [
-      "2026-12-03T14:31:10+00:00",
+      "2026-12-03T15:01:28+00:00",
       10000.0
      ],
      [
-      "2026-12-03T20:31:13+00:00",
+      "2026-12-03T21:01:20+00:00",
       10000.0
      ],
      [
-      "2026-12-04T02:31:11+00:00",
+      "2026-12-04T03:01:35+00:00",
       10000.0
      ],
      [
-      "2026-12-04T08:31:08+00:00",
+      "2026-12-04T09:01:23+00:00",
       10000.0
      ],
      [
-      "2026-12-04T14:31:15+00:00",
+      "2026-12-04T15:01:27+00:00",
       10000.0
      ],
      [
-      "2026-12-04T20:01:27+00:00",
+      "2026-12-04T20:31:05+00:00",
       10000.0
      ],
      [
-      "2026-12-05T02:01:17+00:00",
+      "2026-12-05T02:31:05+00:00",
       10000.0
      ],
      [
-      "2026-12-05T08:01:16+00:00",
+      "2026-12-05T08:31:06+00:00",
       10000.0
      ],
      [
-      "2026-12-05T14:01:14+00:00",
+      "2026-12-05T14:31:05+00:00",
       10000.0
      ],
      [
-      "2026-12-05T20:01:14+00:00",
+      "2026-12-05T20:31:15+00:00",
       10000.0
      ],
      [
-      "2026-12-06T02:01:19+00:00",
+      "2026-12-06T02:31:07+00:00",
       10000.0
      ],
      [
-      "2026-12-06T07:01:15+00:00",
+      "2026-12-06T07:31:09+00:00",
       10000.0
      ],
      [
-      "2026-12-06T12:59:56+00:00",
+      "2026-12-06T13:31:16+00:00",
       10000.0
      ],
      [
-      "2026-12-06T19:01:28+00:00",
+      "2026-12-06T19:31:10+00:00",
       10000.0
      ],
      [
-      "2026-12-07T01:01:21+00:00",
+      "2026-12-07T01:31:04+00:00",
       10000.0
      ],
      [
-      "2026-12-07T07:01:19+00:00",
+      "2026-12-07T07:31:05+00:00",
       10000.0
      ],
      [
-      "2026-12-07T13:01:21+00:00",
+      "2026-12-07T13:31:08+00:00",
       10000.0
      ],
      [
-      "2026-12-07T18:31:19+00:00",
+      "2026-12-07T19:01:19+00:00",
       10000.0
      ],
      [
-      "2026-12-08T00:31:09+00:00",
+      "2026-12-08T01:01:13+00:00",
       10000.0
      ],
      [
-      "2026-12-08T06:31:07+00:00",
+      "2026-12-08T06:52:13+00:00",
       10000.0
      ],
      [
-      "2026-12-08T12:31:14+00:00",
+      "2026-12-08T13:01:27+00:00",
       10000.0
      ],
      [
-      "2026-12-08T18:31:09+00:00",
+      "2026-12-08T19:01:22+00:00",
       10000.0
      ],
      [
-      "2026-12-09T00:01:18+00:00",
+      "2026-12-09T00:31:33+00:00",
       10000.0
      ],
      [
-      "2026-12-09T05:31:02+00:00",
+      "2026-12-09T06:01:19+00:00",
       10000.0
      ],
      [
-      "2026-12-09T11:31:13+00:00",
+      "2026-12-09T12:01:27+00:00",
       10000.0
      ],
      [
-      "2026-12-09T17:31:08+00:00",
+      "2026-12-09T18:01:27+00:00",
       10000.0
      ],
      [
-      "2026-12-09T23:31:04+00:00",
+      "2026-12-10T00:01:33+00:00",
       10000.0
      ],
      [
-      "2026-12-10T05:31:13+00:00",
+      "2026-12-10T06:01:30+00:00",
       10000.0
      ],
      [
-      "2026-12-10T11:31:15+00:00",
+      "2026-12-10T12:01:21+00:00",
       10000.0
      ],
      [
-      "2026-12-10T17:31:13+00:00",
+      "2026-12-10T18:01:22+00:00",
       10000.0
      ],
      [
-      "2026-12-10T23:31:06+00:00",
+      "2026-12-11T00:01:28+00:00",
       10000.0
      ],
      [
-      "2026-12-11T05:31:10+00:00",
+      "2026-12-11T06:01:18+00:00",
       10000.0
      ],
      [
-      "2026-12-11T11:31:18+00:00",
+      "2026-12-11T11:57:12+00:00",
       10000.0
      ],
      [
-      "2026-12-11T17:31:14+00:00",
+      "2026-12-11T18:01:27+00:00",
       10000.0
      ],
      [
-      "2026-12-11T23:31:08+00:00",
+      "2026-12-12T00:01:34+00:00",
       10000.0
      ],
      [
-      "2026-12-12T05:31:11+00:00",
+      "2026-12-12T06:01:30+00:00",
       10000.0
      ],
      [
-      "2026-12-12T11:31:06+00:00",
+      "2026-12-12T12:01:18+00:00",
       10000.0
      ],
      [
-      "2026-12-12T16:31:09+00:00",
+      "2026-12-12T17:01:28+00:00",
       10000.0
      ],
      [
-      "2026-12-12T22:31:04+00:00",
+      "2026-12-12T23:01:26+00:00",
       10000.0
      ],
      [
-      "2026-12-13T04:31:19+00:00",
+      "2026-12-13T05:01:21+00:00",
       10000.0
      ],
      [
-      "2026-12-13T10:31:07+00:00",
+      "2026-12-13T11:01:20+00:00",
       10000.0
      ],
      [
-      "2026-12-13T16:31:06+00:00",
+      "2026-12-13T17:01:23+00:00",
       10000.0
      ],
      [
-      "2026-12-13T22:01:17+00:00",
+      "2026-12-13T22:31:12+00:00",
       10000.0
      ],
      [
-      "2026-12-14T04:01:26+00:00",
+      "2026-12-14T04:31:12+00:00",
       10000.0
      ],
      [
-      "2026-12-14T09:47:10+00:00",
+      "2026-12-14T10:01:21+00:00",
       10000.0
      ],
      [
-      "2026-12-14T15:31:09+00:00",
+      "2026-12-14T16:01:28+00:00",
       10000.0
      ],
      [
-      "2026-12-14T21:31:08+00:00",
+      "2026-12-14T22:01:29+00:00",
       10000.0
      ],
      [
-      "2026-12-15T03:31:06+00:00",
+      "2026-12-15T04:01:29+00:00",
       10000.0
      ],
      [
-      "2026-12-15T09:31:13+00:00",
+      "2026-12-15T10:01:30+00:00",
       10000.0
      ],
      [
-      "2026-12-15T15:31:12+00:00",
+      "2026-12-15T16:01:26+00:00",
       10000.0
      ],
      [
-      "2026-12-15T21:31:12+00:00",
+      "2026-12-15T22:01:19+00:00",
       10000.0
      ],
      [
-      "2026-12-16T03:01:24+00:00",
+      "2026-12-16T03:31:05+00:00",
       10000.0
      ],
      [
-      "2026-12-16T09:01:29+00:00",
+      "2026-12-16T09:31:13+00:00",
       10000.0
      ],
      [
-      "2026-12-16T15:01:36+00:00",
+      "2026-12-16T15:31:21+00:00",
       10000.0
      ],
      [
-      "2026-12-16T20:31:06+00:00",
+      "2026-12-16T21:01:37+00:00",
       10000.0
      ],
      [
-      "2026-12-17T02:01:54+00:00",
+      "2026-12-17T02:31:05+00:00",
       10000.0
      ],
      [
-      "2026-12-17T08:01:32+00:00",
+      "2026-12-17T08:31:17+00:00",
       10000.0
      ],
      [
-      "2026-12-17T13:31:39+00:00",
+      "2026-12-17T13:57:38+00:00",
       10000.0
      ],
      [
-      "2026-12-17T19:31:09+00:00",
+      "2026-12-17T20:01:27+00:00",
       10000.0
      ],
      [
-      "2026-12-18T01:31:28+00:00",
+      "2026-12-18T01:59:03+00:00",
       10000.0
      ],
      [
-      "2026-12-18T07:31:14+00:00",
+      "2026-12-18T08:00:22+00:00",
       10000.0
      ],
      [
-      "2026-12-18T13:31:32+00:00",
+      "2026-12-18T14:01:46+00:00",
       10000.0
      ],
      [
-      "2026-12-18T19:31:13+00:00",
+      "2026-12-18T20:01:30+00:00",
       10000.0
      ],
      [
-      "2026-12-19T01:31:13+00:00",
+      "2026-12-19T01:56:28+00:00",
       10000.0
      ],
      [
-      "2026-12-19T07:31:31+00:00",
+      "2026-12-19T08:01:32+00:00",
       10000.0
      ],
      [
-      "2026-12-19T13:01:48+00:00",
+      "2026-12-19T13:31:14+00:00",
       10000.0
      ],
      [
-      "2026-12-19T18:31:10+00:00",
+      "2026-12-19T19:01:19+00:00",
       10000.0
      ],
      [
-      "2026-12-20T00:01:23+00:00",
+      "2026-12-20T00:31:11+00:00",
       10000.0
      ],
      [
-      "2026-12-20T05:31:18+00:00",
+      "2026-12-20T06:01:20+00:00",
       10000.0
      ],
      [
-      "2026-12-20T11:01:23+00:00",
+      "2026-12-20T11:31:08+00:00",
       10000.0
      ],
      [
-      "2026-12-20T17:01:27+00:00",
+      "2026-12-20T17:31:09+00:00",
       10000.0
      ],
      [
-      "2026-12-20T22:59:22+00:00",
+      "2026-12-20T23:31:09+00:00",
       10000.0
      ],
      [
-      "2026-12-21T05:01:28+00:00",
+      "2026-12-21T05:31:26+00:00",
       10000.0
      ],
      [
-      "2026-12-21T11:01:47+00:00",
+      "2026-12-21T11:31:15+00:00",
       10000.0
      ],
      [
-      "2026-12-21T17:01:38+00:00",
+      "2026-12-21T17:31:28+00:00",
       10000.0
      ],
      [
-      "2026-12-21T23:01:41+00:00",
+      "2026-12-21T23:26:42+00:00",
       10000.0
      ],
      [
-      "2026-12-22T04:31:13+00:00",
+      "2026-12-22T05:01:21+00:00",
       10000.0
      ],
      [
-      "2026-12-22T10:31:13+00:00",
+      "2026-12-22T11:01:27+00:00",
       10000.0
      ],
      [
-      "2026-12-22T16:01:31+00:00",
+      "2026-12-22T16:31:26+00:00",
       10000.0
      ],
      [
-      "2026-12-22T22:01:37+00:00",
+      "2026-12-22T22:31:21+00:00",
       10000.0
      ],
      [
-      "2026-12-23T04:01:25+00:00",
+      "2026-12-23T04:31:13+00:00",
       10000.0
      ],
      [
-      "2026-12-23T10:01:26+00:00",
+      "2026-12-23T10:31:15+00:00",
       10000.0
      ],
      [
-      "2026-12-23T15:31:10+00:00",
+      "2026-12-23T16:01:35+00:00",
       10000.0
      ],
      [
-      "2026-12-23T21:31:10+00:00",
+      "2026-12-23T22:01:22+00:00",
       10000.0
      ],
      [
-      "2026-12-24T03:31:06+00:00",
+      "2026-12-24T04:01:23+00:00",
       10000.0
      ],
      [
-      "2026-12-24T09:31:16+00:00",
+      "2026-12-24T10:01:28+00:00",
       10000.0
      ],
      [
-      "2026-12-24T15:01:26+00:00",
+      "2026-12-24T15:31:17+00:00",
       10000.0
      ],
      [
-      "2026-12-24T21:01:19+00:00",
+      "2026-12-24T21:31:13+00:00",
       10000.0
      ],
      [
-      "2026-12-25T02:55:28+00:00",
+      "2026-12-25T03:31:09+00:00",
       10000.0
      ],
      [
-      "2026-12-25T09:01:22+00:00",
+      "2026-12-25T09:31:08+00:00",
       10000.0
      ],
      [
-      "2026-12-25T15:01:22+00:00",
+      "2026-12-25T15:31:11+00:00",
       10000.0
      ],
      [
-      "2026-12-25T21:01:31+00:00",
+      "2026-12-25T21:31:10+00:00",
       10000.0
      ],
      [
-      "2026-12-26T02:48:17+00:00",
+      "2026-12-26T03:01:26+00:00",
       10000.0
      ],
      [
-      "2026-12-26T08:31:12+00:00",
+      "2026-12-26T09:01:33+00:00",
       10000.0
      ],
      [
-      "2026-12-26T14:01:18+00:00",
+      "2026-12-26T14:31:13+00:00",
       10000.0
      ],
      [
-      "2026-12-26T20:01:25+00:00",
+      "2026-12-26T20:31:10+00:00",
       10000.0
      ],
      [
-      "2026-12-27T01:31:09+00:00",
+      "2026-12-27T02:01:24+00:00",
       10000.0
      ],
      [
-      "2026-12-27T06:31:29+00:00",
+      "2026-12-27T07:01:21+00:00",
       10000.0
      ],
      [
-      "2026-12-27T12:31:10+00:00",
+      "2026-12-27T13:01:22+00:00",
       10000.0
      ],
      [
-      "2026-12-27T17:41:25+00:00",
+      "2026-12-27T18:01:19+00:00",
       10000.0
      ]
     ],
@@ -8277,7 +8420,7 @@
     "rule": null,
     "started": "2026-10-03T14:01:36+00:00",
     "bench": {
-     "BTC": -41.19047,
+     "BTC": -40.92768,
      "SPY": -3.82127
     },
     "initial": 10000.0,
@@ -8295,511 +8438,511 @@
     "verdict": {
      "code": "raccolta",
      "label": "In raccolta · 0/20 operazioni",
-     "market": -22.50587
+     "market": -22.37447
     },
     "history": [
      [
-      "2026-11-27T06:01:26+00:00",
+      "2026-11-27T06:31:10+00:00",
       10000.0
      ],
      [
-      "2026-11-27T12:01:26+00:00",
+      "2026-11-27T12:31:13+00:00",
       10000.0
      ],
      [
-      "2026-11-27T17:12:47+00:00",
+      "2026-11-27T17:31:06+00:00",
       10000.0
      ],
      [
-      "2026-11-27T23:01:23+00:00",
+      "2026-11-27T23:31:03+00:00",
       10000.0
      ],
      [
-      "2026-11-28T05:01:19+00:00",
+      "2026-11-28T05:31:09+00:00",
       10000.0
      ],
      [
-      "2026-11-28T10:31:10+00:00",
+      "2026-11-28T11:01:18+00:00",
       10000.0
      ],
      [
-      "2026-11-28T16:31:12+00:00",
+      "2026-11-28T17:01:20+00:00",
       10000.0
      ],
      [
-      "2026-11-28T22:19:19+00:00",
+      "2026-11-28T22:31:12+00:00",
       10000.0
      ],
      [
-      "2026-11-29T04:01:22+00:00",
+      "2026-11-29T04:31:08+00:00",
       10000.0
      ],
      [
-      "2026-11-29T10:01:21+00:00",
+      "2026-11-29T10:31:08+00:00",
       10000.0
      ],
      [
-      "2026-11-29T16:01:21+00:00",
+      "2026-11-29T16:31:11+00:00",
       10000.0
      ],
      [
-      "2026-11-29T22:01:21+00:00",
+      "2026-11-29T22:24:39+00:00",
       10000.0
      ],
      [
-      "2026-11-30T04:00:11+00:00",
+      "2026-11-30T04:31:09+00:00",
       10000.0
      ],
      [
-      "2026-11-30T10:01:28+00:00",
+      "2026-11-30T10:31:14+00:00",
       10000.0
      ],
      [
-      "2026-11-30T15:31:13+00:00",
+      "2026-11-30T16:01:27+00:00",
       10000.0
      ],
      [
-      "2026-11-30T21:31:19+00:00",
+      "2026-11-30T22:01:31+00:00",
       10000.0
      ],
      [
-      "2026-12-01T03:31:14+00:00",
+      "2026-12-01T04:01:21+00:00",
       10000.0
      ],
      [
-      "2026-12-01T09:15:35+00:00",
+      "2026-12-01T09:31:12+00:00",
       10000.0
      ],
      [
-      "2026-12-01T15:01:31+00:00",
+      "2026-12-01T15:31:13+00:00",
       10000.0
      ],
      [
-      "2026-12-01T21:01:23+00:00",
+      "2026-12-01T21:31:18+00:00",
       10000.0
      ],
      [
-      "2026-12-02T03:01:19+00:00",
+      "2026-12-02T03:31:05+00:00",
       10000.0
      ],
      [
-      "2026-12-02T09:01:23+00:00",
+      "2026-12-02T09:31:13+00:00",
       10000.0
      ],
      [
-      "2026-12-02T15:01:26+00:00",
+      "2026-12-02T15:31:17+00:00",
       10000.0
      ],
      [
-      "2026-12-02T21:01:29+00:00",
+      "2026-12-02T21:31:15+00:00",
       10000.0
      ],
      [
-      "2026-12-03T03:01:22+00:00",
+      "2026-12-03T03:31:03+00:00",
       10000.0
      ],
      [
-      "2026-12-03T09:01:24+00:00",
+      "2026-12-03T09:17:24+00:00",
       10000.0
      ],
      [
-      "2026-12-03T14:31:10+00:00",
+      "2026-12-03T15:01:28+00:00",
       10000.0
      ],
      [
-      "2026-12-03T20:31:13+00:00",
+      "2026-12-03T21:01:20+00:00",
       10000.0
      ],
      [
-      "2026-12-04T02:31:11+00:00",
+      "2026-12-04T03:01:35+00:00",
       10000.0
      ],
      [
-      "2026-12-04T08:31:08+00:00",
+      "2026-12-04T09:01:23+00:00",
       10000.0
      ],
      [
-      "2026-12-04T14:31:15+00:00",
+      "2026-12-04T15:01:27+00:00",
       10000.0
      ],
      [
-      "2026-12-04T20:01:27+00:00",
+      "2026-12-04T20:31:05+00:00",
       10000.0
      ],
      [
-      "2026-12-05T02:01:17+00:00",
+      "2026-12-05T02:31:05+00:00",
       10000.0
      ],
      [
-      "2026-12-05T08:01:16+00:00",
+      "2026-12-05T08:31:06+00:00",
       10000.0
      ],
      [
-      "2026-12-05T14:01:14+00:00",
+      "2026-12-05T14:31:05+00:00",
       10000.0
      ],
      [
-      "2026-12-05T20:01:14+00:00",
+      "2026-12-05T20:31:15+00:00",
       10000.0
      ],
      [
-      "2026-12-06T02:01:19+00:00",
+      "2026-12-06T02:31:07+00:00",
       10000.0
      ],
      [
-      "2026-12-06T07:01:15+00:00",
+      "2026-12-06T07:31:09+00:00",
       10000.0
      ],
      [
-      "2026-12-06T12:59:56+00:00",
+      "2026-12-06T13:31:16+00:00",
       10000.0
      ],
      [
-      "2026-12-06T19:01:28+00:00",
+      "2026-12-06T19:31:10+00:00",
       10000.0
      ],
      [
-      "2026-12-07T01:01:21+00:00",
+      "2026-12-07T01:31:04+00:00",
       10000.0
      ],
      [
-      "2026-12-07T07:01:19+00:00",
+      "2026-12-07T07:31:05+00:00",
       10000.0
      ],
      [
-      "2026-12-07T13:01:21+00:00",
+      "2026-12-07T13:31:08+00:00",
       10000.0
      ],
      [
-      "2026-12-07T18:31:19+00:00",
+      "2026-12-07T19:01:19+00:00",
       10000.0
      ],
      [
-      "2026-12-08T00:31:09+00:00",
+      "2026-12-08T01:01:13+00:00",
       10000.0
      ],
      [
-      "2026-12-08T06:31:07+00:00",
+      "2026-12-08T06:52:13+00:00",
       10000.0
      ],
      [
-      "2026-12-08T12:31:14+00:00",
+      "2026-12-08T13:01:27+00:00",
       10000.0
      ],
      [
-      "2026-12-08T18:31:09+00:00",
+      "2026-12-08T19:01:22+00:00",
       10000.0
      ],
      [
-      "2026-12-09T00:01:18+00:00",
+      "2026-12-09T00:31:33+00:00",
       10000.0
      ],
      [
-      "2026-12-09T05:31:02+00:00",
+      "2026-12-09T06:01:19+00:00",
       10000.0
      ],
      [
-      "2026-12-09T11:31:13+00:00",
+      "2026-12-09T12:01:27+00:00",
       10000.0
      ],
      [
-      "2026-12-09T17:31:08+00:00",
+      "2026-12-09T18:01:27+00:00",
       10000.0
      ],
      [
-      "2026-12-09T23:31:04+00:00",
+      "2026-12-10T00:01:33+00:00",
       10000.0
      ],
      [
-      "2026-12-10T05:31:13+00:00",
+      "2026-12-10T06:01:30+00:00",
       10000.0
      ],
      [
-      "2026-12-10T11:31:15+00:00",
+      "2026-12-10T12:01:21+00:00",
       10000.0
      ],
      [
-      "2026-12-10T17:31:13+00:00",
+      "2026-12-10T18:01:22+00:00",
       10000.0
      ],
      [
-      "2026-12-10T23:31:06+00:00",
+      "2026-12-11T00:01:28+00:00",
       10000.0
      ],
      [
-      "2026-12-11T05:31:10+00:00",
+      "2026-12-11T06:01:18+00:00",
       10000.0
      ],
      [
-      "2026-12-11T11:31:18+00:00",
+      "2026-12-11T11:57:12+00:00",
       10000.0
      ],
      [
-      "2026-12-11T17:31:14+00:00",
+      "2026-12-11T18:01:27+00:00",
       10000.0
      ],
      [
-      "2026-12-11T23:31:08+00:00",
+      "2026-12-12T00:01:34+00:00",
       10000.0
      ],
      [
-      "2026-12-12T05:31:11+00:00",
+      "2026-12-12T06:01:30+00:00",
       10000.0
      ],
      [
-      "2026-12-12T11:31:06+00:00",
+      "2026-12-12T12:01:18+00:00",
       10000.0
      ],
      [
-      "2026-12-12T16:31:09+00:00",
+      "2026-12-12T17:01:28+00:00",
       10000.0
      ],
      [
-      "2026-12-12T22:31:04+00:00",
+      "2026-12-12T23:01:26+00:00",
       10000.0
      ],
      [
-      "2026-12-13T04:31:19+00:00",
+      "2026-12-13T05:01:21+00:00",
       10000.0
      ],
      [
-      "2026-12-13T10:31:07+00:00",
+      "2026-12-13T11:01:20+00:00",
       10000.0
      ],
      [
-      "2026-12-13T16:31:06+00:00",
+      "2026-12-13T17:01:23+00:00",
       10000.0
      ],
      [
-      "2026-12-13T22:01:17+00:00",
+      "2026-12-13T22:31:12+00:00",
       10000.0
      ],
      [
-      "2026-12-14T04:01:26+00:00",
+      "2026-12-14T04:31:12+00:00",
       10000.0
      ],
      [
-      "2026-12-14T09:47:10+00:00",
+      "2026-12-14T10:01:21+00:00",
       10000.0
      ],
      [
-      "2026-12-14T15:31:09+00:00",
+      "2026-12-14T16:01:28+00:00",
       10000.0
      ],
      [
-      "2026-12-14T21:31:08+00:00",
+      "2026-12-14T22:01:29+00:00",
       10000.0
      ],
      [
-      "2026-12-15T03:31:06+00:00",
+      "2026-12-15T04:01:29+00:00",
       10000.0
      ],
      [
-      "2026-12-15T09:31:13+00:00",
+      "2026-12-15T10:01:30+00:00",
       10000.0
      ],
      [
-      "2026-12-15T15:31:12+00:00",
+      "2026-12-15T16:01:26+00:00",
       10000.0
      ],
      [
-      "2026-12-15T21:31:12+00:00",
+      "2026-12-15T22:01:19+00:00",
       10000.0
      ],
      [
-      "2026-12-16T03:01:24+00:00",
+      "2026-12-16T03:31:05+00:00",
       10000.0
      ],
      [
-      "2026-12-16T09:01:29+00:00",
+      "2026-12-16T09:31:13+00:00",
       10000.0
      ],
      [
-      "2026-12-16T15:01:36+00:00",
+      "2026-12-16T15:31:21+00:00",
       10000.0
      ],
      [
-      "2026-12-16T20:31:06+00:00",
+      "2026-12-16T21:01:37+00:00",
       10000.0
      ],
      [
-      "2026-12-17T02:01:54+00:00",
+      "2026-12-17T02:31:05+00:00",
       10000.0
      ],
      [
-      "2026-12-17T08:01:32+00:00",
+      "2026-12-17T08:31:17+00:00",
       10000.0
      ],
      [
-      "2026-12-17T13:31:39+00:00",
+      "2026-12-17T13:57:38+00:00",
       10000.0
      ],
      [
-      "2026-12-17T19:31:09+00:00",
+      "2026-12-17T20:01:27+00:00",
       10000.0
      ],
      [
-      "2026-12-18T01:31:28+00:00",
+      "2026-12-18T01:59:03+00:00",
       10000.0
      ],
      [
-      "2026-12-18T07:31:14+00:00",
+      "2026-12-18T08:00:22+00:00",
       10000.0
      ],
      [
-      "2026-12-18T13:31:32+00:00",
+      "2026-12-18T14:01:46+00:00",
       10000.0
      ],
      [
-      "2026-12-18T19:31:13+00:00",
+      "2026-12-18T20:01:30+00:00",
       10000.0
      ],
      [
-      "2026-12-19T01:31:13+00:00",
+      "2026-12-19T01:56:28+00:00",
       10000.0
      ],
      [
-      "2026-12-19T07:31:31+00:00",
+      "2026-12-19T08:01:32+00:00",
       10000.0
      ],
      [
-      "2026-12-19T13:01:48+00:00",
+      "2026-12-19T13:31:14+00:00",
       10000.0
      ],
      [
-      "2026-12-19T18:31:10+00:00",
+      "2026-12-19T19:01:19+00:00",
       10000.0
      ],
      [
-      "2026-12-20T00:01:23+00:00",
+      "2026-12-20T00:31:11+00:00",
       10000.0
      ],
      [
-      "2026-12-20T05:31:18+00:00",
+      "2026-12-20T06:01:20+00:00",
       10000.0
      ],
      [
-      "2026-12-20T11:01:23+00:00",
+      "2026-12-20T11:31:08+00:00",
       10000.0
      ],
      [
-      "2026-12-20T17:01:27+00:00",
+      "2026-12-20T17:31:09+00:00",
       10000.0
      ],
      [
-      "2026-12-20T22:59:22+00:00",
+      "2026-12-20T23:31:09+00:00",
       10000.0
      ],
      [
-      "2026-12-21T05:01:28+00:00",
+      "2026-12-21T05:31:26+00:00",
       10000.0
      ],
      [
-      "2026-12-21T11:01:47+00:00",
+      "2026-12-21T11:31:15+00:00",
       10000.0
      ],
      [
-      "2026-12-21T17:01:38+00:00",
+      "2026-12-21T17:31:28+00:00",
       10000.0
      ],
      [
-      "2026-12-21T23:01:41+00:00",
+      "2026-12-21T23:26:42+00:00",
       10000.0
      ],
      [
-      "2026-12-22T04:31:13+00:00",
+      "2026-12-22T05:01:21+00:00",
       10000.0
      ],
      [
-      "2026-12-22T10:31:13+00:00",
+      "2026-12-22T11:01:27+00:00",
       10000.0
      ],
      [
-      "2026-12-22T16:01:31+00:00",
+      "2026-12-22T16:31:26+00:00",
       10000.0
      ],
      [
-      "2026-12-22T22:01:37+00:00",
+      "2026-12-22T22:31:21+00:00",
       10000.0
      ],
      [
-      "2026-12-23T04:01:25+00:00",
+      "2026-12-23T04:31:13+00:00",
       10000.0
      ],
      [
-      "2026-12-23T10:01:26+00:00",
+      "2026-12-23T10:31:15+00:00",
       10000.0
      ],
      [
-      "2026-12-23T15:31:10+00:00",
+      "2026-12-23T16:01:35+00:00",
       10000.0
      ],
      [
-      "2026-12-23T21:31:10+00:00",
+      "2026-12-23T22:01:22+00:00",
       10000.0
      ],
      [
-      "2026-12-24T03:31:06+00:00",
+      "2026-12-24T04:01:23+00:00",
       10000.0
      ],
      [
-      "2026-12-24T09:31:16+00:00",
+      "2026-12-24T10:01:28+00:00",
       10000.0
      ],
      [
-      "2026-12-24T15:01:26+00:00",
+      "2026-12-24T15:31:17+00:00",
       10000.0
      ],
      [
-      "2026-12-24T21:01:19+00:00",
+      "2026-12-24T21:31:13+00:00",
       10000.0
      ],
      [
-      "2026-12-25T02:55:28+00:00",
+      "2026-12-25T03:31:09+00:00",
       10000.0
      ],
      [
-      "2026-12-25T09:01:22+00:00",
+      "2026-12-25T09:31:08+00:00",
       10000.0
      ],
      [
-      "2026-12-25T15:01:22+00:00",
+      "2026-12-25T15:31:11+00:00",
       10000.0
      ],
      [
-      "2026-12-25T21:01:31+00:00",
+      "2026-12-25T21:31:10+00:00",
       10000.0
      ],
      [
-      "2026-12-26T02:48:17+00:00",
+      "2026-12-26T03:01:26+00:00",
       10000.0
      ],
      [
-      "2026-12-26T08:31:12+00:00",
+      "2026-12-26T09:01:33+00:00",
       10000.0
      ],
      [
-      "2026-12-26T14:01:18+00:00",
+      "2026-12-26T14:31:13+00:00",
       10000.0
      ],
      [
-      "2026-12-26T20:01:25+00:00",
+      "2026-12-26T20:31:10+00:00",
       10000.0
      ],
      [
-      "2026-12-27T01:31:09+00:00",
+      "2026-12-27T02:01:24+00:00",
       10000.0
      ],
      [
-      "2026-12-27T06:31:29+00:00",
+      "2026-12-27T07:01:21+00:00",
       10000.0
      ],
      [
-      "2026-12-27T12:31:10+00:00",
+      "2026-12-27T13:01:22+00:00",
       10000.0
      ],
      [
-      "2026-12-27T17:41:25+00:00",
+      "2026-12-27T18:01:19+00:00",
       10000.0
      ]
     ],
